@@ -1,0 +1,1889 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_get_launcher_meta",
+      "description": "Fetch public launcher theme, branding, localized patch notes/notices, and active stable release metadata for a Ting.gg game.",
+      "parameters": {
+        "required": [
+          "gameId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID from Ting Studio."
+          },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows-x64",
+              "linux-x64"
+            ],
+            "description": "Optional desktop target platform."
+          },
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en",
+              "de",
+              "es",
+              "it",
+              "ar",
+              "zh",
+              "ja",
+              "ko",
+              "fr",
+              "pl"
+            ],
+            "description": "Optional localization code (en, de, es, it, ar, zh, ja, ko, fr, pl)."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_get_game_status",
+      "description": "Fetch live game server status (online state, player count, maxPlayers, pingMs, realm label) from /api/v1/games/{game}/status.",
+      "parameters": {
+        "required": [
+          "gameId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID from Ting Studio."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_get_channel_manifest",
+      "description": "Fetch the signed RSA-SHA256 release manifest envelope for a game channel (stable is public; test requires TING_SESSION_COOKIE).",
+      "parameters": {
+        "required": [
+          "gameId",
+          "channel"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID."
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "test",
+              "stable"
+            ],
+            "description": "Release channel."
+          },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows-x64",
+              "linux-x64"
+            ],
+            "description": "Optional target OS/arch platform."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_get_latest_launcher_binary",
+      "description": "Fetch the latest Ting.gg desktop launcher binary version, SHA-256 hash, byte size, and edge download URL for a target platform.",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows-x64",
+              "linux-x64"
+            ],
+            "description": "Optional target OS/arch platform (windows-x64, linux-x64; defaults to windows-x64)."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_list_community_templates",
+      "description": "List public community launcher templates from Ting Studio, optionally filtered by genre category.",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "category": {
+            "type": "string",
+            "enum": [
+              "all",
+              "rpg",
+              "mmorpg",
+              "fps",
+              "sandbox",
+              "scifi",
+              "custom"
+            ],
+            "description": "Optional template category filter."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_get_openapi_spec",
+      "description": "Fetch the live Ting.gg OpenAPI 3.1.0 specification from /api/v1/openapi.json with optional view, tag, pathPrefix, operationId, schemaName, and pagination controls (returns a non-truncated index automatically when the full spec exceeds 64 KiB).",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "view": {
+            "type": "string",
+            "enum": [
+              "index",
+              "paths",
+              "schemas"
+            ],
+            "description": "Optional view slice (\"index\", \"paths\", or \"schemas\")."
+          },
+          "tag": {
+            "type": "string",
+            "maxLength": 80,
+            "description": "Filter paths by OpenAPI tag (case-insensitive)."
+          },
+          "pathPrefix": {
+            "type": "string",
+            "maxLength": 160,
+            "description": "Filter paths starting with this prefix (e.g. \"/api/v1/studio/\")."
+          },
+          "operationId": {
+            "type": "string",
+            "maxLength": 120,
+            "description": "Filter to a single operationId."
+          },
+          "schemaName": {
+            "type": "string",
+            "maxLength": 120,
+            "description": "Fetch a single component schema by name from components.schemas."
+          },
+          "page": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "1-based page number (default 1)."
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "Entries per page (1-25, default 15)."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_validate_launcher_scene",
+      "description": "Strictly validate a legacy `ting.launcher-scene.v2` JSON scene offline (bounds, max 40 nodes, max 12 pages, fontPreset, animations, nav-tabs, launchArgs, statusEndpointUrl, HTTPS URLs).",
+      "parameters": {
+        "required": [
+          "scene"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "scene": {
+            "type": "object",
+            "required": [
+              "schema",
+              "width",
+              "height",
+              "backgroundColor",
+              "backgroundUrl",
+              "backgroundOverlay",
+              "nodes"
+            ],
+            "properties": {
+              "schema": {
+                "type": "string",
+                "enum": [
+                  "ting.launcher-scene.v2"
+                ]
+              },
+              "width": {
+                "type": "integer",
+                "enum": [
+                  960
+                ]
+              },
+              "height": {
+                "type": "integer",
+                "enum": [
+                  540
+                ]
+              },
+              "backgroundColor": {
+                "type": "string"
+              },
+              "backgroundUrl": {
+                "type": "string"
+              },
+              "backgroundOverlay": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 95
+              },
+              "fontPreset": {
+                "type": "string",
+                "enum": [
+                  "system",
+                  "geist",
+                  "mono",
+                  "serif",
+                  "cinzel",
+                  "orbitron",
+                  "rajdhani",
+                  "pixel"
+                ]
+              },
+              "nodes": {
+                "type": "array",
+                "maxItems": 40,
+                "items": {
+                  "type": "object"
+                }
+              },
+              "pages": {
+                "type": "array",
+                "maxItems": 12,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "label"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 32
+                    },
+                    "label": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 48
+                    }
+                  }
+                }
+              }
+            },
+            "description": "A `ting.launcher-scene.v2` scene JSON object to validate."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_create_blank_scene",
+      "description": "Generate a valid blank `ting.launcher-scene.v2` JSON scene offline with default headline, progress bar, and play button nodes.",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "brandName": {
+            "type": "string",
+            "maxLength": 80,
+            "description": "Optional game/brand headline (defaults to \"My Game\")."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_list_design_revisions",
+      "description": "List saved Studio launcher design revisions for a game (requires TING_SESSION_COOKIE).",
+      "parameters": {
+        "required": [
+          "gameId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_get_publisher_draft",
+      "description": "Inspect a CI/CD release draft status and staged objects (requires TING_API_TOKEN).",
+      "parameters": {
+        "required": [
+          "draftId",
+          "gameId",
+          "channel"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "draftId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Release draft UUID."
+          },
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID."
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "test",
+              "stable"
+            ],
+            "description": "Target channel (test or stable)."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_save_design",
+      "description": "Validate and save a Ting Studio launcher design draft revision (always free) and optionally activate it live for players (requires a paid production plan, explicit human approval, and confirm: true). Requires TING_SESSION_COOKIE.",
+      "parameters": {
+        "required": [
+          "gameId",
+          "template",
+          "config"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID."
+          },
+          "template": {
+            "type": "string",
+            "enum": [
+              "rpg",
+              "mmorpg",
+              "fps",
+              "minecraft",
+              "scifi",
+              "cinematic",
+              "community",
+              "library"
+            ],
+            "description": "Studio template ID."
+          },
+          "config": {
+            "type": "object",
+            "description": "StudioLauncherDesign JSON configuration."
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Required and true only after explicit approval to activate the live design."
+          },
+          "activate": {
+            "type": "boolean",
+            "description": "When true, also activate this revision as the live player launcher design."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_create_publisher_draft",
+      "description": "Create or idempotently reuse a CI/CD folder release draft for a game and channel (requires TING_API_TOKEN).",
+      "parameters": {
+        "required": [
+          "gameId",
+          "channel",
+          "requestId",
+          "inventory"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID."
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "test",
+              "stable"
+            ],
+            "description": "Target release channel."
+          },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows-x64",
+              "linux-x64"
+            ],
+            "description": "Optional target OS/arch platform (windows-x64, linux-x64; defaults to windows-x64)."
+          },
+          "requestId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Idempotency UUID for this draft request."
+          },
+          "releaseName": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120,
+            "description": "Optional human-readable release name (1–120 characters)."
+          },
+          "releaseNotes": {
+            "type": "string",
+            "maxLength": 2000,
+            "description": "Optional release changelog or patch notes (up to 2,000 characters)."
+          },
+          "inventory": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "executable",
+              "workingDirectory",
+              "files"
+            ],
+            "description": "Folder release inventory ({ version?: 1, executable, workingDirectory, files }).",
+            "properties": {
+              "version": {
+                "type": "integer",
+                "enum": [
+                  1
+                ],
+                "description": "Inventory schema version (1)."
+              },
+              "executable": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240,
+                "description": "Relative executable path."
+              },
+              "workingDirectory": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 240,
+                "description": "Working directory relative to install root."
+              },
+              "files": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 10000,
+                "description": "Non-empty file inventory entries ({ path, size, sha256 }).",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "size",
+                    "sha256"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 240
+                    },
+                    "size": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_promote_to_stable",
+      "description": "Promote a verified test release to the live player stable channel. DESTRUCTIVE LIVE OPERATION: requires confirm === true and TING_SESSION_COOKIE.",
+      "parameters": {
+        "required": [
+          "gameId",
+          "releaseId",
+          "confirm"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID."
+          },
+          "releaseId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Source test Release UUID to promote."
+          },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows-x64",
+              "linux-x64"
+            ],
+            "description": "Target platform (defaults to windows-x64)."
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Explicit safety confirmation. Must be true to execute."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_rollback_channel",
+      "description": "Roll a release channel pointer back to a previously retained release. DESTRUCTIVE LIVE OPERATION: requires confirm === true and TING_SESSION_COOKIE.",
+      "parameters": {
+        "required": [
+          "gameId",
+          "channel",
+          "releaseId",
+          "confirm"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "gameId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Target Game UUID."
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "test",
+              "stable"
+            ],
+            "description": "Channel to roll back."
+          },
+          "releaseId": {
+            "type": "string",
+            "format": "uuid",
+            "description": "Retained target Release UUID."
+          },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows-x64",
+              "linux-x64"
+            ],
+            "description": "Target platform (defaults to windows-x64)."
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Explicit safety confirmation. Must be true to execute."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_list_engine_integrations",
+      "description": "List Ting.gg game engine publisher plugins (Unity, Unreal Engine, Godot) with ZIP download URLs, setup docs URLs, VCS-safe token storage details, and Publisher v1 workflow instructions.",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en",
+              "de",
+              "es",
+              "it",
+              "ar",
+              "zh",
+              "ja",
+              "ko",
+              "fr",
+              "pl"
+            ],
+            "description": "Language for setup steps and integration links."
+          },
+          "engine": {
+            "type": "string",
+            "enum": [
+              "unity",
+              "unreal-engine",
+              "godot"
+            ],
+            "description": "Optional engine filter (unity, unreal-engine, or godot)."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_validate_project",
+      "description": "Validate a canonical ting.studio-project.v1 document (or migrate a legacy v2 scene) offline with structured StudioDiagnostic[].",
+      "parameters": {
+        "required": [
+          "project"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "project": {
+            "type": "object",
+            "description": "Canonical ting.studio-project.v1 document."
+          },
+          "migrateLegacy": {
+            "type": "boolean",
+            "description": "Auto-migrate legacy v2 scenes before validation."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_compile_css",
+      "description": "Compile and scope Ting Studio CSS offline under .ting-scope-<scopeId>, returning compiled CSS, deterministic hash, and diagnostics.",
+      "parameters": {
+        "required": [
+          "scopeId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "scopeId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]{8,16}$",
+            "description": "Alphanumeric scope identifier."
+          },
+          "globalCss": {
+            "type": "string",
+            "description": "Project-wide CSS source."
+          },
+          "componentCss": {
+            "type": "object",
+            "description": "Map of component ID to CSS source."
+          },
+          "nodeCss": {
+            "type": "object",
+            "description": "Map of node ID to CSS declarations."
+          },
+          "assets": {
+            "type": "object",
+            "description": "Optional project asset manifest."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_list_projects",
+      "description": "List workspace draft and published Ting Studio projects.",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_get_project",
+      "description": "Fetch a Ting Studio project (summary, full, or page view) with revision ETag and entitlements.",
+      "parameters": {
+        "required": [
+          "projectId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project or game UUID."
+          },
+          "view": {
+            "type": "string",
+            "enum": [
+              "summary",
+              "full",
+              "page"
+            ],
+            "description": "Projection view mode."
+          },
+          "pageId": {
+            "type": "string",
+            "description": "Target page ID when view is \"page\"."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_list_revisions",
+      "description": "List immutable project revisions with author and AI session metadata.",
+      "parameters": {
+        "required": [
+          "projectId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_validate_remote_project",
+      "description": "Run full server-side validation and publish preflight checks on a Studio project.",
+      "parameters": {
+        "required": [
+          "projectId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "project": {
+            "type": "object",
+            "description": "Optional candidate project JSON to validate without saving."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_create_project",
+      "description": "Create a new Free-tier Ting Studio draft project from blank or a template.",
+      "parameters": {
+        "required": [
+          "name"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "description": "Project name."
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Optional project description."
+          },
+          "templateId": {
+            "type": "string",
+            "description": "Optional starter template ID (blank for buildFromParts, rpg, mmorpg, fps, minecraft, scifi)."
+          },
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en",
+              "de",
+              "es",
+              "it",
+              "ar",
+              "zh",
+              "ja",
+              "ko",
+              "fr",
+              "pl"
+            ],
+            "description": "Default locale."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_apply_operations",
+      "description": "Apply Studio operations with revision checks, dryRun and idempotency. Start a blank project with buildFromParts. Read ting://components/catalog for recipes and visual controls.",
+      "parameters": {
+        "required": [
+          "projectId",
+          "operations"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "baseRevision": {
+            "type": "string",
+            "description": "Expected revision tag (\"rev-<N>\") or integer sequence number for optimistic concurrency (If-Match; not a UUID)."
+          },
+          "idempotencyKey": {
+            "type": "string",
+            "description": "Client idempotency key for safe retries."
+          },
+          "dryRun": {
+            "type": "boolean",
+            "description": "When true, validate without persisting."
+          },
+          "aiSessionId": {
+            "type": "string",
+            "description": "Optional AI session UUID."
+          },
+          "operations": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 100,
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string"
+                },
+                "nodeId": {
+                  "type": "string"
+                },
+                "parts": {
+                  "type": "object",
+                  "minProperties": 1,
+                  "additionalProperties": false,
+                  "description": "buildFromParts on a blank project. Choose each group independently. Omit groups to leave them out.",
+                  "properties": {
+                    "layout": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "background": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "identity": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "navigation": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "play": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "progress": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "news": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "patches": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "profiles": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "community": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    },
+                    "settings": {
+                      "type": "string",
+                      "enum": [
+                        "rpg",
+                        "mmorpg",
+                        "fps",
+                        "minecraft",
+                        "scifi"
+                      ]
+                    }
+                  }
+                },
+                "style": {
+                  "type": "object",
+                  "properties": {
+                    "classNames": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "description": "setNodeStyle uses ting-kit, ting-kit-<design> and ting-kit-<role>. Roles include home, inner, nav, crest, dock, banner, insignia, brand, story, choice, version, launch, status, transfer, release, thumb, history, title, kicker, illustration, row, date, rowname, action, copy, profiles, socials."
+                    }
+                  }
+                },
+                "props": {
+                  "type": "object",
+                  "description": "setNodeProps merges at the top level. Include the complete visual object when changing effects.",
+                  "properties": {
+                    "assetId": {
+                      "type": "string"
+                    },
+                    "visual": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "barHeight": {
+                          "type": "number",
+                          "minimum": 2,
+                          "maximum": 60
+                        },
+                        "barRadius": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 40
+                        },
+                        "duration": {
+                          "type": "number",
+                          "minimum": 100,
+                          "maximum": 10000
+                        },
+                        "delay": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 10000
+                        },
+                        "transition": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 3000
+                        },
+                        "glowSize": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 48
+                        },
+                        "gradientAngle": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 360
+                        },
+                        "outlineWidth": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 8
+                        },
+                        "shadowX": {
+                          "type": "number",
+                          "minimum": -50,
+                          "maximum": 50
+                        },
+                        "shadowY": {
+                          "type": "number",
+                          "minimum": -50,
+                          "maximum": 50
+                        },
+                        "shadowBlur": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 50
+                        },
+                        "barEffect": {
+                          "type": "string",
+                          "enum": [
+                            "none",
+                            "shine",
+                            "stripes",
+                            "pulse"
+                          ]
+                        },
+                        "entrance": {
+                          "type": "string",
+                          "enum": [
+                            "none",
+                            "fade",
+                            "rise",
+                            "slide",
+                            "zoom"
+                          ]
+                        },
+                        "easing": {
+                          "type": "string",
+                          "enum": [
+                            "linear",
+                            "ease",
+                            "ease-in",
+                            "ease-out",
+                            "ease-in-out"
+                          ]
+                        },
+                        "particles": {
+                          "type": "string",
+                          "enum": [
+                            "none",
+                            "snow",
+                            "embers",
+                            "stars"
+                          ]
+                        },
+                        "hoverAsset": {
+                          "type": "string",
+                          "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                        },
+                        "pressedAsset": {
+                          "type": "string",
+                          "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                        },
+                        "disabledAsset": {
+                          "type": "string",
+                          "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                        },
+                        "loadingAsset": {
+                          "type": "string",
+                          "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                        },
+                        "trackAsset": {
+                          "type": "string",
+                          "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                        },
+                        "fillAsset": {
+                          "type": "string",
+                          "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                        },
+                        "fontAsset": {
+                          "type": "string",
+                          "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                        },
+                        "showPercent": {
+                          "type": "boolean"
+                        },
+                        "showSpeed": {
+                          "type": "boolean"
+                        },
+                        "showEta": {
+                          "type": "boolean"
+                        },
+                        "showDetail": {
+                          "type": "boolean"
+                        },
+                        "loop": {
+                          "type": "boolean"
+                        },
+                        "trackColor": {
+                          "type": "string",
+                          "pattern": "^#[0-9a-fA-F]{6}$"
+                        },
+                        "fillColor": {
+                          "type": "string",
+                          "pattern": "^#[0-9a-fA-F]{6}$"
+                        },
+                        "glowColor": {
+                          "type": "string",
+                          "pattern": "^#[0-9a-fA-F]{6}$"
+                        },
+                        "gradientFrom": {
+                          "type": "string",
+                          "pattern": "^#[0-9a-fA-F]{6}$"
+                        },
+                        "gradientTo": {
+                          "type": "string",
+                          "pattern": "^#[0-9a-fA-F]{6}$"
+                        },
+                        "outlineColor": {
+                          "type": "string",
+                          "pattern": "^#[0-9a-fA-F]{6}$"
+                        },
+                        "shadowColor": {
+                          "type": "string",
+                          "pattern": "^#[0-9a-fA-F]{6}$"
+                        },
+                        "font": {
+                          "type": "string",
+                          "pattern": "^[\\p{L}\\p{M}\\p{N} -]{1,48}$"
+                        },
+                        "visibleIn": {
+                          "type": "array",
+                          "uniqueItems": true,
+                          "maxItems": 8,
+                          "items": {
+                            "type": "string",
+                            "enum": [
+                              "installing",
+                              "updating",
+                              "repairing",
+                              "ready",
+                              "maintenance",
+                              "error",
+                              "uninstalled",
+                              "running"
+                            ]
+                          }
+                        },
+                        "timeline": {
+                          "type": "array",
+                          "maxItems": 8,
+                          "items": {
+                            "type": "object",
+                            "additionalProperties": false,
+                            "properties": {
+                              "at": {
+                                "type": "number",
+                                "minimum": 0,
+                                "maximum": 100
+                              },
+                              "x": {
+                                "type": "number",
+                                "minimum": -960,
+                                "maximum": 960
+                              },
+                              "y": {
+                                "type": "number",
+                                "minimum": -960,
+                                "maximum": 960
+                              },
+                              "scale": {
+                                "type": "number",
+                                "minimum": 0.1,
+                                "maximum": 4
+                              },
+                              "opacity": {
+                                "type": "number",
+                                "minimum": 0,
+                                "maximum": 1
+                              },
+                              "rotate": {
+                                "type": "number",
+                                "minimum": -360,
+                                "maximum": 360
+                              }
+                            },
+                            "required": [
+                              "at",
+                              "x",
+                              "y",
+                              "scale",
+                              "opacity",
+                              "rotate"
+                            ]
+                          }
+                        }
+                      }
+                    },
+                    "stateScreen": {
+                      "type": "string",
+                      "enum": [
+                        "installing",
+                        "updating",
+                        "repairing",
+                        "ready",
+                        "maintenance",
+                        "error",
+                        "uninstalled",
+                        "running"
+                      ],
+                      "description": "Assign one page root to each state."
+                    },
+                    "transferOnly": {
+                      "type": "boolean"
+                    },
+                    "hideDuringTransfer": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            },
+            "description": "Use buildFromParts on an empty draft. Read ting://components/catalog for recipes, artwork and examples."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_restore_revision",
+      "description": "Non-destructively copy a prior revision onto a new draft revision.",
+      "parameters": {
+        "required": [
+          "projectId",
+          "revisionId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "revisionId": {
+            "type": "string",
+            "description": "Source revision UUID to restore."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_apply_template",
+      "description": "Apply an official, community, or private template onto a project draft.",
+      "parameters": {
+        "required": [
+          "projectId",
+          "templateId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "templateId": {
+            "type": "string",
+            "description": "Template identifier."
+          },
+          "preserveContent": {
+            "type": "boolean",
+            "description": "Preserve existing text, links, and metadata."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_list_components",
+      "description": "List built-in and workspace reusable Studio components.",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_upsert_component",
+      "description": "Create or update a reusable component definition in the workspace.",
+      "parameters": {
+        "required": [
+          "component"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "componentId": {
+            "type": "string",
+            "description": "Optional existing component ID to update via PATCH."
+          },
+          "component": {
+            "type": "object",
+            "description": "Reusable StudioComponentDef JSON object."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_save_template",
+      "description": "Save a project revision as a private workspace template (public sharing is approval-gated).",
+      "parameters": {
+        "required": [
+          "projectId",
+          "name"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Source Ting Studio project UUID."
+          },
+          "revisionId": {
+            "type": "string",
+            "description": "Optional specific revision UUID."
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 60,
+            "description": "Template name."
+          },
+          "approvalId": {
+            "type": "string",
+            "description": "Approved request for this exact public template."
+          },
+          "authorLabel": {
+            "type": "string",
+            "maxLength": 60,
+            "description": "Optional display name for the template author."
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "rpg",
+              "mmorpg",
+              "fps",
+              "sandbox",
+              "scifi",
+              "custom"
+            ],
+            "description": "Optional category."
+          },
+          "visibility": {
+            "type": "string",
+            "enum": [
+              "private",
+              "public"
+            ],
+            "description": "Visibility scope."
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Required for requesting public template publishing."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_list_widgets",
+      "description": "List workspace private, built-in, and community sandboxed widgets.",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_upsert_widget",
+      "description": "Create or update a private sandboxed ting.widget.v1 widget with server security checks.",
+      "parameters": {
+        "required": [
+          "manifest",
+          "inlineBundle"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "widgetId": {
+            "type": "string",
+            "description": "Optional existing widget UUID or slug to update. Passing a non-UUID slug that does not exist yet creates/upserts via POST using manifest.slug."
+          },
+          "manifest": {
+            "type": "object",
+            "description": "ting.widget.v1 manifest object."
+          },
+          "inlineBundle": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "js"
+            ],
+            "properties": {
+              "html": {
+                "type": "string",
+                "description": "Optional widget HTML fragment."
+              },
+              "css": {
+                "type": "string",
+                "description": "Optional widget CSS source."
+              },
+              "js": {
+                "type": "string",
+                "description": "Widget JS entry source."
+              }
+            },
+            "description": "Inline widget bundle ({ html?, css?, js })."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_validate_widget",
+      "description": "Audit a widget manifest, capability allowlist, and static JS/HTML security rules.",
+      "parameters": {
+        "required": [],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "widgetId": {
+            "type": "string",
+            "description": "Optional remote widget ID to validate on server."
+          },
+          "manifest": {
+            "type": "object",
+            "description": "ting.widget.v1 manifest object to audit."
+          },
+          "inlineBundle": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "html": {
+                "type": "string"
+              },
+              "css": {
+                "type": "string"
+              },
+              "js": {
+                "type": "string"
+              }
+            },
+            "description": "Optional inline bundle to inspect."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_list_assets",
+      "description": "List project assets and optionally the built-in artwork library for upsertAsset.",
+      "parameters": {
+        "required": [
+          "projectId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "includeLibrary": {
+            "type": "boolean",
+            "description": "Include all built-in upsertAsset manifest entries."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_import_package",
+      "description": "Inspect or import a project package, JSON or CSS. Upload image or WOFF2 assets with assets:write and confirm:true. Paid workspace uploads are public.",
+      "parameters": {
+        "required": [
+          "projectId",
+          "packageData"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "tingstudio",
+              "tingdesign",
+              "json",
+              "css",
+              "asset"
+            ],
+            "description": "Input format."
+          },
+          "filename": {
+            "type": "string",
+            "description": "Required for asset uploads. Image or WOFF2 filename without directories."
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "icon",
+              "background",
+              "logo"
+            ]
+          },
+          "confirm": {
+            "type": "boolean",
+            "description": "Required for asset uploads. Paid workspace uploads are public. Free draft assets are private."
+          },
+          "packageData": {
+            "type": "string",
+            "description": "JSON string, base64 ZIP or base64 asset (up to 4100000 characters). Asset upload requires assets:write. Submit the returned operation to add it to the document."
+          },
+          "inspectOnly": {
+            "type": "boolean",
+            "description": "When true, run non-mutating inspect/dry-run."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_export_package",
+      "description": "Export a project as .tingdesign JSON or a .tingstudio archive, optionally returning a short-lived signed downloadUrl for large archives (> 64 KiB).",
+      "parameters": {
+        "required": [
+          "projectId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "packageKind": {
+            "type": "string",
+            "enum": [
+              "project",
+              "design-template"
+            ],
+            "description": "Export kind."
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "tingstudio",
+              "tingdesign",
+              "json"
+            ],
+            "description": "Export format."
+          },
+          "delivery": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "inline",
+              "url"
+            ],
+            "description": "Response delivery mode: \"auto\" (default), \"inline\" (base64 when <= 64 KiB), or \"url\" (compact JSON with short-lived signed GET downloadUrl)."
+          },
+          "revisionId": {
+            "type": "string",
+            "description": "Optional specific revision UUID to export."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_prepare_preview",
+      "description": "Create a revocable 15–60 minute ephemeral preview URL and collect preflight diagnostics.",
+      "parameters": {
+        "required": [
+          "projectId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "revisionId": {
+            "type": "string",
+            "description": "Optional specific revision UUID to preview."
+          },
+          "simulatedHostState": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "activity": {
+                "type": "string",
+                "enum": [
+                  "installing",
+                  "updating",
+                  "repairing",
+                  "ready",
+                  "maintenance",
+                  "error",
+                  "uninstalled",
+                  "running"
+                ]
+              },
+              "busy": {
+                "type": "boolean"
+              },
+              "progressPercent": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "bytesPerSecond": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000000000000
+              },
+              "etaSeconds": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 31536000
+              }
+            }
+          },
+          "ttlMinutes": {
+            "type": "integer",
+            "minimum": 15,
+            "maximum": 60,
+            "description": "Grant TTL in minutes (15–60)."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_manage_session",
+      "description": "Start, inspect, or update a project-scoped AI session, or create and poll human approval requests.",
+      "parameters": {
+        "required": [
+          "projectId",
+          "action"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "start",
+              "get",
+              "update",
+              "list_approvals",
+              "request_approval",
+              "check_approval"
+            ],
+            "description": "Session management action."
+          },
+          "sessionId": {
+            "type": "string",
+            "description": "AI session UUID (required for get/update/approvals)."
+          },
+          "approvalId": {
+            "type": "string",
+            "description": "Approval request UUID (required for check_approval)."
+          },
+          "clientName": {
+            "type": "string",
+            "maxLength": 80,
+            "description": "Optional AI client identifier (defaults to \"ting-mcp\")."
+          },
+          "goal": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Required goal for starting a session."
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "active",
+              "awaiting_approval",
+              "completed",
+              "cancelled",
+              "failed",
+              "aborted"
+            ],
+            "description": "Session status update. The legacy aborted value maps to cancelled."
+          },
+          "summary": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Human-readable summary."
+          },
+          "targetAction": {
+            "type": "string",
+            "description": "Approval-gated action type (e.g. design.activate)."
+          },
+          "targetId": {
+            "type": "string",
+            "maxLength": 128,
+            "description": "Target resource UUID or identifier for the approval request."
+          },
+          "payloadSha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Optional SHA-256 hex digest of the canonical approval payload."
+          },
+          "payload": {
+            "type": "object",
+            "description": "Canonical payload bound to the approval request."
+          }
+        }
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "ting_studio_release_preflight",
+      "description": "Verify design readiness, assets, Ting.Config.json, Bridge v1 compatibility, and channel builds prior to human approval.",
+      "parameters": {
+        "required": [
+          "projectId"
+        ],
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "projectId": {
+            "type": "string",
+            "description": "Target Ting Studio project UUID."
+          }
+        }
+      }
+    }
+  }
+]

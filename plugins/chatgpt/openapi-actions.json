@@ -1,0 +1,5521 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Ting Studio & Distribution Actions",
+    "version": "1.3.0",
+    "description": "Curated 24-operation subset of Ting.gg /api/v1 covering public launcher reads, scoped Ting Studio drafting/validation/previews/AI approvals, and publisher draft operations. Studio browser sessions and unapproved live activations are excluded."
+  },
+  "servers": [
+    {
+      "url": "https://ting.gg",
+      "description": "Production Ting.gg API"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "StudioBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      },
+      "PublisherBearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    },
+    "schemas": {
+      "StudioProjectV1": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://ting.gg/schemas/studio-project.v1.json",
+        "title": "Ting Studio Project v1",
+        "description": "Canonical JSON document schema for Ting Studio launcher projects unifying Template Studio, Freeform Studio, Code Studio, and AI/MCP operations.",
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "schemaVersion",
+          "metadata",
+          "tokens",
+          "assets",
+          "styles",
+          "components",
+          "widgets",
+          "pages",
+          "nodes",
+          "navigation"
+        ],
+        "properties": {
+          "schemaVersion": {
+            "const": "ting.studio-project.v1"
+          },
+          "metadata": {
+            "$ref": "#/$defs/metadata"
+          },
+          "tokens": {
+            "$ref": "#/$defs/tokens"
+          },
+          "assets": {
+            "$ref": "#/$defs/assets"
+          },
+          "styles": {
+            "$ref": "#/$defs/styles"
+          },
+          "components": {
+            "type": "object",
+            "maxProperties": 64,
+            "propertyNames": {
+              "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+            },
+            "additionalProperties": {
+              "$ref": "#/$defs/componentDef"
+            }
+          },
+          "widgets": {
+            "type": "object",
+            "maxProperties": 24,
+            "propertyNames": {
+              "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+            },
+            "additionalProperties": {
+              "$ref": "#/$defs/widgetManifestRef"
+            }
+          },
+          "pages": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 32,
+            "items": {
+              "$ref": "#/$defs/page"
+            }
+          },
+          "nodes": {
+            "type": "object",
+            "maxProperties": 500,
+            "propertyNames": {
+              "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+            },
+            "additionalProperties": {
+              "$ref": "#/$defs/node"
+            }
+          },
+          "navigation": {
+            "$ref": "#/$defs/navigation"
+          },
+          "templateLink": {
+            "$ref": "#/$defs/templateLink"
+          }
+        },
+        "$defs": {
+          "locale": {
+            "type": "string",
+            "enum": [
+              "en",
+              "de",
+              "es",
+              "it",
+              "ar",
+              "zh",
+              "ja",
+              "ko",
+              "fr",
+              "pl"
+            ]
+          },
+          "breakpointId": {
+            "type": "string",
+            "enum": [
+              "compact",
+              "default",
+              "wide"
+            ]
+          },
+          "dimensionValue": {
+            "oneOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 7680
+              },
+              {
+                "const": "auto"
+              },
+              {
+                "const": "fill"
+              },
+              {
+                "type": "string",
+                "pattern": "^(?:100|[0-9]{1,2}(?:\\.[0-9]+)?)%$"
+              }
+            ]
+          },
+          "discordRpc": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "enabled",
+              "applicationId",
+              "details",
+              "state"
+            ],
+            "properties": {
+              "enabled": {
+                "type": "boolean"
+              },
+              "applicationId": {
+                "type": "string",
+                "maxLength": 20
+              },
+              "details": {
+                "type": "string",
+                "maxLength": 128
+              },
+              "state": {
+                "type": "string",
+                "maxLength": 128
+              },
+              "downloadingState": {
+                "type": "string",
+                "maxLength": 128
+              },
+              "playingState": {
+                "type": "string",
+                "maxLength": 128
+              },
+              "largeImageKey": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "largeImageText": {
+                "type": "string",
+                "maxLength": 128
+              },
+              "smallImageKey": {
+                "type": "string",
+                "maxLength": 256
+              },
+              "smallImageText": {
+                "type": "string",
+                "maxLength": 128
+              },
+              "button1Label": {
+                "type": "string",
+                "maxLength": 32
+              },
+              "button1Url": {
+                "type": "string",
+                "maxLength": 512
+              },
+              "button2Label": {
+                "type": "string",
+                "maxLength": 32
+              },
+              "button2Url": {
+                "type": "string",
+                "maxLength": 512
+              },
+              "showTimestamp": {
+                "type": "boolean"
+              }
+            }
+          },
+          "metadata": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "name",
+              "defaultLocale",
+              "translations",
+              "discordRpc",
+              "socialUrls",
+              "createdAt",
+              "updatedAt"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "gameId": {
+                "type": "string",
+                "pattern": "^[0-9a-fA-F-]{36}$"
+              },
+              "description": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "launcherExeName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 48
+              },
+              "defaultLocale": {
+                "$ref": "#/$defs/locale"
+              },
+              "translations": {
+                "type": "object",
+                "propertyNames": {
+                  "enum": [
+                    "de",
+                    "es",
+                    "it",
+                    "ar",
+                    "zh",
+                    "ja",
+                    "ko",
+                    "fr",
+                    "pl"
+                  ]
+                },
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "news": {
+                      "type": "string",
+                      "maxLength": 2000
+                    },
+                    "notice": {
+                      "type": "string",
+                      "maxLength": 500
+                    },
+                    "strings": {
+                      "type": "object",
+                      "maxProperties": 200,
+                      "additionalProperties": {
+                        "type": "string",
+                        "maxLength": 500
+                      }
+                    }
+                  }
+                }
+              },
+              "discordRpc": {
+                "$ref": "#/$defs/discordRpc"
+              },
+              "socialUrls": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "discord": {
+                    "type": "string",
+                    "maxLength": 2048
+                  },
+                  "youtube": {
+                    "type": "string",
+                    "maxLength": 2048
+                  },
+                  "x": {
+                    "type": "string",
+                    "maxLength": 2048
+                  },
+                  "twitch": {
+                    "type": "string",
+                    "maxLength": 2048
+                  }
+                }
+              },
+              "createdAt": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "updatedAt": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "legacySource": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "schema",
+                  "template",
+                  "editorMode"
+                ],
+                "properties": {
+                  "schema": {
+                    "enum": [
+                      "studio-design.v1",
+                      "ting.launcher-scene.v2"
+                    ]
+                  },
+                  "template": {
+                    "enum": [
+                      "rpg",
+                      "mmorpg",
+                      "fps",
+                      "minecraft",
+                      "scifi",
+                      "cinematic",
+                      "community",
+                      "library"
+                    ]
+                  },
+                  "editorMode": {
+                    "enum": [
+                      "template",
+                      "freeform"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "typographyScaleStep": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "size",
+              "lineHeight",
+              "weight"
+            ],
+            "properties": {
+              "size": {
+                "type": "number",
+                "minimum": 8,
+                "maximum": 96
+              },
+              "lineHeight": {
+                "type": "number",
+                "minimum": 0.8,
+                "maximum": 3
+              },
+              "weight": {
+                "enum": [
+                  400,
+                  500,
+                  600,
+                  700,
+                  800,
+                  900
+                ]
+              },
+              "tracking": {
+                "type": "number",
+                "minimum": -0.1,
+                "maximum": 0.5
+              }
+            }
+          },
+          "tokens": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "colors",
+              "typography",
+              "spacing",
+              "radius",
+              "borders",
+              "shadows",
+              "effects",
+              "animations",
+              "breakpoints"
+            ],
+            "properties": {
+              "colors": {
+                "type": "object",
+                "maxProperties": 128,
+                "additionalProperties": {
+                  "type": "string",
+                  "maxLength": 64
+                }
+              },
+              "typography": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "defaultPreset",
+                  "families",
+                  "scale"
+                ],
+                "properties": {
+                  "defaultPreset": {
+                    "enum": [
+                      "system",
+                      "geist",
+                      "mono",
+                      "serif",
+                      "cinzel",
+                      "orbitron",
+                      "rajdhani",
+                      "pixel"
+                    ]
+                  },
+                  "families": {
+                    "type": "object",
+                    "maxProperties": 32,
+                    "additionalProperties": {
+                      "type": "string",
+                      "maxLength": 240
+                    }
+                  },
+                  "scale": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "xs",
+                      "sm",
+                      "base",
+                      "lg",
+                      "xl",
+                      "2xl",
+                      "display"
+                    ],
+                    "properties": {
+                      "xs": {
+                        "$ref": "#/$defs/typographyScaleStep"
+                      },
+                      "sm": {
+                        "$ref": "#/$defs/typographyScaleStep"
+                      },
+                      "base": {
+                        "$ref": "#/$defs/typographyScaleStep"
+                      },
+                      "lg": {
+                        "$ref": "#/$defs/typographyScaleStep"
+                      },
+                      "xl": {
+                        "$ref": "#/$defs/typographyScaleStep"
+                      },
+                      "2xl": {
+                        "$ref": "#/$defs/typographyScaleStep"
+                      },
+                      "display": {
+                        "$ref": "#/$defs/typographyScaleStep"
+                      }
+                    }
+                  }
+                }
+              },
+              "spacing": {
+                "type": "object",
+                "maxProperties": 64,
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 128
+                }
+              },
+              "radius": {
+                "type": "object",
+                "maxProperties": 64,
+                "additionalProperties": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 64
+                }
+              },
+              "borders": {
+                "type": "object",
+                "maxProperties": 64,
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "width",
+                    "style",
+                    "color"
+                  ],
+                  "properties": {
+                    "width": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 12
+                    },
+                    "style": {
+                      "enum": [
+                        "solid",
+                        "dashed",
+                        "none"
+                      ]
+                    },
+                    "color": {
+                      "type": "string",
+                      "maxLength": 64
+                    }
+                  }
+                }
+              },
+              "shadows": {
+                "type": "object",
+                "maxProperties": 64,
+                "additionalProperties": {
+                  "type": "string",
+                  "maxLength": 240
+                }
+              },
+              "effects": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "glassOpacity",
+                  "blur",
+                  "glowIntensity",
+                  "ambient"
+                ],
+                "properties": {
+                  "glassOpacity": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "blur": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 40
+                  },
+                  "glowIntensity": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 48
+                  },
+                  "ambient": {
+                    "enum": [
+                      "none",
+                      "scanlines",
+                      "embers",
+                      "arcane"
+                    ]
+                  },
+                  "surfaceTint": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  }
+                }
+              },
+              "animations": {
+                "type": "object",
+                "maxProperties": 64,
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "preset",
+                    "durationSec"
+                  ],
+                  "properties": {
+                    "preset": {
+                      "enum": [
+                        "none",
+                        "fade-in",
+                        "slide-up",
+                        "float",
+                        "pulse-glow",
+                        "shimmer",
+                        "custom"
+                      ]
+                    },
+                    "durationSec": {
+                      "type": "number",
+                      "minimum": 0.2,
+                      "maximum": 12
+                    },
+                    "easing": {
+                      "type": "string",
+                      "maxLength": 64
+                    },
+                    "iterationCount": {
+                      "oneOf": [
+                        {
+                          "type": "number",
+                          "minimum": 1,
+                          "maximum": 100
+                        },
+                        {
+                          "const": "infinite"
+                        }
+                      ]
+                    },
+                    "keyframeName": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z_-][a-zA-Z0-9_-]{0,48}$"
+                    }
+                  }
+                }
+              },
+              "breakpoints": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "compact",
+                  "default",
+                  "wide"
+                ],
+                "properties": {
+                  "compact": {
+                    "type": "number",
+                    "minimum": 320,
+                    "maximum": 900
+                  },
+                  "default": {
+                    "type": "number",
+                    "minimum": 320,
+                    "maximum": 3840
+                  },
+                  "wide": {
+                    "type": "number",
+                    "minimum": 1000,
+                    "maximum": 2560
+                  }
+                }
+              }
+            }
+          },
+          "assetSource": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "assetId",
+                  "url"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "cloud"
+                  },
+                  "assetId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 64
+                  },
+                  "url": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2048
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "blobKey"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "local-idb"
+                  },
+                  "blobKey": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "path"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "builtin-preset"
+                  },
+                  "path": {
+                    "type": "string",
+                    "pattern": "^/launchers/[a-zA-Z0-9._-]+\\.(?:png|jpe?g|webp|gif|avif|bmp|ico)$"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "url"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "external-https"
+                  },
+                  "url": {
+                    "type": "string",
+                    "minLength": 8,
+                    "maxLength": 2048
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "dataUri"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "inline-data"
+                  },
+                  "dataUri": {
+                    "type": "string",
+                    "maxLength": 131072
+                  }
+                }
+              }
+            ]
+          },
+          "assets": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "manifestVersion",
+              "items"
+            ],
+            "properties": {
+              "manifestVersion": {
+                "const": 1
+              },
+              "items": {
+                "type": "object",
+                "maxProperties": 200,
+                "propertyNames": {
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                },
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "kind",
+                    "name",
+                    "mimeType",
+                    "bytes",
+                    "source"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                    },
+                    "kind": {
+                      "enum": [
+                        "image",
+                        "icon",
+                        "svg",
+                        "font"
+                      ]
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 120
+                    },
+                    "mimeType": {
+                      "type": "string",
+                      "minLength": 3,
+                      "maxLength": 120
+                    },
+                    "bytes": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 4194304
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[a-f0-9]{64}$"
+                    },
+                    "width": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 16384
+                    },
+                    "height": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 16384
+                    },
+                    "source": {
+                      "$ref": "#/$defs/assetSource"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "cssDiagnostic": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "code",
+              "severity",
+              "source",
+              "line",
+              "column",
+              "message"
+            ],
+            "properties": {
+              "code": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "severity": {
+                "enum": [
+                  "error",
+                  "warning"
+                ]
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              "line": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "column": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "message": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              }
+            }
+          },
+          "styles": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "globalCss",
+              "componentCss",
+              "nodeCss",
+              "compiled"
+            ],
+            "properties": {
+              "globalCss": {
+                "type": "string",
+                "maxLength": 65536
+              },
+              "componentCss": {
+                "type": "object",
+                "maxProperties": 64,
+                "propertyNames": {
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "maxLength": 16384
+                }
+              },
+              "nodeCss": {
+                "type": "object",
+                "maxProperties": 500,
+                "propertyNames": {
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                },
+                "additionalProperties": {
+                  "type": "string",
+                  "maxLength": 16384
+                }
+              },
+              "compiled": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "compilerVersion",
+                  "scopeId",
+                  "cssHash",
+                  "cssText",
+                  "diagnostics",
+                  "compiledAt"
+                ],
+                "properties": {
+                  "compilerVersion": {
+                    "const": "postcss-scope-v1"
+                  },
+                  "scopeId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]{8,16}$"
+                  },
+                  "cssHash": {
+                    "type": "string",
+                    "maxLength": 64
+                  },
+                  "cssText": {
+                    "type": "string",
+                    "maxLength": 196608
+                  },
+                  "diagnostics": {
+                    "type": "array",
+                    "maxItems": 500,
+                    "items": {
+                      "$ref": "#/$defs/cssDiagnostic"
+                    }
+                  },
+                  "compiledAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  }
+                }
+              }
+            }
+          },
+          "componentDef": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "name",
+              "category",
+              "rootNodeId",
+              "nodes",
+              "propsSchema",
+              "variants",
+              "slots"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "category": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 48
+              },
+              "rootNodeId": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "nodes": {
+                "type": "object",
+                "minProperties": 1,
+                "maxProperties": 50,
+                "propertyNames": {
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                },
+                "additionalProperties": {
+                  "$ref": "#/$defs/node"
+                }
+              },
+              "propsSchema": {
+                "type": "object",
+                "maxProperties": 64,
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "type",
+                    "label"
+                  ],
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "string",
+                        "number",
+                        "boolean",
+                        "color",
+                        "asset",
+                        "enum",
+                        "pageRef",
+                        "url"
+                      ]
+                    },
+                    "label": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64
+                    },
+                    "defaultValue": {},
+                    "options": {
+                      "type": "array",
+                      "maxItems": 64,
+                      "items": {
+                        "type": "string",
+                        "maxLength": 64
+                      }
+                    },
+                    "min": {
+                      "type": "number"
+                    },
+                    "max": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              "variants": {
+                "type": "object",
+                "maxProperties": 32,
+                "propertyNames": {
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                },
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "name"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64
+                    },
+                    "propOverrides": {
+                      "type": "object"
+                    },
+                    "styleOverrides": {
+                      "$ref": "#/$defs/nodeStylePartial"
+                    }
+                  }
+                }
+              },
+              "slots": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                }
+              }
+            }
+          },
+          "widgetManifestRef": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "slug",
+              "name",
+              "version",
+              "source",
+              "capabilities",
+              "configSchema",
+              "defaultConfig",
+              "sandboxPolicy"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "slug": {
+                "type": "string",
+                "pattern": "^[a-z0-9_-]{1,64}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "version": {
+                "type": "string",
+                "pattern": "^\\d+\\.\\d+\\.\\d+(?:-[a-zA-Z0-9.-]+)?$"
+              },
+              "source": {
+                "enum": [
+                  "builtin",
+                  "private",
+                  "inline-bundle",
+                  "marketplace"
+                ]
+              },
+              "bundleHash": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "inlineBundle": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "js"
+                ],
+                "properties": {
+                  "html": {
+                    "type": "string"
+                  },
+                  "js": {
+                    "type": "string"
+                  },
+                  "css": {
+                    "type": "string"
+                  }
+                }
+              },
+              "capabilities": {
+                "type": "array",
+                "uniqueItems": true,
+                "items": {
+                  "enum": [
+                    "launcher.state.read",
+                    "launcher.play",
+                    "launcher.install",
+                    "launcher.stop",
+                    "launcher.openUrl",
+                    "navigation.page",
+                    "serverStatus.read",
+                    "storage.widgetState",
+                    "events.emit",
+                    "console.log"
+                  ]
+                }
+              },
+              "configSchema": {
+                "type": "object"
+              },
+              "defaultConfig": {
+                "type": "object"
+              },
+              "sandboxPolicy": {
+                "const": "allow-scripts"
+              }
+            }
+          },
+          "page": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "slug",
+              "label",
+              "artboard",
+              "rootNodeId"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z0-9_-]{1,32}$",
+                "not": {
+                  "const": "all"
+                }
+              },
+              "slug": {
+                "type": "string",
+                "pattern": "^[a-z0-9_-]{1,32}$"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 48
+              },
+              "isHome": {
+                "type": "boolean"
+              },
+              "artboard": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "width",
+                  "height",
+                  "scaling",
+                  "background"
+                ],
+                "properties": {
+                  "width": {
+                    "type": "integer",
+                    "minimum": 320,
+                    "maximum": 3840,
+                    "default": 960
+                  },
+                  "height": {
+                    "type": "integer",
+                    "minimum": 240,
+                    "maximum": 2160,
+                    "default": 540
+                  },
+                  "scaling": {
+                    "enum": [
+                      "contain",
+                      "cover",
+                      "responsive"
+                    ]
+                  },
+                  "background": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "color",
+                      "overlayOpacity"
+                    ],
+                    "properties": {
+                      "color": {
+                        "type": "string",
+                        "maxLength": 64
+                      },
+                      "assetId": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      },
+                      "overlayOpacity": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 95
+                      },
+                      "gradient": {
+                        "type": "string",
+                        "maxLength": 240
+                      }
+                    }
+                  }
+                }
+              },
+              "rootNodeId": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "responsiveOverrides": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "compact": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "layout": {
+                          "$ref": "#/$defs/nodeLayoutPartial"
+                        },
+                        "style": {
+                          "$ref": "#/$defs/nodeStylePartial"
+                        },
+                        "hidden": {
+                          "type": "boolean"
+                        }
+                      }
+                    }
+                  },
+                  "wide": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "layout": {
+                          "$ref": "#/$defs/nodeLayoutPartial"
+                        },
+                        "style": {
+                          "$ref": "#/$defs/nodeStylePartial"
+                        },
+                        "hidden": {
+                          "type": "boolean"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "nodeLayoutProperties": {
+            "type": "object",
+            "properties": {
+              "mode": {
+                "enum": [
+                  "absolute",
+                  "flex",
+                  "grid"
+                ]
+              },
+              "positionType": {
+                "enum": [
+                  "flow",
+                  "absolute"
+                ]
+              },
+              "x": {
+                "type": "number",
+                "minimum": -400,
+                "maximum": 4240
+              },
+              "y": {
+                "type": "number",
+                "minimum": -400,
+                "maximum": 2560
+              },
+              "w": {
+                "$ref": "#/$defs/dimensionValue"
+              },
+              "h": {
+                "$ref": "#/$defs/dimensionValue"
+              },
+              "minW": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 7680
+              },
+              "maxW": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 7680
+              },
+              "minH": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 4320
+              },
+              "maxH": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 4320
+              },
+              "zIndex": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000
+              },
+              "constraints": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "horizontal",
+                  "vertical"
+                ],
+                "properties": {
+                  "horizontal": {
+                    "enum": [
+                      "start",
+                      "end",
+                      "both",
+                      "center",
+                      "scale"
+                    ]
+                  },
+                  "vertical": {
+                    "enum": [
+                      "top",
+                      "bottom",
+                      "both",
+                      "center",
+                      "scale"
+                    ]
+                  }
+                }
+              },
+              "flex": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "direction"
+                ],
+                "properties": {
+                  "direction": {
+                    "enum": [
+                      "row",
+                      "column"
+                    ]
+                  },
+                  "wrap": {
+                    "enum": [
+                      "nowrap",
+                      "wrap"
+                    ]
+                  },
+                  "justify": {
+                    "enum": [
+                      "start",
+                      "center",
+                      "end",
+                      "between",
+                      "around",
+                      "evenly"
+                    ]
+                  },
+                  "align": {
+                    "enum": [
+                      "start",
+                      "center",
+                      "end",
+                      "stretch",
+                      "baseline"
+                    ]
+                  },
+                  "gap": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 128
+                  },
+                  "padding": {
+                    "type": "array",
+                    "minItems": 4,
+                    "maxItems": 4,
+                    "items": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 128
+                    }
+                  },
+                  "grow": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 12
+                  },
+                  "shrink": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 12
+                  },
+                  "alignSelf": {
+                    "enum": [
+                      "auto",
+                      "start",
+                      "center",
+                      "end",
+                      "stretch"
+                    ]
+                  }
+                }
+              },
+              "grid": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "columns"
+                ],
+                "properties": {
+                  "columns": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "rows": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 200
+                  },
+                  "colGap": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 128
+                  },
+                  "rowGap": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 128
+                  },
+                  "padding": {
+                    "type": "array",
+                    "minItems": 4,
+                    "maxItems": 4,
+                    "items": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 128
+                    }
+                  },
+                  "colSpan": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 12
+                  },
+                  "rowSpan": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 12
+                  }
+                }
+              },
+              "overflow": {
+                "enum": [
+                  "hidden",
+                  "visible",
+                  "auto",
+                  "clip"
+                ]
+              }
+            }
+          },
+          "nodeLayout": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/nodeLayoutProperties"
+              }
+            ],
+            "additionalProperties": false,
+            "required": [
+              "mode",
+              "w",
+              "h",
+              "zIndex"
+            ]
+          },
+          "nodeLayoutPartial": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/nodeLayoutProperties"
+              }
+            ],
+            "additionalProperties": false
+          },
+          "nodeStyleProperties": {
+            "type": "object",
+            "properties": {
+              "bg": {
+                "type": "string",
+                "maxLength": 64
+              },
+              "textColor": {
+                "type": "string",
+                "maxLength": 64
+              },
+              "borderColor": {
+                "type": "string",
+                "maxLength": 64
+              },
+              "borderWidth": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 12
+              },
+              "accentColor": {
+                "type": "string",
+                "maxLength": 64
+              },
+              "radius": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 64
+              },
+              "blur": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 40
+              },
+              "glow": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 48
+              },
+              "shadow": {
+                "type": "string",
+                "maxLength": 240
+              },
+              "opacity": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "rotation": {
+                "type": "number",
+                "minimum": -360,
+                "maximum": 360
+              },
+              "fontPreset": {
+                "enum": [
+                  "system",
+                  "geist",
+                  "mono",
+                  "serif",
+                  "cinzel",
+                  "orbitron",
+                  "rajdhani",
+                  "pixel"
+                ]
+              },
+              "fontSize": {
+                "type": "number",
+                "minimum": 8,
+                "maximum": 96
+              },
+              "fontWeight": {
+                "enum": [
+                  "normal",
+                  "semibold",
+                  "bold",
+                  "black"
+                ]
+              },
+              "lineHeight": {
+                "type": "number",
+                "minimum": 0.8,
+                "maximum": 3
+              },
+              "letterSpacing": {
+                "type": "number",
+                "minimum": -0.1,
+                "maximum": 0.5
+              },
+              "align": {
+                "enum": [
+                  "left",
+                  "center",
+                  "right"
+                ]
+              },
+              "animation": {
+                "enum": [
+                  "none",
+                  "fade-in",
+                  "slide-up",
+                  "float",
+                  "pulse-glow",
+                  "shimmer"
+                ]
+              },
+              "animationDuration": {
+                "type": "number",
+                "minimum": 0.2,
+                "maximum": 12
+              },
+              "classNames": {
+                "type": "array",
+                "maxItems": 16,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z_-][a-zA-Z0-9_-]{0,48}$"
+                }
+              },
+              "tokenBindings": {
+                "type": "object",
+                "maxProperties": 32,
+                "additionalProperties": {
+                  "type": "string",
+                  "maxLength": 96
+                }
+              }
+            }
+          },
+          "nodeStyle": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/nodeStyleProperties"
+              }
+            ],
+            "additionalProperties": false,
+            "required": [
+              "opacity"
+            ]
+          },
+          "nodeStylePartial": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/nodeStyleProperties"
+              }
+            ],
+            "additionalProperties": false
+          },
+          "visibilityCondition": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "always"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "equals"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "hostBusy"
+                  },
+                  "equals": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "equals"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "serverOnline"
+                  },
+                  "equals": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "locales"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "localeIn"
+                  },
+                  "locales": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "$ref": "#/$defs/locale"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "platforms"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "platformIn"
+                  },
+                  "platforms": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "enum": [
+                        "windows-x64",
+                        "linux-x64",
+                        "macos-arm64",
+                        "macos-x64"
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "key",
+                  "value"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "stateEquals"
+                  },
+                  "key": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "value": {
+                    "type": [
+                      "string",
+                      "number",
+                      "boolean"
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "action": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "play"
+                  },
+                  "launchArgs": {
+                    "type": "string",
+                    "maxLength": 256
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "install"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "stop"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "pageId"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "navigatePage"
+                  },
+                  "pageId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9_-]{1,32}$"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "url"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "openUrl"
+                  },
+                  "url": {
+                    "type": "string",
+                    "minLength": 8,
+                    "maxLength": 2048
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "key",
+                  "value"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "setState"
+                  },
+                  "key": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "value": {
+                    "type": [
+                      "string",
+                      "number",
+                      "boolean"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "toggleSettings"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "chooseFolder"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "locale"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "setLocale"
+                  },
+                  "locale": {
+                    "$ref": "#/$defs/locale"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "selfUpdate"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "type",
+                  "widgetNodeId",
+                  "event"
+                ],
+                "properties": {
+                  "type": {
+                    "const": "emitWidgetEvent"
+                  },
+                  "widgetNodeId": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "event": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 64
+                  },
+                  "payload": {
+                    "type": "object"
+                  }
+                }
+              }
+            ]
+          },
+          "interaction": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "trigger",
+              "action"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "trigger": {
+                "enum": [
+                  "click",
+                  "hover",
+                  "focus",
+                  "mount",
+                  "stateChange"
+                ]
+              },
+              "condition": {
+                "$ref": "#/$defs/visibilityCondition"
+              },
+              "action": {
+                "$ref": "#/$defs/action"
+              }
+            }
+          },
+          "node": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "kind",
+              "name",
+              "parentId",
+              "children",
+              "pageScope",
+              "layout",
+              "style",
+              "props",
+              "interactions",
+              "visibility"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "kind": {
+                "enum": [
+                  "container",
+                  "frame",
+                  "text",
+                  "image",
+                  "button",
+                  "icon",
+                  "badge",
+                  "divider",
+                  "slot",
+                  "play-button",
+                  "progress-bar",
+                  "patch-notes",
+                  "status-pill",
+                  "social-bar",
+                  "link-button",
+                  "realm-selector",
+                  "nav-tabs",
+                  "component-instance",
+                  "widget-host"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "parentId": {
+                "oneOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  }
+                ]
+              },
+              "children": {
+                "type": "array",
+                "maxItems": 500,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                }
+              },
+              "pageScope": {
+                "type": "string",
+                "pattern": "^[a-z0-9_-]{1,32}$"
+              },
+              "groupId": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "layout": {
+                "$ref": "#/$defs/nodeLayout"
+              },
+              "style": {
+                "$ref": "#/$defs/nodeStyle"
+              },
+              "props": {
+                "type": "object",
+                "properties": {
+                  "visual": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "barHeight": {
+                        "type": "number",
+                        "minimum": 2,
+                        "maximum": 60
+                      },
+                      "barRadius": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 40
+                      },
+                      "duration": {
+                        "type": "number",
+                        "minimum": 100,
+                        "maximum": 10000
+                      },
+                      "delay": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 10000
+                      },
+                      "transition": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 3000
+                      },
+                      "glowSize": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 48
+                      },
+                      "gradientAngle": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 360
+                      },
+                      "outlineWidth": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 8
+                      },
+                      "shadowX": {
+                        "type": "number",
+                        "minimum": -50,
+                        "maximum": 50
+                      },
+                      "shadowY": {
+                        "type": "number",
+                        "minimum": -50,
+                        "maximum": 50
+                      },
+                      "shadowBlur": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 50
+                      },
+                      "barEffect": {
+                        "type": "string",
+                        "enum": [
+                          "none",
+                          "shine",
+                          "stripes",
+                          "pulse"
+                        ]
+                      },
+                      "entrance": {
+                        "type": "string",
+                        "enum": [
+                          "none",
+                          "fade",
+                          "rise",
+                          "slide",
+                          "zoom"
+                        ]
+                      },
+                      "easing": {
+                        "type": "string",
+                        "enum": [
+                          "linear",
+                          "ease",
+                          "ease-in",
+                          "ease-out",
+                          "ease-in-out"
+                        ]
+                      },
+                      "particles": {
+                        "type": "string",
+                        "enum": [
+                          "none",
+                          "snow",
+                          "embers",
+                          "stars"
+                        ]
+                      },
+                      "hoverAsset": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      },
+                      "pressedAsset": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      },
+                      "disabledAsset": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      },
+                      "loadingAsset": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      },
+                      "trackAsset": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      },
+                      "fillAsset": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      },
+                      "fontAsset": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      },
+                      "showPercent": {
+                        "type": "boolean"
+                      },
+                      "showSpeed": {
+                        "type": "boolean"
+                      },
+                      "showEta": {
+                        "type": "boolean"
+                      },
+                      "showDetail": {
+                        "type": "boolean"
+                      },
+                      "loop": {
+                        "type": "boolean"
+                      },
+                      "trackColor": {
+                        "type": "string",
+                        "pattern": "^#[0-9a-fA-F]{6}$"
+                      },
+                      "fillColor": {
+                        "type": "string",
+                        "pattern": "^#[0-9a-fA-F]{6}$"
+                      },
+                      "glowColor": {
+                        "type": "string",
+                        "pattern": "^#[0-9a-fA-F]{6}$"
+                      },
+                      "gradientFrom": {
+                        "type": "string",
+                        "pattern": "^#[0-9a-fA-F]{6}$"
+                      },
+                      "gradientTo": {
+                        "type": "string",
+                        "pattern": "^#[0-9a-fA-F]{6}$"
+                      },
+                      "outlineColor": {
+                        "type": "string",
+                        "pattern": "^#[0-9a-fA-F]{6}$"
+                      },
+                      "shadowColor": {
+                        "type": "string",
+                        "pattern": "^#[0-9a-fA-F]{6}$"
+                      },
+                      "font": {
+                        "type": "string",
+                        "pattern": "^[\\p{L}\\p{M}\\p{N} -]{1,48}$"
+                      },
+                      "visibleIn": {
+                        "type": "array",
+                        "uniqueItems": true,
+                        "maxItems": 8,
+                        "items": {
+                          "type": "string",
+                          "enum": [
+                            "installing",
+                            "updating",
+                            "repairing",
+                            "ready",
+                            "maintenance",
+                            "error",
+                            "uninstalled",
+                            "running"
+                          ]
+                        }
+                      },
+                      "timeline": {
+                        "type": "array",
+                        "maxItems": 8,
+                        "items": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "at": {
+                              "type": "number",
+                              "minimum": 0,
+                              "maximum": 100
+                            },
+                            "x": {
+                              "type": "number",
+                              "minimum": -960,
+                              "maximum": 960
+                            },
+                            "y": {
+                              "type": "number",
+                              "minimum": -960,
+                              "maximum": 960
+                            },
+                            "scale": {
+                              "type": "number",
+                              "minimum": 0.1,
+                              "maximum": 4
+                            },
+                            "opacity": {
+                              "type": "number",
+                              "minimum": 0,
+                              "maximum": 1
+                            },
+                            "rotate": {
+                              "type": "number",
+                              "minimum": -360,
+                              "maximum": 360
+                            }
+                          },
+                          "required": [
+                            "at",
+                            "x",
+                            "y",
+                            "scale",
+                            "opacity",
+                            "rotate"
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  "stateScreen": {
+                    "type": "string",
+                    "enum": [
+                      "installing",
+                      "updating",
+                      "repairing",
+                      "ready",
+                      "maintenance",
+                      "error",
+                      "uninstalled",
+                      "running"
+                    ]
+                  },
+                  "transferOnly": {
+                    "type": "boolean"
+                  },
+                  "hideDuringTransfer": {
+                    "type": "boolean"
+                  }
+                }
+              },
+              "instance": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "componentId",
+                  "propOverrides"
+                ],
+                "properties": {
+                  "componentId": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "variantId": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "propOverrides": {
+                    "type": "object"
+                  },
+                  "slotOverrides": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                      }
+                    }
+                  },
+                  "nodeOverrides": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "style": {
+                          "$ref": "#/$defs/nodeStylePartial"
+                        },
+                        "props": {
+                          "type": "object"
+                        },
+                        "visibility": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "properties": {
+                            "hidden": {
+                              "type": "boolean"
+                            },
+                            "locked": {
+                              "type": "boolean"
+                            },
+                            "condition": {
+                              "$ref": "#/$defs/visibilityCondition"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "widget": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "widgetId",
+                  "config"
+                ],
+                "properties": {
+                  "widgetId": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "config": {
+                    "type": "object"
+                  }
+                }
+              },
+              "interactions": {
+                "type": "array",
+                "maxItems": 24,
+                "items": {
+                  "$ref": "#/$defs/interaction"
+                }
+              },
+              "visibility": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "hidden",
+                  "locked"
+                ],
+                "properties": {
+                  "hidden": {
+                    "type": "boolean"
+                  },
+                  "locked": {
+                    "type": "boolean"
+                  },
+                  "condition": {
+                    "$ref": "#/$defs/visibilityCondition"
+                  }
+                }
+              }
+            }
+          },
+          "navItem": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "label",
+              "target"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60
+              },
+              "icon": {
+                "enum": [
+                  "none",
+                  "play",
+                  "rocket",
+                  "sword",
+                  "shield",
+                  "sparkles",
+                  "flame",
+                  "globe",
+                  "discord",
+                  "youtube",
+                  "twitch",
+                  "download",
+                  "settings",
+                  "crown",
+                  "cpu",
+                  "gamepad"
+                ]
+              },
+              "customIconAssetId": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+              },
+              "target": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "pageId"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "const": "page"
+                      },
+                      "pageId": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9_-]{1,32}$"
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "url"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "const": "https"
+                      },
+                      "url": {
+                        "type": "string",
+                        "minLength": 8,
+                        "maxLength": 2048
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "action"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "const": "action"
+                      },
+                      "action": {
+                        "$ref": "#/$defs/action"
+                      }
+                    }
+                  }
+                ]
+              },
+              "activeWhen": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "pageId"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "const": "page"
+                      },
+                      "pageId": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9_-]{1,32}$"
+                      }
+                    }
+                  },
+                  {
+                    "$ref": "#/$defs/visibilityCondition"
+                  }
+                ]
+              },
+              "visibleWhen": {
+                "$ref": "#/$defs/visibilityCondition"
+              },
+              "children": {
+                "type": "array",
+                "maxItems": 24,
+                "items": {
+                  "$ref": "#/$defs/navItem"
+                }
+              }
+            }
+          },
+          "navigation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "menus"
+            ],
+            "properties": {
+              "menus": {
+                "type": "object",
+                "maxProperties": 32,
+                "propertyNames": {
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                },
+                "additionalProperties": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "name",
+                    "orientation",
+                    "items"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                    },
+                    "name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64
+                    },
+                    "orientation": {
+                      "enum": [
+                        "horizontal",
+                        "vertical"
+                      ]
+                    },
+                    "style": {
+                      "enum": [
+                        "tabs",
+                        "sidebar",
+                        "rail",
+                        "pills",
+                        "dropdown"
+                      ]
+                    },
+                    "items": {
+                      "type": "array",
+                      "maxItems": 32,
+                      "items": {
+                        "$ref": "#/$defs/navItem"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "templateLink": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "templateId",
+              "layoutStructure",
+              "layoutMode",
+              "activeLens",
+              "detachedNodeIds",
+              "lastSyncedHash",
+              "params"
+            ],
+            "properties": {
+              "templateId": {
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi",
+                  "cinematic",
+                  "community",
+                  "library"
+                ]
+              },
+              "layoutStructure": {
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "layoutMode": {
+                "enum": [
+                  "cinematic",
+                  "community",
+                  "library"
+                ]
+              },
+              "activeLens": {
+                "enum": [
+                  "template",
+                  "freeform",
+                  "code"
+                ]
+              },
+              "detachedNodeIds": {
+                "type": "array",
+                "maxItems": 500,
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                }
+              },
+              "lastSyncedHash": {
+                "type": "string",
+                "maxLength": 64
+              },
+              "params": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "playPosition",
+                  "playSize",
+                  "playLabel",
+                  "socialPosition",
+                  "socialSize",
+                  "socialStyle",
+                  "updatesPosition",
+                  "widgetOrder",
+                  "enabledWidgets",
+                  "socials",
+                  "fontStyle",
+                  "titleScale",
+                  "padding"
+                ],
+                "properties": {
+                  "playPosition": {
+                    "enum": [
+                      "left",
+                      "center",
+                      "right"
+                    ]
+                  },
+                  "playSize": {
+                    "enum": [
+                      "sm",
+                      "md",
+                      "lg",
+                      "xl"
+                    ]
+                  },
+                  "playLabel": {
+                    "type": "string",
+                    "maxLength": 32
+                  },
+                  "socialPosition": {
+                    "enum": [
+                      "top",
+                      "bottom",
+                      "sidebar",
+                      "floating"
+                    ]
+                  },
+                  "socialSize": {
+                    "enum": [
+                      "sm",
+                      "md",
+                      "lg"
+                    ]
+                  },
+                  "socialStyle": {
+                    "enum": [
+                      "icons",
+                      "labels",
+                      "pills"
+                    ]
+                  },
+                  "updatesPosition": {
+                    "enum": [
+                      "left",
+                      "right",
+                      "bottom",
+                      "hidden"
+                    ]
+                  },
+                  "widgetOrder": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "uniqueItems": true,
+                    "items": {
+                      "enum": [
+                        "status",
+                        "patchNotes",
+                        "socials"
+                      ]
+                    }
+                  },
+                  "enabledWidgets": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "status",
+                      "patchNotes",
+                      "socials"
+                    ],
+                    "properties": {
+                      "status": {
+                        "type": "boolean"
+                      },
+                      "patchNotes": {
+                        "type": "boolean"
+                      },
+                      "socials": {
+                        "type": "boolean"
+                      }
+                    }
+                  },
+                  "socials": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "discord",
+                      "youtube",
+                      "x",
+                      "twitch"
+                    ],
+                    "properties": {
+                      "discord": {
+                        "type": "boolean"
+                      },
+                      "youtube": {
+                        "type": "boolean"
+                      },
+                      "x": {
+                        "type": "boolean"
+                      },
+                      "twitch": {
+                        "type": "boolean"
+                      }
+                    }
+                  },
+                  "fontStyle": {
+                    "enum": [
+                      "sans",
+                      "mono",
+                      "serif",
+                      "display"
+                    ]
+                  },
+                  "titleScale": {
+                    "type": "number",
+                    "minimum": 0.75,
+                    "maximum": 1.45
+                  },
+                  "padding": {
+                    "type": "number",
+                    "minimum": 10,
+                    "maximum": 40
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "StudioOperation": {
+        "type": "object",
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "buildFromParts",
+              "setNodeStyle",
+              "setNodeProps",
+              "upsertAsset",
+              "deleteAsset",
+              "node.create",
+              "node.update",
+              "node.move",
+              "node.reparent",
+              "node.delete",
+              "node.duplicate",
+              "node.group",
+              "node.ungroup",
+              "page.create",
+              "page.update",
+              "page.delete",
+              "page.reorder",
+              "token.set",
+              "token.delete",
+              "style.setGlobalCss",
+              "style.setNodeCss",
+              "component.create",
+              "component.update",
+              "component.instantiate",
+              "component.detach",
+              "widget.attach",
+              "widget.configure",
+              "navigation.update",
+              "interaction.set",
+              "localization.set",
+              "theme.convertTemplateToFreeform",
+              "metadata.update"
+            ]
+          },
+          "parts": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": false,
+            "description": "buildFromParts on a blank project. Choose each group independently. Omit groups to leave them out.",
+            "properties": {
+              "layout": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "background": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "identity": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "navigation": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "play": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "progress": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "news": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "patches": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "profiles": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "community": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              },
+              "settings": {
+                "type": "string",
+                "enum": [
+                  "rpg",
+                  "mmorpg",
+                  "fps",
+                  "minecraft",
+                  "scifi"
+                ]
+              }
+            }
+          },
+          "style": {
+            "type": "object",
+            "properties": {
+              "classNames": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "setNodeStyle uses ting-kit, ting-kit-<design> and ting-kit-<role>. Roles include home, inner, nav, crest, dock, banner, insignia, brand, story, choice, version, launch, status, transfer, release, thumb, history, title, kicker, illustration, row, date, rowname, action, copy, profiles, socials."
+              }
+            }
+          },
+          "props": {
+            "type": "object",
+            "description": "setNodeProps merges at the top level. Include the complete visual object when changing effects.",
+            "properties": {
+              "assetId": {
+                "type": "string"
+              },
+              "visual": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "barHeight": {
+                    "type": "number",
+                    "minimum": 2,
+                    "maximum": 60
+                  },
+                  "barRadius": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 40
+                  },
+                  "duration": {
+                    "type": "number",
+                    "minimum": 100,
+                    "maximum": 10000
+                  },
+                  "delay": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10000
+                  },
+                  "transition": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 3000
+                  },
+                  "glowSize": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 48
+                  },
+                  "gradientAngle": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 360
+                  },
+                  "outlineWidth": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 8
+                  },
+                  "shadowX": {
+                    "type": "number",
+                    "minimum": -50,
+                    "maximum": 50
+                  },
+                  "shadowY": {
+                    "type": "number",
+                    "minimum": -50,
+                    "maximum": 50
+                  },
+                  "shadowBlur": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 50
+                  },
+                  "barEffect": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "shine",
+                      "stripes",
+                      "pulse"
+                    ]
+                  },
+                  "entrance": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "fade",
+                      "rise",
+                      "slide",
+                      "zoom"
+                    ]
+                  },
+                  "easing": {
+                    "type": "string",
+                    "enum": [
+                      "linear",
+                      "ease",
+                      "ease-in",
+                      "ease-out",
+                      "ease-in-out"
+                    ]
+                  },
+                  "particles": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "snow",
+                      "embers",
+                      "stars"
+                    ]
+                  },
+                  "hoverAsset": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "pressedAsset": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "disabledAsset": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "loadingAsset": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "trackAsset": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "fillAsset": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "fontAsset": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,64}$"
+                  },
+                  "showPercent": {
+                    "type": "boolean"
+                  },
+                  "showSpeed": {
+                    "type": "boolean"
+                  },
+                  "showEta": {
+                    "type": "boolean"
+                  },
+                  "showDetail": {
+                    "type": "boolean"
+                  },
+                  "loop": {
+                    "type": "boolean"
+                  },
+                  "trackColor": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  },
+                  "fillColor": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  },
+                  "glowColor": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  },
+                  "gradientFrom": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  },
+                  "gradientTo": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  },
+                  "outlineColor": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  },
+                  "shadowColor": {
+                    "type": "string",
+                    "pattern": "^#[0-9a-fA-F]{6}$"
+                  },
+                  "font": {
+                    "type": "string",
+                    "pattern": "^[\\p{L}\\p{M}\\p{N} -]{1,48}$"
+                  },
+                  "visibleIn": {
+                    "type": "array",
+                    "uniqueItems": true,
+                    "maxItems": 8,
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "installing",
+                        "updating",
+                        "repairing",
+                        "ready",
+                        "maintenance",
+                        "error",
+                        "uninstalled",
+                        "running"
+                      ]
+                    }
+                  },
+                  "timeline": {
+                    "type": "array",
+                    "maxItems": 8,
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "properties": {
+                        "at": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 100
+                        },
+                        "x": {
+                          "type": "number",
+                          "minimum": -960,
+                          "maximum": 960
+                        },
+                        "y": {
+                          "type": "number",
+                          "minimum": -960,
+                          "maximum": 960
+                        },
+                        "scale": {
+                          "type": "number",
+                          "minimum": 0.1,
+                          "maximum": 4
+                        },
+                        "opacity": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1
+                        },
+                        "rotate": {
+                          "type": "number",
+                          "minimum": -360,
+                          "maximum": 360
+                        }
+                      },
+                      "required": [
+                        "at",
+                        "x",
+                        "y",
+                        "scale",
+                        "opacity",
+                        "rotate"
+                      ]
+                    }
+                  }
+                }
+              },
+              "stateScreen": {
+                "type": "string",
+                "enum": [
+                  "installing",
+                  "updating",
+                  "repairing",
+                  "ready",
+                  "maintenance",
+                  "error",
+                  "uninstalled",
+                  "running"
+                ],
+                "description": "Assign one page root to each state."
+              },
+              "transferOnly": {
+                "type": "boolean"
+              },
+              "hideDuringTransfer": {
+                "type": "boolean"
+              }
+            }
+          },
+          "nodeId": {
+            "type": "string"
+          },
+          "parentId": {
+            "type": "string"
+          },
+          "pageId": {
+            "type": "string"
+          },
+          "componentId": {
+            "type": "string"
+          },
+          "widgetId": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "value": {},
+          "patch": {
+            "type": "object"
+          },
+          "css": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      },
+      "WidgetManifestV1": {
+        "type": "object",
+        "required": [
+          "schemaVersion",
+          "id",
+          "slug",
+          "name",
+          "version",
+          "capabilities",
+          "sandboxPolicy"
+        ],
+        "properties": {
+          "schemaVersion": {
+            "const": "ting.widget.v1"
+          },
+          "id": {
+            "type": "string"
+          },
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sandboxPolicy": {
+            "const": "allow-scripts"
+          },
+          "defaultConfig": {
+            "type": "object"
+          },
+          "configSchema": {
+            "type": "object"
+          },
+          "inlineBundle": {
+            "type": "object",
+            "properties": {
+              "html": {
+                "type": "string"
+              },
+              "css": {
+                "type": "string"
+              },
+              "js": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "paths": {
+    "/api/v1/games/{game}/launcher": {
+      "get": {
+        "tags": [
+          "Launcher"
+        ],
+        "summary": "Fetch public launcher theme, branding, localized news, and active stable release metadata",
+        "description": "Allows custom launchers and web portals to read live Studio Designer branding, editorMode (template or freeform), optional freeform scene payload (supporting PNG, JPEG, WebP, GIF, AVIF, BMP, and ICO artwork), localized patch notes, notices, and the active stable channel manifest URL without embedding secrets.",
+        "parameters": [
+          {
+            "name": "game",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "locale",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "en",
+                "de",
+                "es",
+                "it",
+                "ar",
+                "zh",
+                "ja",
+                "ko",
+                "fr",
+                "pl"
+              ]
+            }
+          },
+          {
+            "name": "platform",
+            "in": "query",
+            "required": false,
+            "description": "Optional target OS/architecture for the active stable release pointer (defaults to windows-x64).",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "windows-x64",
+                "linux-x64"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Localized public launcher configuration and release status",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "schema": {
+                      "type": "string",
+                      "example": "ting.launcher-meta.v1"
+                    },
+                    "gameId": {
+                      "type": "string",
+                      "format": "uuid"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "locale": {
+                      "type": "string",
+                      "enum": [
+                        "en",
+                        "de",
+                        "es",
+                        "it",
+                        "ar",
+                        "zh",
+                        "ja",
+                        "ko",
+                        "fr",
+                        "pl"
+                      ]
+                    },
+                    "editorMode": {
+                      "type": "string",
+                      "enum": [
+                        "template",
+                        "freeform"
+                      ]
+                    },
+                    "project": {
+                      "$ref": "#/components/schemas/StudioProjectV1"
+                    },
+                    "scene": {
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    },
+                    "theme": {
+                      "type": "object"
+                    },
+                    "content": {
+                      "type": "object",
+                      "properties": {
+                        "news": {
+                          "type": "string"
+                        },
+                        "newsIsDefault": {
+                          "type": "boolean",
+                          "description": "True for the built-in announcement that follows the launcher language."
+                        },
+                        "notice": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "discordRpc": {
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    },
+                    "channels": {
+                      "type": "object"
+                    }
+                  }
+                },
+                "example": {
+                  "schema": "ting.launcher-meta.v1",
+                  "gameId": "3d9b8f34-12a4-4f10-81c2-9f4e71e4b821",
+                  "name": "Ember Relay",
+                  "locale": "en",
+                  "editorMode": "template",
+                  "scene": null,
+                  "theme": {
+                    "template": "cinematic",
+                    "brand": "Ember Relay",
+                    "accent": "#10B981",
+                    "logoUrl": "https://cdn.example.com/logo.png",
+                    "backgroundUrl": "https://cdn.example.com/bg.jpg",
+                    "discordUrl": "https://discord.gg/BPAcHywYRj",
+                    "showStatus": true
+                  },
+                  "content": {
+                    "news": "Season 2 Patch 1.4.0 is live with ranked matchmaking.",
+                    "newsIsDefault": false,
+                    "notice": "Maintenance window complete."
+                  },
+                  "discordRpc": {
+                    "enabled": true,
+                    "applicationId": "123456789012345678",
+                    "details": "Season 2: Skyforge Citadel",
+                    "state": "Ready in Launcher",
+                    "downloadingState": "Updating build...",
+                    "playingState": "Exploring Skyforge",
+                    "largeImageKey": "ember_relay_logo",
+                    "showTimestamp": true
+                  },
+                  "channels": {
+                    "stable": {
+                      "releaseId": "b7e4c1d2-9c31-4287-a8de-27a61c00e551",
+                      "updatedAt": "2026-12-06T02:15:00.000Z",
+                      "manifestUrl": "https://ting.gg/api/v1/games/3d9b8f34-12a4-4f10-81c2-9f4e71e4b821/channels/stable?platform=windows-x64"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Game not found"
+          }
+        },
+        "operationId": "getLauncherMeta"
+      }
+    },
+    "/api/v1/games/{game}/status": {
+      "get": {
+        "tags": [
+          "Launcher"
+        ],
+        "summary": "Fetch live game server status (players, ping, online state)",
+        "description": "Server-side cached (30s) SSRF-protected proxy that queries the HTTPS status endpoint configured on the game launcher scene `status-pill` node.",
+        "parameters": [
+          {
+            "name": "game",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Normalized live server status (or `{ ok: true, configured: false }` if unconfigured)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "ok": true,
+                  "configured": true,
+                  "online": true,
+                  "players": 142,
+                  "maxPlayers": 500,
+                  "pingMs": 24,
+                  "label": "EU Realm Online",
+                  "checkedAt": "2026-12-10T02:00:00.000Z"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Game not found"
+          }
+        },
+        "operationId": "getGameStatus"
+      }
+    },
+    "/api/v1/games/{game}/channels/{channel}": {
+      "get": {
+        "tags": [
+          "Delivery"
+        ],
+        "security": [],
+        "summary": "Fetch the signed stable channel manifest",
+        "description": "Public stable channel only.",
+        "parameters": [
+          {
+            "name": "game",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "channel",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "stable"
+              ]
+            }
+          },
+          {
+            "name": "check",
+            "in": "query",
+            "required": false,
+            "description": "Startup check",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "1"
+              ]
+            }
+          },
+          {
+            "name": "platform",
+            "in": "query",
+            "required": false,
+            "description": "Optional target OS/architecture manifest selector (defaults to windows-x64).",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "windows-x64",
+                "linux-x64"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Signed RSA-SHA256 release manifest envelope"
+          },
+          "402": {
+            "description": "Workspace subscription is paused; manifest delivery suspended"
+          },
+          "404": {
+            "description": "Game or active channel release not found"
+          }
+        },
+        "operationId": "getChannelManifest"
+      }
+    },
+    "/api/v1/launcher/latest": {
+      "get": {
+        "tags": [
+          "Launcher"
+        ],
+        "summary": "Fetch launcher metadata for the selected platform",
+        "description": "Get installer metadata as JSON for the selected desktop platform.",
+        "parameters": [
+          {
+            "name": "platform",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "windows-x64",
+                "linux-x64"
+              ],
+              "default": "windows-x64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Installer metadata",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "platform": {
+                      "type": "string",
+                      "enum": [
+                        "windows-x64",
+                        "linux-x64"
+                      ],
+                      "default": "windows-x64"
+                    },
+                    "schema": {
+                      "type": "string",
+                      "example": "ting.launcher-update.v1"
+                    },
+                    "version": {
+                      "type": "string",
+                      "example": "1.0.0"
+                    },
+                    "sha256": {
+                      "type": "string"
+                    },
+                    "bytes": {
+                      "type": "integer"
+                    },
+                    "downloadUrl": {
+                      "type": "string",
+                      "format": "uri"
+                    }
+                  }
+                },
+                "example": {
+                  "schema": "ting.launcher-update.v1",
+                  "platform": "windows-x64",
+                  "version": "1.0.0",
+                  "sha256": "84f97d45e3c2109a4b7f82d91024c6b17f5e8a9c11304f2a6d8e9102a3b4c5d6",
+                  "bytes": 18432000,
+                  "downloadUrl": "https://ting.gg/api/v1/launcher/TingLauncher.exe"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Unknown platform"
+          },
+          "404": {
+            "description": "Launcher unavailable for this platform"
+          },
+          "503": {
+            "description": "Installer unavailable"
+          }
+        },
+        "operationId": "getLatestLauncherBinary"
+      }
+    },
+    "/api/v1/publisher/drafts": {
+      "post": {
+        "tags": [
+          "Publishing"
+        ],
+        "summary": "Create a folder release draft",
+        "description": "Create or idempotently reuse a release draft for a specific game and channel before staging build objects.",
+        "security": [
+          {
+            "PublisherBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "game",
+                  "channel",
+                  "requestId",
+                  "inventory"
+                ],
+                "properties": {
+                  "game": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "channel": {
+                    "type": "string",
+                    "enum": [
+                      "test",
+                      "stable"
+                    ]
+                  },
+                  "platform": {
+                    "type": "string",
+                    "enum": [
+                      "windows-x64",
+                      "linux-x64"
+                    ],
+                    "default": "windows-x64",
+                    "description": "Optional target OS/architecture for the build (defaults to windows-x64)."
+                  },
+                  "requestId": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "releaseName": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120,
+                    "description": "Optional human-readable release name (1–120 chars, e.g. \"v1.4.2 — Winter Patch\")."
+                  },
+                  "releaseNotes": {
+                    "type": "string",
+                    "maxLength": 2000,
+                    "description": "Optional release changelog or patch notes (0–2000 chars)."
+                  },
+                  "inventory": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "version",
+                      "files",
+                      "executable",
+                      "workingDirectory"
+                    ],
+                    "properties": {
+                      "version": {
+                        "type": "integer",
+                        "enum": [
+                          1
+                        ]
+                      },
+                      "executable": {
+                        "type": "string"
+                      },
+                      "workingDirectory": {
+                        "type": "string"
+                      },
+                      "files": {
+                        "type": "array",
+                        "minItems": 1,
+                        "items": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": [
+                            "path",
+                            "size",
+                            "sha256"
+                          ],
+                          "properties": {
+                            "path": {
+                              "type": "string"
+                            },
+                            "size": {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            "sha256": {
+                              "type": "string",
+                              "pattern": "^[0-9a-f]{64}$"
+                            }
+                          }
+                        },
+                        "maxItems": 10000
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Draft created or reused idempotently"
+          },
+          "400": {
+            "description": "Invalid draft payload, platform, or inventory"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "402": {
+            "description": "Workspace subscription is paused or inactive; uploads suspended"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Idempotency conflict or active draft limit reached"
+          },
+          "429": {
+            "description": "Publisher request limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "createPublisherDraft",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/publisher/drafts/{draft}": {
+      "get": {
+        "tags": [
+          "Publishing"
+        ],
+        "summary": "Inspect a release draft status and staged objects",
+        "security": [
+          {
+            "PublisherBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "draft",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "game",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "channel",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "test",
+                "stable"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Draft details and file attachment status"
+          },
+          "400": {
+            "description": "Invalid input"
+          },
+          "401": {
+            "description": "Publisher token required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "429": {
+            "description": "Publisher request limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "getPublisherDraft"
+      },
+      "post": {
+        "tags": [
+          "Publishing"
+        ],
+        "summary": "Attach files, seal, cancel, or publish a draft",
+        "description": "Attach, seal, cancel or publish a draft. Publishing makes the release live on the selected channel. Request human approval for the target game, channel and draft first.",
+        "security": [
+          {
+            "PublisherBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "draft",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "game",
+                  "channel",
+                  "action"
+                ],
+                "properties": {
+                  "game": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "channel": {
+                    "type": "string",
+                    "enum": [
+                      "test",
+                      "stable"
+                    ]
+                  },
+                  "action": {
+                    "type": "string",
+                    "enum": [
+                      "attach",
+                      "seal",
+                      "cancel",
+                      "publish"
+                    ]
+                  },
+                  "path": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Action completed"
+          },
+          "400": {
+            "description": "Invalid input"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "402": {
+            "description": "Workspace subscription is paused or inactive"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Draft state conflict or incomplete files"
+          },
+          "429": {
+            "description": "Publisher request limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "updatePublisherDraft",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/publisher/promotions": {
+      "post": {
+        "tags": [
+          "Publishing"
+        ],
+        "summary": "Create a retained object from a measured upload",
+        "description": "Copy a verified upload to retained storage. This does not publish a release or change the active channel.",
+        "security": [
+          {
+            "PublisherBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "game",
+                  "channel",
+                  "sourceId",
+                  "requestId"
+                ],
+                "properties": {
+                  "game": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "channel": {
+                    "type": "string",
+                    "enum": [
+                      "test",
+                      "stable"
+                    ]
+                  },
+                  "sourceId": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "requestId": {
+                    "type": "string",
+                    "format": "uuid"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Promotion job created or reused"
+          },
+          "400": {
+            "description": "Invalid promotion payload"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "402": {
+            "description": "Workspace subscription is paused or inactive"
+          },
+          "404": {
+            "description": "Game or source upload not found"
+          },
+          "409": {
+            "description": "Quota exceeded, source not measured, or idempotency conflict"
+          },
+          "429": {
+            "description": "Publisher request limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "createPublisherPromotion",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/projects": {
+      "get": {
+        "tags": [
+          "Studio Projects"
+        ],
+        "summary": "List workspace Ting Studio projects",
+        "description": "Returns cursor-paginated unarchived Ting Studio projects accessible to the credential, including active revision pointers and workspace entitlements.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "description": "Opaque cursor for pagination",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Page size (1..100)",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Paginated project list",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "listStudioProjects"
+      },
+      "post": {
+        "tags": [
+          "Studio Projects"
+        ],
+        "summary": "Create a free Ting Studio draft project",
+        "description": "Creates a draft launcher project seeded with a canonical ting.studio-project.v1 document from blank or a starter template.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "workspaceId": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "slug": {
+                    "type": "string",
+                    "maxLength": 64
+                  },
+                  "template": {
+                    "type": "string",
+                    "description": "Use blank for a new empty canvas."
+                  },
+                  "defaultLocale": {
+                    "type": "string"
+                  },
+                  "project": {
+                    "$ref": "#/components/schemas/StudioProjectV1"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Draft project created with initial revision 1",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "createStudioProject",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/projects/{project}": {
+      "get": {
+        "tags": [
+          "Studio Projects"
+        ],
+        "summary": "Inspect a Ting Studio project document",
+        "description": "Fetches a project with ETag \"rev-<N>\". Use ?view=summary, ?view=full, or ?view=page&pageId=<id> to bound payload size.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "project",
+            "in": "path",
+            "required": true,
+            "description": "Studio project UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "required": false,
+            "description": "Projection mode",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "summary",
+                "full",
+                "page"
+              ]
+            }
+          },
+          {
+            "name": "pageId",
+            "in": "query",
+            "required": false,
+            "description": "Page ID when view=page",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Canonical Ting Studio project representation",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted revision ETag (\"rev-<N>\")."
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "getStudioProject"
+      }
+    },
+    "/api/v1/studio/projects/{project}/validate": {
+      "post": {
+        "tags": [
+          "Studio Projects"
+        ],
+        "summary": "Validate a Ting Studio project and run preflight",
+        "description": "Runs canonical schema validation, layout bounds, navigation checks, CSS AST compilation, widget manifest audit, and release preflight.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "project",
+            "in": "path",
+            "required": true,
+            "description": "Studio project UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [],
+                "properties": {
+                  "project": {
+                    "$ref": "#/components/schemas/StudioProjectV1"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Structured validation and preflight diagnostics"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "validateStudioProject",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/projects/{project}/operations": {
+      "post": {
+        "tags": [
+          "Design Operations"
+        ],
+        "summary": "Apply transactional design operations batch",
+        "description": "Applies up to 250 atomic design operations with optimistic concurrency (If-Match / baseRevision), Idempotency-Key deduplication, dryRun preview, and all-or-nothing rollback on validation or CSS errors.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "project",
+            "in": "path",
+            "required": true,
+            "description": "Studio project UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "operations"
+                ],
+                "properties": {
+                  "baseRevision": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "idempotencyKey": {
+                    "type": "string",
+                    "minLength": 8,
+                    "maxLength": 128
+                  },
+                  "sessionId": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "summary": {
+                    "type": "string",
+                    "maxLength": 200
+                  },
+                  "dryRun": {
+                    "type": "boolean"
+                  },
+                  "operations": {
+                    "type": "array",
+                    "minItems": 1,
+                    "maxItems": 250,
+                    "items": {
+                      "$ref": "#/components/schemas/StudioOperation"
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Dry-run diff summary and diagnostics"
+          },
+          "201": {
+            "description": "Operations committed as immutable revision N + 1",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                },
+                "description": "Quoted revision ETag (\"rev-<N+1>\")."
+              }
+            }
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "applyStudioOperations",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/css/compile": {
+      "post": {
+        "tags": [
+          "Assets & CSS"
+        ],
+        "summary": "Compile and scope Ting Studio CSS via AST compiler",
+        "description": "Stateless PostCSS AST compilation returning scoped CSS, SHA-256 hash, diagnostics, and rejected rules.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "globalCss"
+                ],
+                "properties": {
+                  "scopeId": {
+                    "type": "string"
+                  },
+                  "globalCss": {
+                    "type": "string"
+                  },
+                  "componentCss": {
+                    "type": "object"
+                  },
+                  "nodeCss": {
+                    "type": "object"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Compiled scoped CSS and diagnostics"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "compileStudioCss",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/templates": {
+      "get": {
+        "tags": [
+          "Components & Templates"
+        ],
+        "summary": "List official, community, and workspace templates",
+        "security": [
+          {},
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "scope",
+            "in": "query",
+            "required": false,
+            "description": "Template visibility scope",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "official",
+                "community",
+                "workspace",
+                "all"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Templates list"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "listStudioTemplates"
+      }
+    },
+    "/api/v1/studio/templates/{template}/apply": {
+      "post": {
+        "tags": [
+          "Components & Templates"
+        ],
+        "summary": "Apply a template to a project as a new draft revision",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "template",
+            "in": "path",
+            "required": true,
+            "description": "Template ID or UUID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "projectId"
+                ],
+                "properties": {
+                  "projectId": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "baseRevision": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "preserveContent": {
+                    "type": "boolean"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Template applied as new draft revision"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "applyStudioTemplate",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/widgets": {
+      "get": {
+        "tags": [
+          "Widgets"
+        ],
+        "summary": "List sandboxed widgets",
+        "description": "Lists built-in starter widgets, private workspace widgets, and published community widgets.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "scope",
+            "in": "query",
+            "required": false,
+            "description": "Widget catalog scope",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "workspace",
+                "official",
+                "community",
+                "all"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Widget catalog list"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "listStudioWidgets"
+      }
+    },
+    "/api/v1/studio/widgets/{widget}/validate": {
+      "post": {
+        "tags": [
+          "Widgets"
+        ],
+        "summary": "Validate widget manifest, security rules, and capabilities",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "widget",
+            "in": "path",
+            "required": true,
+            "description": "Widget ID or UUID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [],
+                "properties": {
+                  "manifest": {
+                    "$ref": "#/components/schemas/WidgetManifestV1"
+                  },
+                  "inlineBundle": {
+                    "type": "object",
+                    "properties": {
+                      "html": {
+                        "type": "string"
+                      },
+                      "css": {
+                        "type": "string"
+                      },
+                      "js": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Widget validation diagnostics"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "validateStudioWidget",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/components": {
+      "get": {
+        "tags": [
+          "Components & Templates"
+        ],
+        "summary": "List reusable Ting Studio components",
+        "description": "Returns built-in starter components and/or workspace reusable component definitions.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "scope",
+            "in": "query",
+            "required": false,
+            "description": "Component source filter",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "builtin",
+                "workspace",
+                "all"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Component catalog"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "listStudioComponents"
+      }
+    },
+    "/api/v1/studio/projects/{project}/assets": {
+      "get": {
+        "tags": [
+          "Assets & CSS"
+        ],
+        "summary": "List project assets and storage allowance",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "project",
+            "in": "path",
+            "required": true,
+            "description": "Studio project UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Project assets list and usage"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "listStudioAssets"
+      }
+    },
+    "/api/v1/studio/projects/{project}/preview": {
+      "post": {
+        "tags": [
+          "AI Sessions & Previews"
+        ],
+        "summary": "Create a revocable short-lived live preview grant",
+        "description": "Mints a 15–60 minute signed preview URL with optional simulated hostState for Free or Paid workspaces.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "project",
+            "in": "path",
+            "required": true,
+            "description": "Studio project UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [],
+                "properties": {
+                  "revisionId": {
+                    "type": "string",
+                    "format": "uuid"
+                  },
+                  "ttlMinutes": {
+                    "type": "integer",
+                    "minimum": 15,
+                    "maximum": 60
+                  },
+                  "simulatedHostState": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "activity": {
+                        "type": "string",
+                        "enum": [
+                          "installing",
+                          "updating",
+                          "repairing",
+                          "ready",
+                          "maintenance",
+                          "error",
+                          "uninstalled",
+                          "running"
+                        ]
+                      },
+                      "busy": {
+                        "type": "boolean"
+                      },
+                      "progressPercent": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "bytesPerSecond": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000000000
+                      },
+                      "etaSeconds": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 31536000
+                      }
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Preview grant and URL created"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "createStudioPreview",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/projects/{project}/ai-sessions": {
+      "post": {
+        "tags": [
+          "AI Sessions & Previews"
+        ],
+        "summary": "Start a tracked AI engineering session for a project",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "project",
+            "in": "path",
+            "required": true,
+            "description": "Studio project UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "clientName",
+                  "goal"
+                ],
+                "properties": {
+                  "clientName": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80
+                  },
+                  "goal": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 500
+                  },
+                  "modelHint": {
+                    "type": "string",
+                    "maxLength": 80
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "AI session started"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "startStudioAiSession",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/projects/{project}/ai-sessions/{session}/approvals": {
+      "post": {
+        "tags": [
+          "AI Sessions & Previews"
+        ],
+        "summary": "Request server-enforced human approval for a sensitive action",
+        "description": "Creates a payload_sha256-bound 15-minute approval request and returns reviewUrl for a human workspace owner or admin.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "project",
+            "in": "path",
+            "required": true,
+            "description": "Studio project UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "session",
+            "in": "path",
+            "required": true,
+            "description": "AI session UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "action",
+                  "targetId",
+                  "summary"
+                ],
+                "properties": {
+                  "action": {
+                    "type": "string",
+                    "enum": [
+                      "design.activate",
+                      "release.publish",
+                      "release.promote",
+                      "release.rollback",
+                      "widget.publish_public",
+                      "template.publish_public",
+                      "project.delete",
+                      "public_page.enable"
+                    ]
+                  },
+                  "targetId": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  },
+                  "summary": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 300
+                  },
+                  "payload": {
+                    "type": "object"
+                  }
+                },
+                "additionalProperties": false
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Approval request created"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "requestStudioApproval",
+        "x-openai-isConsequential": true
+      }
+    },
+    "/api/v1/studio/projects/{project}/releases/preflight": {
+      "post": {
+        "tags": [
+          "Studio Projects"
+        ],
+        "summary": "Run release readiness preflight checks",
+        "description": "Evaluates design preflight, cloud asset promotion readiness, launcher configuration, and channel builds.",
+        "security": [
+          {
+            "StudioBearer": []
+          }
+        ],
+        "parameters": [
+          {
+            "name": "project",
+            "in": "path",
+            "required": true,
+            "description": "Studio project UUID",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Release preflight report"
+          },
+          "400": {
+            "description": "Malformed request"
+          },
+          "401": {
+            "description": "Missing, expired, or revoked Studio credential"
+          },
+          "402": {
+            "description": "Paid production subscription required for live activation"
+          },
+          "403": {
+            "description": "Insufficient token scope or human approval required"
+          },
+          "404": {
+            "description": "Resource unavailable in this scope"
+          },
+          "409": {
+            "description": "Revision, idempotency, or resource state conflict"
+          },
+          "422": {
+            "description": "Canonical schema, layout, or CSS validation failed"
+          },
+          "429": {
+            "description": "Request rate limit reached"
+          },
+          "503": {
+            "description": "Service unavailable"
+          }
+        },
+        "operationId": "runStudioReleasePreflight",
+        "x-openai-isConsequential": true
+      }
+    }
+  }
+}

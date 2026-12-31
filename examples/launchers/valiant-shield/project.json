@@ -1,0 +1,4180 @@
+{
+  "schemaVersion": "ting.studio-project.v1",
+  "metadata": {
+    "id": "example-valiant-shield",
+    "name": "Valiant Shield",
+    "defaultLocale": "en",
+    "translations": {},
+    "discordRpc": {
+      "enabled": false,
+      "applicationId": "",
+      "details": "",
+      "state": "",
+      "downloadingState": "",
+      "playingState": "",
+      "largeImageKey": "",
+      "largeImageText": "",
+      "smallImageKey": "",
+      "smallImageText": "",
+      "button1Label": "",
+      "button1Url": "",
+      "button2Label": "",
+      "button2Url": "",
+      "showTimestamp": true
+    },
+    "socialUrls": {},
+    "createdAt": "2026-12-31T00:00:00.000Z",
+    "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#110D0A",
+      "surface": "rgba(11, 17, 23, 0.74)",
+      "surfaceElevated": "rgba(17, 24, 34, 0.88)",
+      "border": "#1E293B",
+      "text": "#F8FAFC",
+      "textMuted": "#94A3B8",
+      "accent": "#D99B52",
+      "glow": "#E86A33",
+      "secondaryGlow": "#FB923C",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "danger": "#EF4444"
+    },
+    "typography": {
+      "defaultPreset": "cinzel",
+      "families": {
+        "system": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+        "geist": "var(--font-geist-sans), -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+        "serif": "Georgia, Cambria, \"Times New Roman\", Times, serif",
+        "cinzel": "\"Cinzel\", \"Trajan Pro\", Georgia, serif",
+        "orbitron": "\"Orbitron\", \"Eurostile\", \"Segoe UI\", sans-serif",
+        "rajdhani": "\"Rajdhani\", \"DIN Alternate\", \"Segoe UI\", sans-serif",
+        "pixel": "\"Press Start 2P\", \"Silkscreen\", ui-monospace, monospace"
+      },
+      "scale": {
+        "xs": {
+          "size": 11,
+          "lineHeight": 1.35,
+          "weight": 500
+        },
+        "sm": {
+          "size": 12,
+          "lineHeight": 1.4,
+          "weight": 500
+        },
+        "base": {
+          "size": 14,
+          "lineHeight": 1.5,
+          "weight": 500
+        },
+        "lg": {
+          "size": 18,
+          "lineHeight": 1.35,
+          "weight": 700
+        },
+        "xl": {
+          "size": 24,
+          "lineHeight": 1.25,
+          "weight": 800,
+          "tracking": -0.01
+        },
+        "2xl": {
+          "size": 32,
+          "lineHeight": 1.12,
+          "weight": 900,
+          "tracking": -0.02
+        },
+        "display": {
+          "size": 42,
+          "lineHeight": 1.05,
+          "weight": 900,
+          "tracking": -0.02
+        }
+      }
+    },
+    "spacing": {
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 22,
+      "xl": 32
+    },
+    "radius": {
+      "sm": 4,
+      "button": 6,
+      "panel": 8,
+      "lg": 16,
+      "pill": 64
+    },
+    "borders": {
+      "subtle": {
+        "width": 1,
+        "style": "solid",
+        "color": "rgba(255, 255, 255, 0.10)"
+      },
+      "strong": {
+        "width": 1,
+        "style": "solid",
+        "color": "rgba(255, 255, 255, 0.22)"
+      },
+      "accent": {
+        "width": 1,
+        "style": "solid",
+        "color": "#10B981"
+      }
+    },
+    "shadows": {
+      "sm": "0 4px 12px rgba(0, 0, 0, 0.25)",
+      "md": "0 12px 28px rgba(0, 0, 0, 0.40)",
+      "glow": "0 0 20px rgba(16, 185, 129, 0.35)"
+    },
+    "effects": {
+      "glassOpacity": 74,
+      "blur": 12,
+      "glowIntensity": 18,
+      "ambient": "embers",
+      "surfaceTint": "#110D0A"
+    },
+    "animations": {
+      "fadeIn": {
+        "preset": "fade-in",
+        "durationSec": 0.4,
+        "easing": "ease-out",
+        "iterationCount": 1
+      },
+      "pulseGlow": {
+        "preset": "pulse-glow",
+        "durationSec": 2.4,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite"
+      }
+    },
+    "breakpoints": {
+      "compact": 620,
+      "default": 960,
+      "wide": 1280
+    }
+  },
+  "assets": {
+    "manifestVersion": 1,
+    "items": {
+      "asset-bg": {
+        "id": "asset-bg",
+        "kind": "image",
+        "name": "Valiant Shield Background",
+        "mimeType": "image/png",
+        "bytes": 2088910,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/valiant-shield.png"
+        },
+        "sha256": "0e68ae63ca4e42a7965a19d6d1236333b1229ec11de501e16a8f5b6e3d61f850"
+      },
+      "kit-crest": {
+        "id": "kit-crest",
+        "kind": "image",
+        "name": "Valiant Shield · Home",
+        "mimeType": "image/webp",
+        "bytes": 14368,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/kit-rpg-crest.webp"
+        },
+        "sha256": "2124b470a562b89d0b30b4e0889d737d3405c1c18614c506be69e8b39a071060"
+      },
+      "kit-face": {
+        "id": "kit-face",
+        "kind": "image",
+        "name": "Valiant Shield · Play",
+        "mimeType": "image/webp",
+        "bytes": 36664,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/kit-rpg-play.webp"
+        },
+        "sha256": "112610328675253a3fc7d636675df41e34e0e1f4ab10ffcd95ac462a566be48c"
+      },
+      "kit-banner": {
+        "id": "kit-banner",
+        "kind": "image",
+        "name": "Valiant Shield · Campaign",
+        "mimeType": "image/webp",
+        "bytes": 108770,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/kit-rpg-banner.webp"
+        },
+        "sha256": "71384cf2c694340c4896ddb255c3eca52c2236d809266d4307ec199fe39bd694"
+      }
+    }
+  },
+  "styles": {
+    "globalCss": "",
+    "componentCss": {},
+    "nodeCss": {},
+    "compiled": {
+      "compilerVersion": "postcss-scope-v1",
+      "scopeId": "m64vgrl7f84q",
+      "cssHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cssText": "",
+      "diagnostics": [],
+      "compiledAt": "2026-12-31T00:00:00.000Z"
+    }
+  },
+  "components": {},
+  "widgets": {},
+  "pages": [
+    {
+      "id": "home",
+      "slug": "home",
+      "label": "Home",
+      "isHome": true,
+      "rootNodeId": "starter-home",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(90deg,#1310122B,#150A0B1C 42%,#10050280 90%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "news",
+      "slug": "news",
+      "label": "News",
+      "isHome": false,
+      "rootNodeId": "starter-news",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "patch-notes",
+      "slug": "patch-notes",
+      "label": "Patch notes",
+      "isHome": false,
+      "rootNodeId": "starter-patch-notes",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "story",
+      "slug": "story",
+      "label": "The breach at Ironhold",
+      "isHome": false,
+      "rootNodeId": "starter-story",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "event",
+      "slug": "event",
+      "label": "A procession of banners",
+      "isHome": false,
+      "rootNodeId": "starter-event",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "release",
+      "slug": "release",
+      "label": "2.9.4 · Bastion siege",
+      "isHome": false,
+      "rootNodeId": "starter-release",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "previous",
+      "slug": "previous",
+      "label": "2.9.3 · Guild colors",
+      "isHome": false,
+      "rootNodeId": "starter-previous",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "explore",
+      "slug": "explore",
+      "label": "Campaign",
+      "isHome": false,
+      "rootNodeId": "starter-explore",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "community",
+      "slug": "community",
+      "label": "Community",
+      "isHome": false,
+      "rootNodeId": "starter-community",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "settings",
+      "slug": "settings",
+      "label": "Settings",
+      "isHome": false,
+      "rootNodeId": "starter-settings",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#180E0A",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#1E0D0BF5 2%,#180E0AD6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    }
+  ],
+  "nodes": {
+    "tpl-nav": {
+      "id": "tpl-nav",
+      "kind": "nav-tabs",
+      "name": "Valiant Shield",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 93,
+        "y": 7,
+        "w": 841,
+        "h": 59,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#FFF9F1",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "fontWeight": "semibold",
+        "align": "right",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-nav"
+        ]
+      },
+      "props": {
+        "menuId": "main-nav"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-dock": {
+      "id": "starter-dock",
+      "kind": "frame",
+      "name": "Play",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 34,
+        "y": 69,
+        "w": 892,
+        "h": 1,
+        "zIndex": 1,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#D99B52",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-dock"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-status": {
+      "id": "tpl-status",
+      "kind": "status-pill",
+      "name": "Latest",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 569,
+        "y": 429,
+        "w": 288,
+        "h": 28,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "fontPreset": "geist",
+        "fontWeight": "bold",
+        "textColor": "#F3FAFF",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-status"
+        ]
+      },
+      "props": {
+        "showVersion": true,
+        "hideDuringTransfer": false
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-progress": {
+      "id": "tpl-progress",
+      "kind": "progress-bar",
+      "name": "Install or verify",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 523,
+        "y": 473,
+        "w": 380,
+        "h": 62,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "accentColor": "#D99B52",
+        "fontSize": 12,
+        "fontPreset": "geist",
+        "textColor": "#FFFFFF",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-transfer"
+        ]
+      },
+      "props": {
+        "transferOnly": true
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-play": {
+      "id": "tpl-play",
+      "kind": "play-button",
+      "name": "Play",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 561,
+        "y": 362,
+        "w": 304,
+        "h": 65,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#D99B52",
+        "textColor": "#060C19",
+        "fontSize": 21,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "radius": 0,
+        "tokenBindings": {
+          "bg": "colors.accent"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-launch"
+        ]
+      },
+      "props": {
+        "text": "Play",
+        "icon": "none",
+        "assetId": "kit-face",
+        "fit": "fill"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-tpl-play",
+          "trigger": "click",
+          "action": {
+            "type": "play"
+          }
+        }
+      ]
+    },
+    "starter-home": {
+      "id": "starter-home",
+      "kind": "container",
+      "name": "Home",
+      "pageScope": "home",
+      "parentId": null,
+      "children": [
+        "starter-dock",
+        "starter-version",
+        "tpl-brand",
+        "read-story",
+        "browse-section",
+        "tpl-patch-notes",
+        "browse-releases",
+        "home-banner",
+        "home-crest",
+        "starter-thumbnail"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-home"
+        ]
+      },
+      "props": {
+        "illustrated": true
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "starter-version": {
+      "id": "starter-version",
+      "kind": "badge",
+      "name": "Latest",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 582,
+        "y": 279,
+        "w": 262,
+        "h": 27,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#EEC98B",
+        "fontPreset": "geist",
+        "fontSize": 13,
+        "accentColor": "#D99B52",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-version"
+        ]
+      },
+      "props": {
+        "text": "v2.9.4-ironhold"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-brand": {
+      "id": "tpl-brand",
+      "kind": "text",
+      "name": "Valiant Shield",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 535,
+        "y": 155,
+        "w": 355,
+        "h": 131,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFECC7",
+        "fontSize": 62,
+        "lineHeight": 1.05,
+        "fontWeight": "bold",
+        "align": "center",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-brand"
+        ]
+      },
+      "props": {
+        "text": "Valiant Shield"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "read-story": {
+      "id": "read-story",
+      "kind": "button",
+      "name": "The breach at Ironhold",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 539,
+        "y": 302,
+        "w": 348,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "textColor": "#FFF1CC",
+        "fontSize": 18,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 0,
+        "tokenBindings": {},
+        "borderWidth": 0,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-story"
+        ]
+      },
+      "props": {
+        "text": "The breach at Ironhold",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-read-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "story"
+          }
+        }
+      ]
+    },
+    "browse-section": {
+      "id": "browse-section",
+      "kind": "button",
+      "name": "Campaign",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 42,
+        "y": 294,
+        "w": 280,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#FFFFFF",
+        "fontPreset": "geist",
+        "fontSize": 16,
+        "accentColor": "#D99B52",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-choice"
+        ]
+      },
+      "props": {
+        "text": "The mill road",
+        "icon": "",
+        "selectionSource": "starter-profiles"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-browse-section",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "explore"
+          }
+        }
+      ]
+    },
+    "tpl-patch-notes": {
+      "id": "tpl-patch-notes",
+      "kind": "patch-notes",
+      "name": "Patch notes",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 40,
+        "y": 389,
+        "w": 353,
+        "h": 82,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-release"
+        ]
+      },
+      "props": {
+        "text": "2.9.4 · Bastion siege",
+        "subtext": "Dec 18, 2026",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "browse-releases": {
+      "id": "browse-releases",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 40,
+        "y": 474,
+        "w": 353,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#EEC98B",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-history"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-browse-releases",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-news": {
+      "id": "starter-news",
+      "kind": "container",
+      "name": "News",
+      "pageScope": "news",
+      "parentId": null,
+      "children": [
+        "title-news",
+        "row-story",
+        "date-story",
+        "name-story",
+        "open-story",
+        "row-event",
+        "date-event",
+        "name-event",
+        "open-event",
+        "image-story",
+        "image-event"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-news": {
+      "id": "title-news",
+      "kind": "text",
+      "name": "News",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "News"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "row-story": {
+      "id": "row-story",
+      "kind": "frame",
+      "name": "The breach at Ironhold",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 130,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#D99B52",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-story": {
+      "id": "date-story",
+      "kind": "text",
+      "name": "Latest   /   Dec 18, 2026",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 142,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Latest   /   Dec 18, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-story": {
+      "id": "name-story",
+      "kind": "text",
+      "name": "The breach at Ironhold",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 164,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "The breach at Ironhold"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-story": {
+      "id": "open-story",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 155,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#D99B52",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "story"
+          }
+        }
+      ]
+    },
+    "row-event": {
+      "id": "row-event",
+      "kind": "frame",
+      "name": "A procession of banners",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 233,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#D99B52",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-event": {
+      "id": "date-event",
+      "kind": "text",
+      "name": "News   /   Nov 28, 2026",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 245,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "News   /   Nov 28, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-event": {
+      "id": "name-event",
+      "kind": "text",
+      "name": "A procession of banners",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 267,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "A procession of banners"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-event": {
+      "id": "open-event",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 258,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "event"
+          }
+        }
+      ]
+    },
+    "starter-patch-notes": {
+      "id": "starter-patch-notes",
+      "kind": "container",
+      "name": "Patch notes",
+      "pageScope": "patch-notes",
+      "parentId": null,
+      "children": [
+        "title-patch-notes",
+        "row-release",
+        "date-release",
+        "name-release",
+        "open-release",
+        "row-previous",
+        "date-previous",
+        "name-previous",
+        "open-previous",
+        "image-release",
+        "image-previous"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-patch-notes": {
+      "id": "title-patch-notes",
+      "kind": "text",
+      "name": "Patch notes",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Patch notes"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "row-release": {
+      "id": "row-release",
+      "kind": "frame",
+      "name": "2.9.4 · Bastion siege",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 130,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#D99B52",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-release": {
+      "id": "date-release",
+      "kind": "text",
+      "name": "Latest   /   Dec 18, 2026",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 142,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Latest   /   Dec 18, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-release": {
+      "id": "name-release",
+      "kind": "text",
+      "name": "2.9.4 · Bastion siege",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 164,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "2.9.4 · Bastion siege"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-release": {
+      "id": "open-release",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 155,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#D99B52",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "release"
+          }
+        }
+      ]
+    },
+    "row-previous": {
+      "id": "row-previous",
+      "kind": "frame",
+      "name": "2.9.3 · Guild colors",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 233,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#D99B52",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-previous": {
+      "id": "date-previous",
+      "kind": "text",
+      "name": "Previous   /   Nov 28, 2026",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 245,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Previous   /   Nov 28, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-previous": {
+      "id": "name-previous",
+      "kind": "text",
+      "name": "2.9.3 · Guild colors",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 267,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "2.9.3 · Guild colors"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-previous": {
+      "id": "open-previous",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 258,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-previous",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "previous"
+          }
+        }
+      ]
+    },
+    "starter-story": {
+      "id": "starter-story",
+      "kind": "container",
+      "name": "The breach at Ironhold",
+      "pageScope": "story",
+      "parentId": null,
+      "children": [
+        "title-story",
+        "kicker-story",
+        "article-story",
+        "back-story",
+        "next-story",
+        "art-story"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-story": {
+      "id": "title-story",
+      "kind": "text",
+      "name": "The breach at Ironhold",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "The breach at Ironhold"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-story": {
+      "id": "kicker-story",
+      "kind": "text",
+      "name": "Dec 18, 2026",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Dec 18, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "article-story": {
+      "id": "article-story",
+      "kind": "patch-notes",
+      "name": "News",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "subtext": "Scouts found a crack in the east wall. Wheel a trebuchet up the ridge, or slip through the mill while the garrison watches the gate.",
+        "icon": "sword"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-story": {
+      "id": "back-story",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "news"
+          }
+        }
+      ]
+    },
+    "next-story": {
+      "id": "next-story",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#D99B52",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-event": {
+      "id": "starter-event",
+      "kind": "container",
+      "name": "A procession of banners",
+      "pageScope": "event",
+      "parentId": null,
+      "children": [
+        "title-event",
+        "kicker-event",
+        "article-event",
+        "back-event",
+        "next-event",
+        "art-event"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-event": {
+      "id": "title-event",
+      "kind": "text",
+      "name": "A procession of banners",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "A procession of banners"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-event": {
+      "id": "kicker-event",
+      "kind": "text",
+      "name": "Nov 28, 2026",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Nov 28, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "article-event": {
+      "id": "article-event",
+      "kind": "patch-notes",
+      "name": "News",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "subtext": "Carry your guild banner from the old forge to the keep at dusk. Light the three braziers along the route to earn a copper border for your crest.",
+        "icon": "sword"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-event": {
+      "id": "back-event",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "news"
+          }
+        }
+      ]
+    },
+    "next-event": {
+      "id": "next-event",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#D99B52",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-release": {
+      "id": "starter-release",
+      "kind": "container",
+      "name": "2.9.4 · Bastion siege",
+      "pageScope": "release",
+      "parentId": null,
+      "children": [
+        "title-release",
+        "kicker-release",
+        "release-current",
+        "back-release",
+        "art-release"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-release": {
+      "id": "title-release",
+      "kind": "text",
+      "name": "2.9.4 · Bastion siege",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "2.9.4 · Bastion siege"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-release": {
+      "id": "kicker-release",
+      "kind": "text",
+      "name": "Dec 18, 2026",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Dec 18, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "release-current": {
+      "id": "release-current",
+      "kind": "patch-notes",
+      "name": "Latest",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Latest",
+        "subtext": "Changes\nTrebuchets can now break the east gate. A timed parry restores stamina.\nFixes\nRepaired gates now block siege carts until the next breach.",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-release": {
+      "id": "back-release",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-previous": {
+      "id": "starter-previous",
+      "kind": "container",
+      "name": "2.9.3 · Guild colors",
+      "pageScope": "previous",
+      "parentId": null,
+      "children": [
+        "title-previous",
+        "kicker-previous",
+        "release-previous",
+        "back-previous",
+        "next-release",
+        "art-previous"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-previous": {
+      "id": "title-previous",
+      "kind": "text",
+      "name": "2.9.3 · Guild colors",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "2.9.3 · Guild colors"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-previous": {
+      "id": "kicker-previous",
+      "kind": "text",
+      "name": "Nov 28, 2026",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Nov 28, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "release-previous": {
+      "id": "release-previous",
+      "kind": "patch-notes",
+      "name": "Changes",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Changes",
+        "subtext": "The herald at the forge can dye your banner in two guild colors.",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-previous": {
+      "id": "back-previous",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-previous",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "next-release": {
+      "id": "next-release",
+      "kind": "button",
+      "name": "Latest",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#D99B52",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Latest",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "release"
+          }
+        }
+      ]
+    },
+    "starter-explore": {
+      "id": "starter-explore",
+      "kind": "container",
+      "name": "Campaign",
+      "pageScope": "explore",
+      "parentId": null,
+      "children": [
+        "title-explore",
+        "choice-one",
+        "choice-two",
+        "starter-profiles"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-explore": {
+      "id": "title-explore",
+      "kind": "text",
+      "name": "Campaign",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Campaign"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "choice-one": {
+      "id": "choice-one",
+      "kind": "patch-notes",
+      "name": "The mill road",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 129,
+        "w": 292,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "The mill road",
+        "subtext": "Lead a small patrol through the mill and lift the portcullis from inside.",
+        "icon": "sword"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "choice-two": {
+      "id": "choice-two",
+      "kind": "patch-notes",
+      "name": "Banner march",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 355,
+        "y": 129,
+        "w": 292,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Banner march",
+        "subtext": "Carry your colors from the forge to the keep and light three braziers.",
+        "icon": "sword"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-community": {
+      "id": "starter-community",
+      "kind": "container",
+      "name": "Community",
+      "pageScope": "community",
+      "parentId": null,
+      "children": [
+        "title-community",
+        "community-intro",
+        "community-events",
+        "community-help",
+        "tpl-socials",
+        "art-community"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-community": {
+      "id": "title-community",
+      "kind": "text",
+      "name": "Community",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Community"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "community-intro": {
+      "id": "community-intro",
+      "kind": "patch-notes",
+      "name": "The heralds’ table",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 129,
+        "w": 629,
+        "h": 100,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "The heralds’ table",
+        "subtext": "Bring a sketch of your crest or find a shield bearer for the march on Ironhold.",
+        "icon": "globe"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "community-events": {
+      "id": "community-events",
+      "kind": "button",
+      "name": "News",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 238,
+        "w": 308,
+        "h": 40,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#D99B52",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "icon": "sparkles"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-community-events",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "event"
+          }
+        }
+      ]
+    },
+    "community-help": {
+      "id": "community-help",
+      "kind": "button",
+      "name": "Help",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 598,
+        "y": 238,
+        "w": 310,
+        "h": 40,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Help",
+        "icon": "settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-community-help",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "settings"
+          }
+        }
+      ]
+    },
+    "tpl-socials": {
+      "id": "tpl-socials",
+      "kind": "social-bar",
+      "name": "Channels",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 285,
+        "w": 629,
+        "h": 44,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#D99B52",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-socials"
+        ]
+      },
+      "props": {
+        "items": [],
+        "socialStyle": "pills",
+        "configuredOnly": true
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-settings": {
+      "id": "starter-settings",
+      "kind": "container",
+      "name": "Settings",
+      "pageScope": "settings",
+      "parentId": null,
+      "children": [
+        "title-settings",
+        "kicker-settings",
+        "setting-0",
+        "setting-1",
+        "setting-2",
+        "art-settings"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-settings": {
+      "id": "title-settings",
+      "kind": "text",
+      "name": "Settings",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#EEC98B",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-settings": {
+      "id": "kicker-settings",
+      "kind": "text",
+      "name": "Help",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 46,
+        "y": 123,
+        "w": 850,
+        "h": 24,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Help"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "setting-0": {
+      "id": "setting-0",
+      "kind": "button",
+      "name": "Preferences",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Preferences",
+        "icon": "settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-0",
+          "trigger": "click",
+          "action": {
+            "type": "toggleSettings"
+          }
+        }
+      ]
+    },
+    "setting-1": {
+      "id": "setting-1",
+      "kind": "button",
+      "name": "Choose install folder",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 213,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Choose install folder",
+        "icon": "gamepad"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-1",
+          "trigger": "click",
+          "action": {
+            "type": "chooseFolder"
+          }
+        }
+      ]
+    },
+    "setting-2": {
+      "id": "setting-2",
+      "kind": "button",
+      "name": "Install or verify",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 270,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#D99B52",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Install or verify",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-2",
+          "trigger": "click",
+          "action": {
+            "type": "install"
+          }
+        }
+      ]
+    },
+    "starter-crest": {
+      "id": "starter-crest",
+      "name": "Valiant Shield · Home",
+      "pageScope": "all",
+      "parentId": null,
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-crest"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 53,
+        "h": 51,
+        "zIndex": 32,
+        "overflow": "hidden",
+        "x": 29,
+        "y": 12
+      },
+      "props": {
+        "assetId": "kit-crest",
+        "fit": "contain",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "home-banner": {
+      "id": "home-banner",
+      "name": "Valiant Shield · Campaign",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-banner"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 390,
+        "h": 510,
+        "zIndex": 1,
+        "overflow": "hidden",
+        "x": 519,
+        "y": 0
+      },
+      "props": {
+        "assetId": "kit-banner",
+        "fit": "fill",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "home-crest": {
+      "id": "home-crest",
+      "name": "Valiant Shield · Home",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-insignia"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 81,
+        "h": 85,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 674,
+        "y": 72
+      },
+      "props": {
+        "assetId": "kit-crest",
+        "fit": "contain",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "starter-thumbnail": {
+      "id": "starter-thumbnail",
+      "name": "Valiant Shield Background",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-thumb"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 79,
+        "h": 66,
+        "zIndex": 6,
+        "overflow": "hidden",
+        "x": 48,
+        "y": 397
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "28% 44%",
+        "cropScale": 1.55,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-story": {
+      "id": "art-story",
+      "name": "Valiant Shield Background",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-event": {
+      "id": "art-event",
+      "name": "Valiant Shield Background",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "73% 57%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-release": {
+      "id": "art-release",
+      "name": "Valiant Shield Background",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-previous": {
+      "id": "art-previous",
+      "name": "Valiant Shield Background",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-community": {
+      "id": "art-community",
+      "name": "Valiant Shield Background",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-settings": {
+      "id": "art-settings",
+      "name": "Valiant Shield Background",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-story": {
+      "id": "image-story",
+      "name": "Valiant Shield Background",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 138
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "16% 44%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-event": {
+      "id": "image-event",
+      "name": "Valiant Shield Background",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 241
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "81% 52%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-release": {
+      "id": "image-release",
+      "name": "Valiant Shield Background",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 138
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "16% 44%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-previous": {
+      "id": "image-previous",
+      "name": "Valiant Shield Background",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 241
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "81% 52%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "starter-profiles": {
+      "id": "starter-profiles",
+      "kind": "realm-selector",
+      "name": "Campaign",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 660,
+        "y": 129,
+        "w": 248,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EEC98B",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-rpg",
+          "ting-kit-profiles"
+        ]
+      },
+      "props": {
+        "label": "Select",
+        "items": [
+          "The mill road",
+          "Banner march"
+        ],
+        "targetPageId": "home"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    }
+  },
+  "navigation": {
+    "menus": {
+      "main-nav": {
+        "id": "main-nav",
+        "name": "Valiant Shield",
+        "orientation": "horizontal",
+        "style": "tabs",
+        "items": [
+          {
+            "id": "menu-home",
+            "label": "Home",
+            "target": {
+              "kind": "page",
+              "pageId": "home"
+            }
+          },
+          {
+            "id": "menu-news",
+            "label": "News",
+            "target": {
+              "kind": "page",
+              "pageId": "news"
+            }
+          },
+          {
+            "id": "menu-patch-notes",
+            "label": "Patch notes",
+            "target": {
+              "kind": "page",
+              "pageId": "patch-notes"
+            }
+          },
+          {
+            "id": "menu-explore",
+            "label": "Campaign",
+            "target": {
+              "kind": "page",
+              "pageId": "explore"
+            }
+          },
+          {
+            "id": "menu-community",
+            "label": "Community",
+            "target": {
+              "kind": "page",
+              "pageId": "community"
+            }
+          },
+          {
+            "id": "menu-settings",
+            "label": "Settings",
+            "target": {
+              "kind": "page",
+              "pageId": "settings"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "templateLink": {
+    "templateId": "rpg",
+    "layoutStructure": "rpg",
+    "layoutMode": "cinematic",
+    "activeLens": "template",
+    "detachedNodeIds": [],
+    "lastSyncedHash": "aea7b7912bcfed35",
+    "params": {
+      "playPosition": "right",
+      "playSize": "lg",
+      "playLabel": "Play",
+      "socialPosition": "floating",
+      "socialSize": "md",
+      "socialStyle": "icons",
+      "updatesPosition": "left",
+      "widgetOrder": [
+        "status",
+        "patchNotes",
+        "socials"
+      ],
+      "enabledWidgets": {
+        "status": true,
+        "patchNotes": true,
+        "socials": true
+      },
+      "socials": {
+        "discord": true,
+        "youtube": false,
+        "x": false,
+        "twitch": false
+      },
+      "fontStyle": "serif",
+      "titleScale": 1,
+      "padding": 22
+    }
+  }
+}

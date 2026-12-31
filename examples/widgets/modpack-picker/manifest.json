@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "ting.widget.v1",
+  "id": "modpack-picker",
+  "slug": "modpack-picker",
+  "name": "Interactive Modpack / Profile Picker",
+  "version": "1.0.0",
+  "description": "Stores the selected profile in isolated widget storage and sends it with a simulated Play request.",
+  "author": "Ting Studio",
+  "sandboxPolicy": "allow-scripts",
+  "capabilities": [
+    "launcher.state.read",
+    "storage.widgetState",
+    "launcher.play"
+  ],
+  "defaultSize": {
+    "w": 280,
+    "h": 132,
+    "minW": 210,
+    "minH": 108
+  },
+  "configSchema": {
+    "heading": {
+      "type": "string",
+      "label": "Heading",
+      "default": "Modpack Profile"
+    },
+    "playLabel": {
+      "type": "string",
+      "label": "Play Button Label",
+      "default": "Launch Profile"
+    }
+  },
+  "files": {
+    "js": "widget.js",
+    "css": "widget.css",
+    "html": "index.html"
+  }
+}

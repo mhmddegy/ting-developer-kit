@@ -1,0 +1,4131 @@
+{
+  "schemaVersion": "ting.studio-project.v1",
+  "metadata": {
+    "id": "example-eldoria",
+    "name": "Eldoria",
+    "defaultLocale": "en",
+    "translations": {},
+    "discordRpc": {
+      "enabled": false,
+      "applicationId": "",
+      "details": "",
+      "state": "",
+      "downloadingState": "",
+      "playingState": "",
+      "largeImageKey": "",
+      "largeImageText": "",
+      "smallImageKey": "",
+      "smallImageText": "",
+      "button1Label": "",
+      "button1Url": "",
+      "button2Label": "",
+      "button2Url": "",
+      "showTimestamp": true
+    },
+    "socialUrls": {},
+    "createdAt": "2026-12-31T00:00:00.000Z",
+    "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0D0817",
+      "surface": "rgba(11, 17, 23, 0.66)",
+      "surfaceElevated": "rgba(17, 24, 34, 0.88)",
+      "border": "#1E293B",
+      "text": "#F8FAFC",
+      "textMuted": "#94A3B8",
+      "accent": "#38BDF8",
+      "glow": "#A855F7",
+      "secondaryGlow": "#C084FC",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "danger": "#EF4444"
+    },
+    "typography": {
+      "defaultPreset": "geist",
+      "families": {
+        "system": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+        "geist": "var(--font-geist-sans), -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+        "serif": "Georgia, Cambria, \"Times New Roman\", Times, serif",
+        "cinzel": "\"Cinzel\", \"Trajan Pro\", Georgia, serif",
+        "orbitron": "\"Orbitron\", \"Eurostile\", \"Segoe UI\", sans-serif",
+        "rajdhani": "\"Rajdhani\", \"DIN Alternate\", \"Segoe UI\", sans-serif",
+        "pixel": "\"Press Start 2P\", \"Silkscreen\", ui-monospace, monospace"
+      },
+      "scale": {
+        "xs": {
+          "size": 11,
+          "lineHeight": 1.35,
+          "weight": 500
+        },
+        "sm": {
+          "size": 12,
+          "lineHeight": 1.4,
+          "weight": 500
+        },
+        "base": {
+          "size": 14,
+          "lineHeight": 1.5,
+          "weight": 500
+        },
+        "lg": {
+          "size": 18,
+          "lineHeight": 1.35,
+          "weight": 700
+        },
+        "xl": {
+          "size": 24,
+          "lineHeight": 1.25,
+          "weight": 800,
+          "tracking": -0.01
+        },
+        "2xl": {
+          "size": 32,
+          "lineHeight": 1.12,
+          "weight": 900,
+          "tracking": -0.02
+        },
+        "display": {
+          "size": 42,
+          "lineHeight": 1.05,
+          "weight": 900,
+          "tracking": -0.02
+        }
+      }
+    },
+    "spacing": {
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 20,
+      "xl": 32
+    },
+    "radius": {
+      "sm": 4,
+      "button": 12,
+      "panel": 16,
+      "lg": 16,
+      "pill": 64
+    },
+    "borders": {
+      "subtle": {
+        "width": 1,
+        "style": "solid",
+        "color": "rgba(255, 255, 255, 0.10)"
+      },
+      "strong": {
+        "width": 1,
+        "style": "solid",
+        "color": "rgba(255, 255, 255, 0.22)"
+      },
+      "accent": {
+        "width": 1,
+        "style": "solid",
+        "color": "#10B981"
+      }
+    },
+    "shadows": {
+      "sm": "0 4px 12px rgba(0, 0, 0, 0.25)",
+      "md": "0 12px 28px rgba(0, 0, 0, 0.40)",
+      "glow": "0 0 20px rgba(16, 185, 129, 0.35)"
+    },
+    "effects": {
+      "glassOpacity": 66,
+      "blur": 12,
+      "glowIntensity": 22,
+      "ambient": "arcane",
+      "surfaceTint": "#0D0817"
+    },
+    "animations": {
+      "fadeIn": {
+        "preset": "fade-in",
+        "durationSec": 0.4,
+        "easing": "ease-out",
+        "iterationCount": 1
+      },
+      "pulseGlow": {
+        "preset": "pulse-glow",
+        "durationSec": 2.4,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite"
+      }
+    },
+    "breakpoints": {
+      "compact": 620,
+      "default": 960,
+      "wide": 1280
+    }
+  },
+  "assets": {
+    "manifestVersion": 1,
+    "items": {
+      "asset-bg": {
+        "id": "asset-bg",
+        "kind": "image",
+        "name": "Eldoria Background",
+        "mimeType": "image/png",
+        "bytes": 2708901,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/eldoria.png"
+        },
+        "sha256": "9916fe300b682763b1eec593116c185d7d666387f9fcae8e7bf6336a39cf5230"
+      },
+      "kit-crest": {
+        "id": "kit-crest",
+        "kind": "image",
+        "name": "Eldoria · Home",
+        "mimeType": "image/webp",
+        "bytes": 24760,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/kit-mmorpg-crest.webp"
+        },
+        "sha256": "c791d97c75b0d882be1c0be336488f4b9856fc2bf12efa5e588e2722434de14c"
+      },
+      "kit-face": {
+        "id": "kit-face",
+        "kind": "image",
+        "name": "Eldoria · Play",
+        "mimeType": "image/webp",
+        "bytes": 86996,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/kit-mmorpg-play.webp"
+        },
+        "sha256": "6d3b6ec73b753f246f7eeedbb4e65e375e5a4a77d6dc989bf5deaa707fb20377"
+      }
+    }
+  },
+  "styles": {
+    "globalCss": "",
+    "componentCss": {},
+    "nodeCss": {},
+    "compiled": {
+      "compilerVersion": "postcss-scope-v1",
+      "scopeId": "28n56gs59wxe",
+      "cssHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cssText": "",
+      "diagnostics": [],
+      "compiledAt": "2026-12-31T00:00:00.000Z"
+    }
+  },
+  "components": {},
+  "widgets": {},
+  "pages": [
+    {
+      "id": "home",
+      "slug": "home",
+      "label": "Home",
+      "isHome": true,
+      "rootNodeId": "starter-home",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(90deg,#080D30EC 0%,#121838A3 37%,#02082620 68%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "news",
+      "slug": "news",
+      "label": "News",
+      "isHome": false,
+      "rootNodeId": "starter-news",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "patch-notes",
+      "slug": "patch-notes",
+      "label": "Patch notes",
+      "isHome": false,
+      "rootNodeId": "starter-patch-notes",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "story",
+      "slug": "story",
+      "label": "Inside the Floating Sanctum",
+      "isHome": false,
+      "rootNodeId": "starter-story",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "event",
+      "slug": "event",
+      "label": "Follow the sky whales",
+      "isHome": false,
+      "rootNodeId": "starter-event",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "release",
+      "slug": "release",
+      "label": "6.1.0 · Floating Sanctum",
+      "isHome": false,
+      "rootNodeId": "starter-release",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "previous",
+      "slug": "previous",
+      "label": "6.0.9 · Star charts",
+      "isHome": false,
+      "rootNodeId": "starter-previous",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "explore",
+      "slug": "explore",
+      "label": "Realms",
+      "isHome": false,
+      "rootNodeId": "starter-explore",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "community",
+      "slug": "community",
+      "label": "Community",
+      "isHome": false,
+      "rootNodeId": "starter-community",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "settings",
+      "slug": "settings",
+      "label": "Settings",
+      "isHome": false,
+      "rootNodeId": "starter-settings",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#091328",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#091328D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    }
+  ],
+  "nodes": {
+    "tpl-nav": {
+      "id": "tpl-nav",
+      "kind": "nav-tabs",
+      "name": "Eldoria",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 93,
+        "y": 7,
+        "w": 841,
+        "h": 59,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#FFF9F1",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "fontWeight": "semibold",
+        "align": "right",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-nav"
+        ]
+      },
+      "props": {
+        "menuId": "main-nav"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-dock": {
+      "id": "starter-dock",
+      "kind": "frame",
+      "name": "Play",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 34,
+        "y": 69,
+        "w": 892,
+        "h": 1,
+        "zIndex": 1,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#38BDF8",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-dock"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-status": {
+      "id": "tpl-status",
+      "kind": "status-pill",
+      "name": "Latest",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 97,
+        "y": 449,
+        "w": 288,
+        "h": 28,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "fontPreset": "geist",
+        "fontWeight": "bold",
+        "textColor": "#F3FAFF",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-status"
+        ]
+      },
+      "props": {
+        "showVersion": true,
+        "hideDuringTransfer": false
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-progress": {
+      "id": "tpl-progress",
+      "kind": "progress-bar",
+      "name": "Install or verify",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 473,
+        "w": 380,
+        "h": 62,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "accentColor": "#38BDF8",
+        "fontSize": 12,
+        "fontPreset": "geist",
+        "textColor": "#FFFFFF",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-transfer"
+        ]
+      },
+      "props": {
+        "transferOnly": true
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-play": {
+      "id": "tpl-play",
+      "kind": "play-button",
+      "name": "Play",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 66,
+        "y": 365,
+        "w": 350,
+        "h": 82,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#38BDF8",
+        "textColor": "#060C19",
+        "fontSize": 21,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "radius": 0,
+        "tokenBindings": {
+          "bg": "colors.accent"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-launch"
+        ]
+      },
+      "props": {
+        "text": "Enter world",
+        "icon": "none",
+        "assetId": "kit-face",
+        "fit": "fill"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-tpl-play",
+          "trigger": "click",
+          "action": {
+            "type": "play"
+          }
+        }
+      ]
+    },
+    "starter-home": {
+      "id": "starter-home",
+      "kind": "container",
+      "name": "Home",
+      "pageScope": "home",
+      "parentId": null,
+      "children": [
+        "starter-dock",
+        "starter-version",
+        "tpl-brand",
+        "read-story",
+        "browse-section",
+        "tpl-patch-notes",
+        "browse-releases",
+        "home-crest",
+        "starter-thumbnail"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-home"
+        ]
+      },
+      "props": {
+        "illustrated": true
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "starter-version": {
+      "id": "starter-version",
+      "kind": "badge",
+      "name": "Latest",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 567,
+        "y": 358,
+        "w": 353,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#FFE2A9",
+        "fontPreset": "geist",
+        "fontSize": 13,
+        "accentColor": "#38BDF8",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-version"
+        ]
+      },
+      "props": {
+        "text": "v6.1.0-astral"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-brand": {
+      "id": "tpl-brand",
+      "kind": "text",
+      "name": "Eldoria",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 16,
+        "y": 182,
+        "w": 450,
+        "h": 98,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFF7E7",
+        "fontSize": 81,
+        "lineHeight": 1.05,
+        "fontWeight": "bold",
+        "align": "center",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-brand"
+        ]
+      },
+      "props": {
+        "text": "Eldoria"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "read-story": {
+      "id": "read-story",
+      "kind": "button",
+      "name": "Inside the Floating Sanctum",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 19,
+        "y": 278,
+        "w": 444,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "textColor": "#FFF1CC",
+        "fontSize": 18,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 0,
+        "tokenBindings": {},
+        "borderWidth": 0,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-story"
+        ]
+      },
+      "props": {
+        "text": "Inside the Floating Sanctum",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-read-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "story"
+          }
+        }
+      ]
+    },
+    "browse-section": {
+      "id": "browse-section",
+      "kind": "button",
+      "name": "Realms",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 111,
+        "y": 317,
+        "w": 260,
+        "h": 41,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#FFFFFF",
+        "fontPreset": "geist",
+        "fontSize": 16,
+        "accentColor": "#38BDF8",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-choice"
+        ]
+      },
+      "props": {
+        "text": "Moonfen",
+        "icon": "",
+        "selectionSource": "starter-profiles"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-browse-section",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "explore"
+          }
+        }
+      ]
+    },
+    "tpl-patch-notes": {
+      "id": "tpl-patch-notes",
+      "kind": "patch-notes",
+      "name": "Patch notes",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 567,
+        "y": 389,
+        "w": 353,
+        "h": 82,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-release"
+        ]
+      },
+      "props": {
+        "text": "6.1.0 · Floating Sanctum",
+        "subtext": "Dec 14, 2026",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "browse-releases": {
+      "id": "browse-releases",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 567,
+        "y": 474,
+        "w": 353,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#FFE2A9",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-history"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-browse-releases",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-news": {
+      "id": "starter-news",
+      "kind": "container",
+      "name": "News",
+      "pageScope": "news",
+      "parentId": null,
+      "children": [
+        "title-news",
+        "row-story",
+        "date-story",
+        "name-story",
+        "open-story",
+        "row-event",
+        "date-event",
+        "name-event",
+        "open-event",
+        "image-story",
+        "image-event"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-news": {
+      "id": "title-news",
+      "kind": "text",
+      "name": "News",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "News"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "row-story": {
+      "id": "row-story",
+      "kind": "frame",
+      "name": "Inside the Floating Sanctum",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 130,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#38BDF8",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-story": {
+      "id": "date-story",
+      "kind": "text",
+      "name": "Latest   /   Dec 14, 2026",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 142,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Latest   /   Dec 14, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-story": {
+      "id": "name-story",
+      "kind": "text",
+      "name": "Inside the Floating Sanctum",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 164,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "Inside the Floating Sanctum"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-story": {
+      "id": "open-story",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 155,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#38BDF8",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 12,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "story"
+          }
+        }
+      ]
+    },
+    "row-event": {
+      "id": "row-event",
+      "kind": "frame",
+      "name": "Follow the sky whales",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 233,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#38BDF8",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-event": {
+      "id": "date-event",
+      "kind": "text",
+      "name": "News   /   Nov 16, 2026",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 245,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "News   /   Nov 16, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-event": {
+      "id": "name-event",
+      "kind": "text",
+      "name": "Follow the sky whales",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 267,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "Follow the sky whales"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-event": {
+      "id": "open-event",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 258,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "event"
+          }
+        }
+      ]
+    },
+    "starter-patch-notes": {
+      "id": "starter-patch-notes",
+      "kind": "container",
+      "name": "Patch notes",
+      "pageScope": "patch-notes",
+      "parentId": null,
+      "children": [
+        "title-patch-notes",
+        "row-release",
+        "date-release",
+        "name-release",
+        "open-release",
+        "row-previous",
+        "date-previous",
+        "name-previous",
+        "open-previous",
+        "image-release",
+        "image-previous"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-patch-notes": {
+      "id": "title-patch-notes",
+      "kind": "text",
+      "name": "Patch notes",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Patch notes"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "row-release": {
+      "id": "row-release",
+      "kind": "frame",
+      "name": "6.1.0 · Floating Sanctum",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 130,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#38BDF8",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-release": {
+      "id": "date-release",
+      "kind": "text",
+      "name": "Latest   /   Dec 14, 2026",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 142,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Latest   /   Dec 14, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-release": {
+      "id": "name-release",
+      "kind": "text",
+      "name": "6.1.0 · Floating Sanctum",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 164,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "6.1.0 · Floating Sanctum"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-release": {
+      "id": "open-release",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 155,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#38BDF8",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 12,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "release"
+          }
+        }
+      ]
+    },
+    "row-previous": {
+      "id": "row-previous",
+      "kind": "frame",
+      "name": "6.0.9 · Star charts",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 233,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#38BDF8",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-previous": {
+      "id": "date-previous",
+      "kind": "text",
+      "name": "Previous   /   Nov 16, 2026",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 245,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Previous   /   Nov 16, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-previous": {
+      "id": "name-previous",
+      "kind": "text",
+      "name": "6.0.9 · Star charts",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 267,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "6.0.9 · Star charts"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-previous": {
+      "id": "open-previous",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 258,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-previous",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "previous"
+          }
+        }
+      ]
+    },
+    "starter-story": {
+      "id": "starter-story",
+      "kind": "container",
+      "name": "Inside the Floating Sanctum",
+      "pageScope": "story",
+      "parentId": null,
+      "children": [
+        "title-story",
+        "kicker-story",
+        "article-story",
+        "back-story",
+        "next-story",
+        "art-story"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-story": {
+      "id": "title-story",
+      "kind": "text",
+      "name": "Inside the Floating Sanctum",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Inside the Floating Sanctum"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-story": {
+      "id": "kicker-story",
+      "kind": "text",
+      "name": "Dec 14, 2026",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Dec 14, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "article-story": {
+      "id": "article-story",
+      "kind": "patch-notes",
+      "name": "News",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "subtext": "Twelve adventurers can enter the Astral Spire together. Split into three groups and tune the bells in the order shown by the stars.",
+        "icon": "crown"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-story": {
+      "id": "back-story",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "news"
+          }
+        }
+      ]
+    },
+    "next-story": {
+      "id": "next-story",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#38BDF8",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 12,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-event": {
+      "id": "starter-event",
+      "kind": "container",
+      "name": "Follow the sky whales",
+      "pageScope": "event",
+      "parentId": null,
+      "children": [
+        "title-event",
+        "kicker-event",
+        "article-event",
+        "back-event",
+        "next-event",
+        "art-event"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-event": {
+      "id": "title-event",
+      "kind": "text",
+      "name": "Follow the sky whales",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Follow the sky whales"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-event": {
+      "id": "kicker-event",
+      "kind": "text",
+      "name": "Nov 16, 2026",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Nov 16, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "article-event": {
+      "id": "article-event",
+      "kind": "patch-notes",
+      "name": "News",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "subtext": "When the first whale crosses the moon, meet the rune weavers on the upper docks. Trace its path to reveal a hidden island.",
+        "icon": "crown"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-event": {
+      "id": "back-event",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "news"
+          }
+        }
+      ]
+    },
+    "next-event": {
+      "id": "next-event",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#38BDF8",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 12,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-release": {
+      "id": "starter-release",
+      "kind": "container",
+      "name": "6.1.0 · Floating Sanctum",
+      "pageScope": "release",
+      "parentId": null,
+      "children": [
+        "title-release",
+        "kicker-release",
+        "release-current",
+        "back-release",
+        "art-release"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-release": {
+      "id": "title-release",
+      "kind": "text",
+      "name": "6.1.0 · Floating Sanctum",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "6.1.0 · Floating Sanctum"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-release": {
+      "id": "kicker-release",
+      "kind": "text",
+      "name": "Dec 14, 2026",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Dec 14, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "release-current": {
+      "id": "release-current",
+      "kind": "patch-notes",
+      "name": "Latest",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Latest",
+        "subtext": "Changes\nThe Spire opens to groups of twelve. Weavers can save two sets of runes.\nFixes\nChanging realms now preserves the order of runes on your belt.",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-release": {
+      "id": "back-release",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-previous": {
+      "id": "starter-previous",
+      "kind": "container",
+      "name": "6.0.9 · Star charts",
+      "pageScope": "previous",
+      "parentId": null,
+      "children": [
+        "title-previous",
+        "kicker-previous",
+        "release-previous",
+        "back-previous",
+        "next-release",
+        "art-previous"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-previous": {
+      "id": "title-previous",
+      "kind": "text",
+      "name": "6.0.9 · Star charts",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "6.0.9 · Star charts"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-previous": {
+      "id": "kicker-previous",
+      "kind": "text",
+      "name": "Nov 16, 2026",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Nov 16, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "release-previous": {
+      "id": "release-previous",
+      "kind": "patch-notes",
+      "name": "Changes",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Changes",
+        "subtext": "The observatory now marks each sky whale sighting on your guild map.",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-previous": {
+      "id": "back-previous",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-previous",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "next-release": {
+      "id": "next-release",
+      "kind": "button",
+      "name": "Latest",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#38BDF8",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 12,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Latest",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "release"
+          }
+        }
+      ]
+    },
+    "starter-explore": {
+      "id": "starter-explore",
+      "kind": "container",
+      "name": "Realms",
+      "pageScope": "explore",
+      "parentId": null,
+      "children": [
+        "title-explore",
+        "choice-one",
+        "choice-two",
+        "starter-profiles"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-explore": {
+      "id": "title-explore",
+      "kind": "text",
+      "name": "Realms",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Realms"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "choice-one": {
+      "id": "choice-one",
+      "kind": "patch-notes",
+      "name": "Moonfen",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 129,
+        "w": 292,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Moonfen",
+        "subtext": "A quiet realm for gathering reeds, crafting runes and trading at dusk.",
+        "icon": "crown"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "choice-two": {
+      "id": "choice-two",
+      "kind": "patch-notes",
+      "name": "Starfall",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 355,
+        "y": 129,
+        "w": 292,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Starfall",
+        "subtext": "Join a raid group at the docks and take the sky ferry to the Spire.",
+        "icon": "crown"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-profiles": {
+      "id": "starter-profiles",
+      "kind": "realm-selector",
+      "name": "Realms",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 660,
+        "y": 129,
+        "w": 248,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-profiles"
+        ]
+      },
+      "props": {
+        "label": "Select",
+        "items": [
+          "Moonfen",
+          "Starfall"
+        ],
+        "targetPageId": "home"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-community": {
+      "id": "starter-community",
+      "kind": "container",
+      "name": "Community",
+      "pageScope": "community",
+      "parentId": null,
+      "children": [
+        "title-community",
+        "community-intro",
+        "community-events",
+        "community-help",
+        "tpl-socials",
+        "art-community"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-community": {
+      "id": "title-community",
+      "kind": "text",
+      "name": "Community",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Community"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "community-intro": {
+      "id": "community-intro",
+      "kind": "patch-notes",
+      "name": "At the guild hall",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 129,
+        "w": 629,
+        "h": 100,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#FFE2A9",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "At the guild hall",
+        "subtext": "Tell the guild which role you play and when you can join a run up the Spire.",
+        "icon": "globe"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "community-events": {
+      "id": "community-events",
+      "kind": "button",
+      "name": "News",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 238,
+        "w": 308,
+        "h": 40,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#38BDF8",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 12,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "icon": "sparkles"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-community-events",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "event"
+          }
+        }
+      ]
+    },
+    "community-help": {
+      "id": "community-help",
+      "kind": "button",
+      "name": "Help",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 598,
+        "y": 238,
+        "w": 310,
+        "h": 40,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Help",
+        "icon": "settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-community-help",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "settings"
+          }
+        }
+      ]
+    },
+    "tpl-socials": {
+      "id": "tpl-socials",
+      "kind": "social-bar",
+      "name": "Channels",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 285,
+        "w": 629,
+        "h": 44,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 14,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#38BDF8",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-socials"
+        ]
+      },
+      "props": {
+        "items": [],
+        "socialStyle": "pills",
+        "configuredOnly": true
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-settings": {
+      "id": "starter-settings",
+      "kind": "container",
+      "name": "Settings",
+      "pageScope": "settings",
+      "parentId": null,
+      "children": [
+        "title-settings",
+        "kicker-settings",
+        "setting-0",
+        "setting-1",
+        "setting-2",
+        "art-settings"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-settings": {
+      "id": "title-settings",
+      "kind": "text",
+      "name": "Settings",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFE2A9",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-settings": {
+      "id": "kicker-settings",
+      "kind": "text",
+      "name": "Help",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 46,
+        "y": 123,
+        "w": 850,
+        "h": 24,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Help"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "setting-0": {
+      "id": "setting-0",
+      "kind": "button",
+      "name": "Preferences",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Preferences",
+        "icon": "settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-0",
+          "trigger": "click",
+          "action": {
+            "type": "toggleSettings"
+          }
+        }
+      ]
+    },
+    "setting-1": {
+      "id": "setting-1",
+      "kind": "button",
+      "name": "Choose install folder",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 213,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Choose install folder",
+        "icon": "gamepad"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-1",
+          "trigger": "click",
+          "action": {
+            "type": "chooseFolder"
+          }
+        }
+      ]
+    },
+    "setting-2": {
+      "id": "setting-2",
+      "kind": "button",
+      "name": "Install or verify",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 270,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 12,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#38BDF8",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Install or verify",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-2",
+          "trigger": "click",
+          "action": {
+            "type": "install"
+          }
+        }
+      ]
+    },
+    "starter-crest": {
+      "id": "starter-crest",
+      "name": "Eldoria · Home",
+      "pageScope": "all",
+      "parentId": null,
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-crest"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 53,
+        "h": 51,
+        "zIndex": 32,
+        "overflow": "hidden",
+        "x": 29,
+        "y": 12
+      },
+      "props": {
+        "assetId": "kit-crest",
+        "fit": "contain",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "home-crest": {
+      "id": "home-crest",
+      "name": "Eldoria · Home",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-insignia"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 98,
+        "h": 89,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 192,
+        "y": 93
+      },
+      "props": {
+        "assetId": "kit-crest",
+        "fit": "contain",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "starter-thumbnail": {
+      "id": "starter-thumbnail",
+      "name": "Eldoria Background",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-thumb"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 79,
+        "h": 66,
+        "zIndex": 6,
+        "overflow": "hidden",
+        "x": 575,
+        "y": 397
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "28% 44%",
+        "cropScale": 1.55,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-story": {
+      "id": "art-story",
+      "name": "Eldoria Background",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-event": {
+      "id": "art-event",
+      "name": "Eldoria Background",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "73% 57%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-release": {
+      "id": "art-release",
+      "name": "Eldoria Background",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-previous": {
+      "id": "art-previous",
+      "name": "Eldoria Background",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-community": {
+      "id": "art-community",
+      "name": "Eldoria Background",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-settings": {
+      "id": "art-settings",
+      "name": "Eldoria Background",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-story": {
+      "id": "image-story",
+      "name": "Eldoria Background",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 138
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "16% 44%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-event": {
+      "id": "image-event",
+      "name": "Eldoria Background",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 241
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "81% 52%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-release": {
+      "id": "image-release",
+      "name": "Eldoria Background",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 138
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "16% 44%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-previous": {
+      "id": "image-previous",
+      "name": "Eldoria Background",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-mmorpg",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 241
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "81% 52%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    }
+  },
+  "navigation": {
+    "menus": {
+      "main-nav": {
+        "id": "main-nav",
+        "name": "Eldoria",
+        "orientation": "horizontal",
+        "style": "tabs",
+        "items": [
+          {
+            "id": "menu-home",
+            "label": "Home",
+            "target": {
+              "kind": "page",
+              "pageId": "home"
+            }
+          },
+          {
+            "id": "menu-news",
+            "label": "News",
+            "target": {
+              "kind": "page",
+              "pageId": "news"
+            }
+          },
+          {
+            "id": "menu-patch-notes",
+            "label": "Patch notes",
+            "target": {
+              "kind": "page",
+              "pageId": "patch-notes"
+            }
+          },
+          {
+            "id": "menu-explore",
+            "label": "Realms",
+            "target": {
+              "kind": "page",
+              "pageId": "explore"
+            }
+          },
+          {
+            "id": "menu-community",
+            "label": "Community",
+            "target": {
+              "kind": "page",
+              "pageId": "community"
+            }
+          },
+          {
+            "id": "menu-settings",
+            "label": "Settings",
+            "target": {
+              "kind": "page",
+              "pageId": "settings"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "templateLink": {
+    "templateId": "mmorpg",
+    "layoutStructure": "mmorpg",
+    "layoutMode": "community",
+    "activeLens": "template",
+    "detachedNodeIds": [],
+    "lastSyncedHash": "b79b209154d24876",
+    "params": {
+      "playPosition": "left",
+      "playSize": "lg",
+      "playLabel": "Enter world",
+      "socialPosition": "sidebar",
+      "socialSize": "sm",
+      "socialStyle": "pills",
+      "updatesPosition": "bottom",
+      "widgetOrder": [
+        "status",
+        "patchNotes",
+        "socials"
+      ],
+      "enabledWidgets": {
+        "status": true,
+        "patchNotes": true,
+        "socials": true
+      },
+      "socials": {
+        "discord": true,
+        "youtube": false,
+        "x": false,
+        "twitch": false
+      },
+      "fontStyle": "sans",
+      "titleScale": 1,
+      "padding": 20
+    }
+  }
+}

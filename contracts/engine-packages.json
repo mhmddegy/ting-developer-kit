@@ -1,0 +1,72 @@
+{
+  "integrationEngines": [
+    "unity",
+    "unreal-engine",
+    "godot"
+  ],
+  "editorPackages": {
+    "unity": {
+      "installTarget": "Packages/gg.ting.publisher/",
+      "autoSyncHook": "IPostprocessBuildWithReport",
+      "minEngineVersion": "2020.3+",
+      "name": "Unity",
+      "versionBadge": "Unity 2020.3+",
+      "packageId": "gg.ting.publisher",
+      "secretStorage": "EditorPrefs",
+      "menu": "Tools → Ting.gg → Publisher",
+      "files": [
+        "Editor/TingApiClient.cs",
+        "Editor/TingLanguage.cs",
+        "Editor/TingPostBuildHook.cs",
+        "Editor/TingPublisherSettings.cs",
+        "Editor/TingPublisherWindow.cs",
+        "Editor/gg.ting.publisher.Editor.asmdef",
+        "README.md",
+        "Tests/PublisherChecks.cs",
+        "Tests/gg.ting.publisher.Tests.asmdef",
+        "package.json"
+      ]
+    },
+    "unreal-engine": {
+      "installTarget": "Plugins/TingPublisher/",
+      "autoSyncHook": null,
+      "minEngineVersion": "5.0+",
+      "name": "Unreal Engine",
+      "versionBadge": "UE 5",
+      "packageId": "TingPublisher",
+      "secretStorage": "EditorPerProjectUserSettings",
+      "menu": "Window → Ting.gg Publisher",
+      "files": [
+        "README.md",
+        "Source/TingPublisher/Private/TingPublisherClient.cpp",
+        "Source/TingPublisher/Private/TingPublisherModule.cpp",
+        "Source/TingPublisher/Private/TingPublisherSettings.cpp",
+        "Source/TingPublisher/Private/TingPublisherTests.cpp",
+        "Source/TingPublisher/Private/TingPublisherText.h",
+        "Source/TingPublisher/Public/TingPublisherClient.h",
+        "Source/TingPublisher/Public/TingPublisherModule.h",
+        "Source/TingPublisher/Public/TingPublisherSettings.h",
+        "Source/TingPublisher/TingPublisher.Build.cs",
+        "TingPublisher.uplugin"
+      ]
+    },
+    "godot": {
+      "installTarget": "addons/ting_publisher/",
+      "autoSyncHook": "EditorExportPlugin._export_end",
+      "minEngineVersion": null,
+      "name": "Godot",
+      "versionBadge": "Godot 4.4.1",
+      "packageId": "addons/ting_publisher",
+      "secretStorage": "EditorSettings",
+      "menu": "Project → Project Settings → Plugins → Ting.gg Publisher",
+      "files": [
+        "README.md",
+        "addons/ting_publisher/plugin.cfg",
+        "addons/ting_publisher/ting_api.gd",
+        "addons/ting_publisher/ting_dock.gd",
+        "addons/ting_publisher/ting_i18n.gd",
+        "addons/ting_publisher/ting_publisher.gd"
+      ]
+    }
+  }
+}

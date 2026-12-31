@@ -1,0 +1,56 @@
+{
+  "name": "@ting-gg/studio-sdk",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript SDK for Ting Studio (/api/v1/studio/*), transactional design operations, sandboxed custom widgets, and desktop launcher integration.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://ting.gg/docs/api",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./widget-sdk": {
+      "types": "./dist/widget-sdk.d.ts",
+      "default": "./dist/widget-sdk.js"
+    },
+    "./schemas": {
+      "types": "./dist/schemas.d.ts",
+      "default": "./dist/schemas.js"
+    },
+    "./bridge": {
+      "types": "./dist/bridge.d.ts",
+      "default": "./dist/bridge.js"
+    }
+  },
+  "files": [
+    "dist/*.js",
+    "dist/*.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/sdk.test.mjs",
+    "test:package": "node --test tests/package.test.mjs",
+    "typecheck": "node scripts/compile.mjs --noEmit",
+    "build": "node scripts/compile.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mhmddegy/ting-developer-kit.git",
+    "directory": "sdk"
+  },
+  "bugs": {
+    "url": "https://github.com/mhmddegy/ting-developer-kit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

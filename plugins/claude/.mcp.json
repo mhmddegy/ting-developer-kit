@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "ting": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "https://ting.gg/ting-gg-mcp-2.0.0.tgz",
+        "--stdio"
+      ],
+      "env": {
+        "TING_API_ORIGIN": "https://ting.gg",
+        "TING_AGENT_TOKEN": "${TING_AGENT_TOKEN}"
+      }
+    }
+  }
+}

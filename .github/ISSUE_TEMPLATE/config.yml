@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private)
+    url: mailto:hello@ting.gg
+    about: Please report security issues privately per SECURITY.md.
+  - name: Ting.gg Platform Support
+    url: https://ting.gg/support
+    about: Account, billing, or hosted service inquiries.
+  - name: Developer Documentation
+    url: https://ting.gg/docs/api
+    about: Live API reference, authentication, and guides.

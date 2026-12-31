@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ting.gg/schemas/widget-manifest.v1.json",
+  "title": "Ting Studio Widget Manifest v1",
+  "description": "Manifest contract for sandboxed custom widgets executed via ting.widget-rpc.v1.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "slug",
+    "name",
+    "version",
+    "sandboxPolicy",
+    "capabilities",
+    "defaultSize",
+    "configSchema",
+    "files"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "ting.widget.v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]{1,64}$"
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]{2,48}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?$"
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 280
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "sandboxPolicy": {
+      "const": "allow-scripts"
+    },
+    "capabilities": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "launcher.state.read",
+          "launcher.play",
+          "launcher.install",
+          "launcher.stop",
+          "launcher.openUrl",
+          "navigation.page",
+          "serverStatus.read",
+          "storage.widgetState",
+          "events.emit",
+          "console.log"
+        ]
+      }
+    },
+    "defaultSize": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "w",
+        "h"
+      ],
+      "properties": {
+        "w": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 1920
+        },
+        "h": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 1080
+        },
+        "minW": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 1920
+        },
+        "minH": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 1080
+        },
+        "maxW": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 1920
+        },
+        "maxH": {
+          "type": "integer",
+          "minimum": 40,
+          "maximum": 1080
+        }
+      }
+    },
+    "configSchema": {
+      "type": "object",
+      "maxProperties": 32,
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "type",
+          "label"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "string",
+              "number",
+              "boolean",
+              "color",
+              "enum"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "default": {},
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "min": {
+            "type": "number"
+          },
+          "max": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^[a-zA-Z][a-zA-Z0-9._-]{0,47}$"
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 200
+          }
+        }
+      }
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "js"
+      ],
+      "properties": {
+        "js": {
+          "type": "string"
+        },
+        "css": {
+          "type": "string"
+        },
+        "html": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "x-limits": {
+    "maxBundleBytes": 131072,
+    "maxConfigKeys": 32,
+    "maxEvents": 24,
+    "rpcProtocol": "ting.widget-rpc.v1",
+    "productionRuntimeCustomJsEnabledByDefault": false
+  }
+}

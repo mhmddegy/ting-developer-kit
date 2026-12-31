@@ -1,0 +1,302 @@
+{
+  "contractVersion": "ting.studio-operations.v1",
+  "apiNamespace": "/api/v1",
+  "maxOperationsPerBatch": 250,
+  "supportedLocales": [
+    "en",
+    "de",
+    "es",
+    "it",
+    "ar",
+    "zh",
+    "ja",
+    "ko",
+    "fr",
+    "pl"
+  ],
+  "widgetCapabilities": [
+    "launcher.state.read",
+    "launcher.play",
+    "launcher.install",
+    "launcher.stop",
+    "launcher.openUrl",
+    "navigation.page",
+    "serverStatus.read",
+    "storage.widgetState",
+    "events.emit",
+    "console.log"
+  ],
+  "operationTypes": [
+    "addNode",
+    "updateNode",
+    "moveNode",
+    "resizeNode",
+    "reparentNode",
+    "reorderChildren",
+    "deleteNode",
+    "duplicateNodes",
+    "setNodeStyle",
+    "setNodeProps",
+    "setNodeLayout",
+    "setNodeInteractions",
+    "setNodeVisibility",
+    "setToken",
+    "upsertAsset",
+    "deleteAsset",
+    "setGlobalCss",
+    "setComponentCss",
+    "setNodeCss",
+    "upsertComponent",
+    "deleteComponent",
+    "instantiateComponent",
+    "detachInstance",
+    "upsertWidget",
+    "deleteWidget",
+    "upsertPage",
+    "deletePage",
+    "setResponsiveOverride",
+    "upsertNavMenu",
+    "deleteNavMenu",
+    "updateMetadata",
+    "applyTemplatePreset",
+    "buildFromParts",
+    "setActiveLens"
+  ],
+  "scopes": [
+    {
+      "scope": "project:read",
+      "tier": "free",
+      "riskClass": "read",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Read projects, revisions, summaries, validation diagnostics, components, templates, assets, and release history."
+    },
+    {
+      "scope": "project:write",
+      "tier": "free",
+      "riskClass": "draft-write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Create and update draft projects (archiving non-empty projects or enabling public pages requires human approval)."
+    },
+    {
+      "scope": "design:write",
+      "tier": "free",
+      "riskClass": "draft-write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Apply transactional /operations batches, restore revisions, apply templates, and save draft revisions."
+    },
+    {
+      "scope": "css:write",
+      "tier": "free",
+      "riskClass": "draft-write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Author global, component, and node CSS through the server-side PostCSS AST compiler."
+    },
+    {
+      "scope": "components:write",
+      "tier": "free",
+      "riskClass": "draft-write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Create, update, version, and delete reusable workspace components."
+    },
+    {
+      "scope": "widgets:read",
+      "tier": "free",
+      "riskClass": "read",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Inspect and statically validate private, official, and community sandboxed widgets."
+    },
+    {
+      "scope": "widgets:write",
+      "tier": "free",
+      "riskClass": "draft-write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Create, update, and attach private workspace sandboxed widgets."
+    },
+    {
+      "scope": "widgets:publish",
+      "tier": "free-or-paid",
+      "riskClass": "approval-gated",
+      "approvalGated": true,
+      "maxTtlHours": 168,
+      "description": "Request public community directory publishing for a widget (human approval required)."
+    },
+    {
+      "scope": "assets:write",
+      "tier": "free-or-paid",
+      "riskClass": "write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Upload and delete verified launcher media assets within workspace allowance."
+    },
+    {
+      "scope": "templates:write",
+      "tier": "free-or-paid",
+      "riskClass": "write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Create and delete private workspace templates (public sharing requires human approval)."
+    },
+    {
+      "scope": "import:run",
+      "tier": "free",
+      "riskClass": "draft-write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Inspect and import .tingstudio, .tingdesign, JSON, CSS, or design tokens into drafts."
+    },
+    {
+      "scope": "export:run",
+      "tier": "free",
+      "riskClass": "read",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Export projects and revisions as .tingstudio or .tingdesign archives."
+    },
+    {
+      "scope": "preview:read",
+      "tier": "free",
+      "riskClass": "read",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Mint, inspect diagnostics for, and revoke short-lived preview grants."
+    },
+    {
+      "scope": "releases:prepare",
+      "tier": "free-or-paid",
+      "riskClass": "prep-write",
+      "approvalGated": false,
+      "maxTtlHours": 2160,
+      "description": "Run release preflight readiness checks and prepare test-channel staging."
+    },
+    {
+      "scope": "releases:activate",
+      "tier": "paid",
+      "riskClass": "approval-gated",
+      "approvalGated": true,
+      "maxTtlHours": 168,
+      "description": "Activate live launcher designs, promote test to stable, or rollback channels (Paid + Human Approval required)."
+    }
+  ],
+  "scopePresets": [
+    {
+      "id": "read_only_auditor",
+      "name": "Read-Only Auditor",
+      "description": "Inspect projects, validate CSS/schema, inspect widgets, and mint previews without writing.",
+      "scopes": [
+        "project:read",
+        "widgets:read",
+        "preview:read"
+      ],
+      "defaultTtlHours": 720
+    },
+    {
+      "id": "free_studio_designer",
+      "name": "Free Studio Designer",
+      "description": "Full Free Ting Studio design authoring, CSS, components, templates, assets, previews, and export.",
+      "scopes": [
+        "project:read",
+        "project:write",
+        "design:write",
+        "css:write",
+        "components:write",
+        "assets:write",
+        "templates:write",
+        "preview:read",
+        "export:run"
+      ],
+      "defaultTtlHours": 720
+    },
+    {
+      "id": "widget_developer",
+      "name": "Widget Developer",
+      "description": "Build, validate, attach, and preview private sandboxed widgets.",
+      "scopes": [
+        "project:read",
+        "design:write",
+        "widgets:read",
+        "widgets:write",
+        "preview:read"
+      ],
+      "defaultTtlHours": 720
+    },
+    {
+      "id": "import_migration_agent",
+      "name": "Import / Migration Agent",
+      "description": "Inspect, migrate, improve, and export portable launcher packages.",
+      "scopes": [
+        "project:read",
+        "project:write",
+        "design:write",
+        "css:write",
+        "import:run",
+        "export:run",
+        "preview:read"
+      ],
+      "defaultTtlHours": 336
+    },
+    {
+      "id": "release_prep_agent",
+      "name": "Release Prep Agent",
+      "description": "Run release preflight diagnostics and preview checks prior to human release handoff.",
+      "scopes": [
+        "project:read",
+        "preview:read",
+        "releases:prepare"
+      ],
+      "defaultTtlHours": 168
+    }
+  ],
+  "approvalGatedActions": [
+    "design.activate",
+    "release.publish",
+    "release.promote",
+    "release.rollback",
+    "widget.publish_public",
+    "template.publish_public",
+    "project.delete",
+    "public_page.enable"
+  ],
+  "notes": {
+    "draftOperations": "Free Ting Studio accounts can run all draft design, CSS, component, widget, import/export, validation, and preview operations.",
+    "productionOperations": "Production build uploads, release publishing, live launcher design activation, and public game pages require a paid production subscription and explicit approval where applicable.",
+    "exportGrants": "Signed export download grants are pinned to exact immutable revision UUIDs (10-minute TTL). Requests with client-provided assetBlobs must use inline delivery."
+  },
+  "maxMcpOperationsPerBatch": 100,
+  "aliases": [
+    "node.create",
+    "node.update",
+    "node.move",
+    "node.reparent",
+    "node.delete",
+    "node.duplicate",
+    "node.group",
+    "node.ungroup",
+    "page.create",
+    "page.update",
+    "page.delete",
+    "page.reorder",
+    "token.set",
+    "token.delete",
+    "style.setGlobalCss",
+    "style.setNodeCss",
+    "style.setComponentCss",
+    "component.create",
+    "component.update",
+    "component.instantiate",
+    "component.detach",
+    "widget.attach",
+    "widget.configure",
+    "navigation.update",
+    "interaction.set",
+    "localization.set",
+    "theme.convertTemplateToFreeform",
+    "metadata.update"
+  ]
+}

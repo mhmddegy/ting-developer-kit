@@ -1,0 +1,12 @@
+{
+  "gbBytes": 1000000000,
+  "uploads": {
+    "maxBuildGb": 150,
+    "maxFolderFiles": 10000,
+    "maxMultipartParts": 10000,
+    "maxEnvelopeBytes": 4194304,
+    "maxDeliveryUrlJsonBytes": 2048,
+    "browserChunkBytes": 8388608,
+    "defaultDeliveryUrlJsonBytes": 115
+  }
+}

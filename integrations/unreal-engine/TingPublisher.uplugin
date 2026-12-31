@@ -1,0 +1,29 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "Ting.gg Publisher",
+  "Description": "Review and publish packaged Unreal Engine 5 builds to Ting.gg.",
+  "Category": "Deployment",
+  "CreatedBy": "Ting.gg",
+  "CreatedByURL": "https://ting.gg",
+  "DocsURL": "https://ting.gg/docs/api",
+  "MarketplaceURL": "",
+  "SupportURL": "https://ting.gg/support",
+  "CanContainContent": false,
+  "IsBetaVersion": false,
+  "IsExperimentalVersion": false,
+  "Installed": false,
+  "Modules": [
+    {
+      "Name": "TingPublisher",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit",
+      "PlatformAllowList": [
+        "Win64",
+        "Linux",
+        "Mac"
+      ]
+    }
+  ]
+}

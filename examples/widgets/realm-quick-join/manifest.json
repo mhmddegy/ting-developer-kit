@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "ting.widget.v1",
+  "id": "realm-quick-join",
+  "slug": "realm-quick-join",
+  "name": "Realm Status & Quick-Join",
+  "version": "1.0.0",
+  "description": "Live server status card with a gesture-gated quick-join Play button.",
+  "author": "Ting Studio",
+  "sandboxPolicy": "allow-scripts",
+  "capabilities": [
+    "launcher.state.read",
+    "serverStatus.read",
+    "launcher.play"
+  ],
+  "defaultSize": {
+    "w": 280,
+    "h": 120,
+    "minW": 200,
+    "minH": 96
+  },
+  "configSchema": {
+    "label": {
+      "type": "string",
+      "label": "Join Button Label",
+      "default": "Quick Join"
+    },
+    "offlineLabel": {
+      "type": "string",
+      "label": "Offline Label",
+      "default": "Maintenance"
+    },
+    "launchArgs": {
+      "type": "string",
+      "label": "Launch Args",
+      "default": "--realm=eu"
+    }
+  },
+  "files": {
+    "js": "widget.js",
+    "css": "widget.css",
+    "html": "index.html"
+  }
+}

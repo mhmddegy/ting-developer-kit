@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "ting.widget.v1",
+  "id": "season-countdown",
+  "slug": "season-countdown",
+  "name": "Release Countdown / Season Timer",
+  "version": "1.0.0",
+  "description": "Displays a live countdown to your next season launch with page navigation.",
+  "author": "Ting Studio",
+  "sandboxPolicy": "allow-scripts",
+  "capabilities": [
+    "navigation.page"
+  ],
+  "defaultSize": {
+    "w": 280,
+    "h": 112,
+    "minW": 200,
+    "minH": 90
+  },
+  "configSchema": {
+    "title": {
+      "type": "string",
+      "label": "Event Title",
+      "default": "Season Launch"
+    },
+    "targetIso": {
+      "type": "string",
+      "label": "Target UTC ISO",
+      "default": "2027-01-15T18:00:00Z"
+    },
+    "ctaLabel": {
+      "type": "string",
+      "label": "Link Label",
+      "default": "View Patch Notes"
+    },
+    "targetPageId": {
+      "type": "string",
+      "label": "Target Page ID",
+      "default": "patch-notes"
+    }
+  },
+  "files": {
+    "js": "widget.js",
+    "css": "widget.css",
+    "html": "index.html"
+  }
+}

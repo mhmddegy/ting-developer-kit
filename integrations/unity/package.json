@@ -1,0 +1,21 @@
+{
+  "name": "gg.ting.publisher",
+  "version": "1.0.0",
+  "displayName": "Ting.gg Publisher",
+  "description": "Review desktop builds and publish from Unity Editor with optional automatic uploads.",
+  "unity": "2020.3",
+  "keywords": [
+    "ting.gg",
+    "publisher",
+    "deployment",
+    "distribution",
+    "cdn",
+    "launcher"
+  ],
+  "author": {
+    "name": "Ting.gg",
+    "url": "https://ting.gg"
+  },
+  "license": "MIT",
+  "documentationUrl": "https://ting.gg/docs/api"
+}

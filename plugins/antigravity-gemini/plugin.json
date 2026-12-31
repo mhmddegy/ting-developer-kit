@@ -1,0 +1,24 @@
+{
+  "name": "ting-gg",
+  "displayName": "Ting Studio & Distribution",
+  "version": "2.0.0",
+  "description": "Build, validate, preview, and ship Ting Studio launcher projects (ting.studio-project.v1), scoped CSS, sandboxed custom widgets, and signed release channels via @ting-gg/mcp v2.0.0.",
+  "author": {
+    "name": "Ting.gg",
+    "url": "https://ting.gg"
+  },
+  "homepage": "https://ting.gg/docs/api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mhmddegy/ting-developer-kit"
+  },
+  "mcpConfig": "./mcp_config.json",
+  "skills": [
+    "./skills/ting-studio/SKILL.md"
+  ],
+  "suggestedPrompts": [
+    "Create a Free Ting Studio draft project, tune its design tokens and scoped CSS via transactional operations, and mint an ephemeral preview URL",
+    "Author and statically validate a sandboxed ting.widget.v1 server-status ticker widget",
+    "Run release preflight checks and prepare a human-approved production handoff"
+  ]
+}

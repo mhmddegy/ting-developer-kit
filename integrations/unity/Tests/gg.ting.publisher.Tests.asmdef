@@ -1,0 +1,10 @@
+{
+  "name": "gg.ting.publisher.Tests",
+  "references": [
+    "gg.ting.publisher.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": false
+}

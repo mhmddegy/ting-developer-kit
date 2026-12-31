@@ -1,0 +1,4631 @@
+{
+  "nodes": {
+    "lang-de": {
+      "id": "lang-de",
+      "kind": "button",
+      "name": "Locale DE",
+      "props": {
+        "text": "DE"
+      },
+      "style": {
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "radius": 8,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "borderColor": "rgba(255, 255, 255, 0.14)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-lang-row",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-lang-de",
+          "action": {
+            "type": "setLocale",
+            "locale": "de"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "lang-en": {
+      "id": "lang-en",
+      "kind": "button",
+      "name": "Locale EN",
+      "props": {
+        "text": "EN"
+      },
+      "style": {
+        "bg": "rgba(212, 175, 55, 0.24)",
+        "radius": 8,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#F6E08E",
+        "fontWeight": "bold",
+        "borderColor": "rgba(212, 175, 55, 0.55)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-lang-row",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-lang-en",
+          "action": {
+            "type": "setLocale",
+            "locale": "en"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "lang-es": {
+      "id": "lang-es",
+      "kind": "button",
+      "name": "Locale ES",
+      "props": {
+        "text": "ES"
+      },
+      "style": {
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "radius": 8,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "borderColor": "rgba(255, 255, 255, 0.14)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-lang-row",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-lang-es",
+          "action": {
+            "type": "setLocale",
+            "locale": "es"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "lang-fr": {
+      "id": "lang-fr",
+      "kind": "button",
+      "name": "Locale FR",
+      "props": {
+        "text": "FR"
+      },
+      "style": {
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "radius": 8,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "borderColor": "rgba(255, 255, 255, 0.14)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-lang-row",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-lang-fr",
+          "action": {
+            "type": "setLocale",
+            "locale": "fr"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "lang-ja": {
+      "id": "lang-ja",
+      "kind": "button",
+      "name": "Locale JA",
+      "props": {
+        "text": "JA"
+      },
+      "style": {
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "radius": 8,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "borderColor": "rgba(255, 255, 255, 0.14)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-lang-row",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-lang-ja",
+          "action": {
+            "type": "setLocale",
+            "locale": "ja"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "lang-ko": {
+      "id": "lang-ko",
+      "kind": "button",
+      "name": "Locale KO",
+      "props": {
+        "text": "KO"
+      },
+      "style": {
+        "bg": "rgba(255, 255, 255, 0.05)",
+        "radius": 8,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "borderColor": "rgba(255, 255, 255, 0.14)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-lang-row",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-lang-ko",
+          "action": {
+            "type": "setLocale",
+            "locale": "ko"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "home-nav": {
+      "id": "home-nav",
+      "kind": "nav-tabs",
+      "name": "Primary Navigation",
+      "props": {
+        "items": [
+          "Home",
+          "News",
+          "Server Status",
+          "Settings"
+        ],
+        "menuId": "main-nav"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.82)",
+        "blur": 10,
+        "radius": 12,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "accentColor": "#D4AF37",
+        "borderColor": "rgba(212, 175, 55, 0.30)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-header",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-nav": {
+      "id": "news-nav",
+      "kind": "nav-tabs",
+      "name": "Primary Navigation",
+      "props": {
+        "items": [
+          "Home",
+          "News",
+          "Server Status",
+          "Settings"
+        ],
+        "menuId": "main-nav"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.82)",
+        "blur": 10,
+        "radius": 12,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "accentColor": "#D4AF37",
+        "borderColor": "rgba(212, 175, 55, 0.30)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-header",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-body": {
+      "id": "home-body",
+      "kind": "container",
+      "name": "Home Main Grid",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "grid": {
+          "colGap": 14,
+          "rowGap": 12,
+          "columns": "268px minmax(0, 1fr)"
+        },
+        "mode": "grid",
+        "zIndex": 5,
+        "positionType": "flow"
+      },
+      "children": [
+        "home-left-col",
+        "home-right-col"
+      ],
+      "parentId": "home-root",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-root": {
+      "id": "home-root",
+      "kind": "container",
+      "name": "Home Root Container",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "classNames": [
+          "aetheria-shell"
+        ]
+      },
+      "layout": {
+        "h": 540,
+        "w": 960,
+        "flex": {
+          "gap": 12,
+          "align": "stretch",
+          "justify": "between",
+          "padding": [
+            16,
+            18,
+            16,
+            18
+          ],
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 0
+      },
+      "children": [
+        "home-header",
+        "home-body",
+        "home-footer"
+      ],
+      "parentId": null,
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-grid": {
+      "id": "news-grid",
+      "kind": "container",
+      "name": "Chronicle Cards Grid",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "grid": {
+          "colGap": 12,
+          "rowGap": 10,
+          "columns": "repeat(2, minmax(0, 1fr))"
+        },
+        "mode": "grid",
+        "zIndex": 5,
+        "positionType": "flow"
+      },
+      "children": [
+        "news-card-1",
+        "news-card-2",
+        "news-card-3",
+        "news-changelog"
+      ],
+      "parentId": "news-root",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-root": {
+      "id": "news-root",
+      "kind": "container",
+      "name": "News Root Container",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "classNames": [
+          "aetheria-shell"
+        ]
+      },
+      "layout": {
+        "h": 540,
+        "w": 960,
+        "flex": {
+          "gap": 10,
+          "align": "stretch",
+          "justify": "between",
+          "padding": [
+            16,
+            18,
+            16,
+            18
+          ],
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 0
+      },
+      "children": [
+        "news-header",
+        "news-banner",
+        "news-grid",
+        "news-footer"
+      ],
+      "parentId": null,
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-crest": {
+      "id": "home-crest",
+      "kind": "image",
+      "name": "Aetheria Crest",
+      "props": {
+        "alt": "Aetheria Guild Crest",
+        "fit": "contain",
+        "assetId": "aetheria-crest"
+      },
+      "style": {
+        "radius": 8,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-crest"
+        ]
+      },
+      "layout": {
+        "h": 34,
+        "w": 34,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-brand-grp",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-crest": {
+      "id": "news-crest",
+      "kind": "image",
+      "name": "Aetheria Crest",
+      "props": {
+        "alt": "Aetheria Guild Crest",
+        "fit": "contain",
+        "assetId": "aetheria-crest"
+      },
+      "style": {
+        "radius": 8,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-crest"
+        ]
+      },
+      "layout": {
+        "h": 34,
+        "w": 34,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-brand-grp",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-nav": {
+      "id": "status-nav",
+      "kind": "nav-tabs",
+      "name": "Primary Navigation",
+      "props": {
+        "items": [
+          "Home",
+          "News",
+          "Server Status",
+          "Settings"
+        ],
+        "menuId": "main-nav"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.82)",
+        "blur": 10,
+        "radius": 12,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "accentColor": "#D4AF37",
+        "borderColor": "rgba(212, 175, 55, 0.30)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-header",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-footer": {
+      "id": "home-footer",
+      "kind": "container",
+      "name": "Home Action Dock",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 12,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 20,
+        "positionType": "flow"
+      },
+      "children": [
+        "home-progress",
+        "home-realm-picker",
+        "home-play-btn"
+      ],
+      "parentId": "home-root",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-header": {
+      "id": "home-header",
+      "kind": "container",
+      "name": "home Header Bar",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "classNames": [
+          "aetheria-header"
+        ]
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 15,
+        "positionType": "flow"
+      },
+      "children": [
+        "home-brand-grp",
+        "home-nav",
+        "home-status-pill"
+      ],
+      "parentId": "home-root",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-banner": {
+      "id": "news-banner",
+      "kind": "image",
+      "name": "Floating Sanctum Banner",
+      "props": {
+        "alt": "Expansion 6.1 Floating Sanctum Banner",
+        "fit": "cover",
+        "assetId": "banner-floating-sanctum"
+      },
+      "style": {
+        "radius": 14,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-banner-frame"
+        ],
+        "borderColor": "rgba(56, 189, 248, 0.34)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 112,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-root",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-card-1": {
+      "id": "news-card-1",
+      "kind": "component-instance",
+      "name": "Expansion 6.1 Card",
+      "props": {},
+      "style": {
+        "opacity": 1
+      },
+      "layout": {
+        "h": 124,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "instance": {
+        "variantId": "featured",
+        "componentId": "chronicle-news-card",
+        "propOverrides": {
+          "summary": "Assemble 12 heroes to confront Archon Vaelen across four skyborne encounters with celestial loot tables.",
+          "dateText": "DEC 22",
+          "headline": "Floating Sanctum Mythic Wing",
+          "categoryTag": "RAID RELEASE"
+        }
+      },
+      "parentId": "news-grid",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-card-2": {
+      "id": "news-card-2",
+      "kind": "component-instance",
+      "name": "Solstice Arena Card",
+      "props": {},
+      "style": {
+        "opacity": 1
+      },
+      "layout": {
+        "h": 124,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "instance": {
+        "variantId": "standard",
+        "componentId": "chronicle-news-card",
+        "propOverrides": {
+          "summary": "Earn Gilded Gladiator armor sets, astral drake mounts, and leaderboard rewards in 3v3 rated skirmishes.",
+          "dateText": "DEC 18",
+          "headline": "Winter Solstice Arena Opens",
+          "categoryTag": "PVP SEASON IV"
+        }
+      },
+      "parentId": "news-grid",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-card-3": {
+      "id": "news-card-3",
+      "kind": "component-instance",
+      "name": "Guild Skyships Card",
+      "props": {},
+      "style": {
+        "opacity": 1
+      },
+      "layout": {
+        "h": 124,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "instance": {
+        "variantId": "standard",
+        "componentId": "chronicle-news-card",
+        "propOverrides": {
+          "summary": "Preview modular airship decks, guild heraldry banners, and cooperative astral trade routes arriving in 6.2.",
+          "dateText": "DEC 11",
+          "headline": "Skyship Crafting & Housing",
+          "categoryTag": "DEV CHRONICLE"
+        }
+      },
+      "parentId": "news-grid",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-footer": {
+      "id": "news-footer",
+      "kind": "container",
+      "name": "News Footer Bar",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 10,
+        "positionType": "flow"
+      },
+      "children": [
+        "news-back-btn",
+        "news-discord-btn",
+        "news-play-btn"
+      ],
+      "parentId": "news-root",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-header": {
+      "id": "news-header",
+      "kind": "container",
+      "name": "news Header Bar",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "classNames": [
+          "aetheria-header"
+        ]
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 15,
+        "positionType": "flow"
+      },
+      "children": [
+        "news-brand-grp",
+        "news-nav",
+        "news-status-pill"
+      ],
+      "parentId": "news-root",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-root": {
+      "id": "status-root",
+      "kind": "container",
+      "name": "Status Root Container",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "classNames": [
+          "aetheria-shell"
+        ]
+      },
+      "layout": {
+        "h": 540,
+        "w": 960,
+        "flex": {
+          "gap": 10,
+          "align": "stretch",
+          "justify": "between",
+          "padding": [
+            16,
+            18,
+            16,
+            18
+          ],
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 0
+      },
+      "children": [
+        "status-header",
+        "status-summary",
+        "status-realms-grid",
+        "status-lower",
+        "status-footer"
+      ],
+      "parentId": null,
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-socials": {
+      "id": "home-socials",
+      "kind": "social-bar",
+      "name": "Community Social Dock",
+      "props": {
+        "text": "Guild Channels",
+        "items": [
+          "discord",
+          "youtube",
+          "x",
+          "twitch"
+        ],
+        "socialSize": "sm",
+        "socialStyle": "pills",
+        "socialPosition": "sidebar"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.82)",
+        "blur": 10,
+        "radius": 12,
+        "opacity": 1,
+        "fontSize": 11,
+        "textColor": "#E2E8F0",
+        "accentColor": "#38BDF8",
+        "borderColor": "rgba(212, 175, 55, 0.24)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 36,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 4,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-left-col",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-nav": {
+      "id": "settings-nav",
+      "kind": "nav-tabs",
+      "name": "Primary Navigation",
+      "props": {
+        "items": [
+          "Home",
+          "News",
+          "Server Status",
+          "Settings"
+        ],
+        "menuId": "main-nav"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.82)",
+        "blur": 10,
+        "radius": 12,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "bold",
+        "accentColor": "#D4AF37",
+        "borderColor": "rgba(212, 175, 55, 0.30)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 34,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-header",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-crest": {
+      "id": "status-crest",
+      "kind": "image",
+      "name": "Aetheria Crest",
+      "props": {
+        "alt": "Aetheria Guild Crest",
+        "fit": "contain",
+        "assetId": "aetheria-crest"
+      },
+      "style": {
+        "radius": 8,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-crest"
+        ]
+      },
+      "layout": {
+        "h": 34,
+        "w": 34,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-brand-grp",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-lower": {
+      "id": "status-lower",
+      "kind": "container",
+      "name": "Maintenance Advisory Row",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "grid": {
+          "colGap": 12,
+          "rowGap": 10,
+          "columns": "minmax(0, 1fr) 248px"
+        },
+        "mode": "grid",
+        "zIndex": 6,
+        "positionType": "flow"
+      },
+      "children": [
+        "status-advisory",
+        "status-selector"
+      ],
+      "parentId": "status-root",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-left-col": {
+      "id": "home-left-col",
+      "kind": "container",
+      "name": "Home Sidebar Column",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "align": "stretch",
+          "justify": "between",
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [
+        "home-widget-stats",
+        "home-socials"
+      ],
+      "parentId": "home-body",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-play-btn": {
+      "id": "home-play-btn",
+      "kind": "play-button",
+      "name": "Play Realm Button",
+      "props": {
+        "icon": "play",
+        "text": "PLAY REALM"
+      },
+      "style": {
+        "bg": "#D4AF37",
+        "glow": 24,
+        "radius": 12,
+        "opacity": 1,
+        "fontSize": 16,
+        "textColor": "#09070F",
+        "classNames": [
+          "aetheria-play-btn"
+        ],
+        "fontPreset": "cinzel",
+        "fontWeight": "black",
+        "accentColor": "#F6E08E"
+      },
+      "layout": {
+        "h": 54,
+        "w": 212,
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-footer",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-home-play",
+          "action": {
+            "type": "play"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "home-progress": {
+      "id": "home-progress",
+      "kind": "progress-bar",
+      "name": "Client Patch Progress",
+      "props": {
+        "text": "Client Up To Date · v6.1.2",
+        "subtext": "48.4 GB verified · Integrity OK"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.84)",
+        "blur": 10,
+        "radius": 12,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#F8FAFC",
+        "accentColor": "#38BDF8",
+        "borderColor": "rgba(212, 175, 55, 0.26)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 52,
+        "w": "fill",
+        "flex": {
+          "grow": 1,
+          "shrink": 1,
+          "direction": "column"
+        },
+        "minW": 180,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-footer",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-back-btn": {
+      "id": "news-back-btn",
+      "kind": "button",
+      "name": "Back To Home Button",
+      "props": {
+        "text": "Back to Home"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.86)",
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#F8FAFC",
+        "fontWeight": "bold",
+        "borderColor": "rgba(212, 175, 55, 0.34)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 38,
+        "w": 148,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-footer",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-news-home",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "home"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "news-play-btn": {
+      "id": "news-play-btn",
+      "kind": "play-button",
+      "name": "News Play Button",
+      "props": {
+        "icon": "play",
+        "text": "PLAY REALM"
+      },
+      "style": {
+        "bg": "#D4AF37",
+        "glow": 16,
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 14,
+        "textColor": "#09070F",
+        "classNames": [
+          "aetheria-play-btn"
+        ],
+        "fontPreset": "cinzel",
+        "fontWeight": "black",
+        "accentColor": "#F6E08E"
+      },
+      "layout": {
+        "h": 42,
+        "w": 184,
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-footer",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-news-play",
+          "action": {
+            "type": "play"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-grid": {
+      "id": "settings-grid",
+      "kind": "container",
+      "name": "Settings Columns",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "grid": {
+          "colGap": 14,
+          "rowGap": 12,
+          "columns": "repeat(2, minmax(0, 1fr))"
+        },
+        "mode": "grid",
+        "zIndex": 5,
+        "positionType": "flow"
+      },
+      "children": [
+        "settings-client-card",
+        "settings-locale-card"
+      ],
+      "parentId": "settings-root",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-root": {
+      "id": "settings-root",
+      "kind": "container",
+      "name": "Settings Root Container",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "classNames": [
+          "aetheria-shell"
+        ]
+      },
+      "layout": {
+        "h": 540,
+        "w": 960,
+        "flex": {
+          "gap": 12,
+          "align": "stretch",
+          "justify": "between",
+          "padding": [
+            16,
+            18,
+            16,
+            18
+          ],
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 0
+      },
+      "children": [
+        "settings-header",
+        "settings-grid",
+        "settings-footer"
+      ],
+      "parentId": null,
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-footer": {
+      "id": "status-footer",
+      "kind": "container",
+      "name": "Status Footer Bar",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 10,
+        "positionType": "flow"
+      },
+      "children": [
+        "status-back-btn",
+        "status-play-btn"
+      ],
+      "parentId": "status-root",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-header": {
+      "id": "status-header",
+      "kind": "container",
+      "name": "status Header Bar",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "classNames": [
+          "aetheria-header"
+        ]
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 15,
+        "positionType": "flow"
+      },
+      "children": [
+        "status-brand-grp",
+        "status-nav",
+        "status-status-pill"
+      ],
+      "parentId": "status-root",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-brand-grp": {
+      "id": "home-brand-grp",
+      "kind": "container",
+      "name": "home Brand Group",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "auto",
+        "flex": {
+          "gap": 8,
+          "align": "center",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [
+        "home-crest",
+        "home-brand-text"
+      ],
+      "parentId": "home-header",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-home-home",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "home"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "home-right-col": {
+      "id": "home-right-col",
+      "kind": "container",
+      "name": "Home Spotlight Column",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "align": "stretch",
+          "justify": "start",
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [
+        "home-featured-card",
+        "home-patch-notes"
+      ],
+      "parentId": "home-body",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-brand-grp": {
+      "id": "news-brand-grp",
+      "kind": "container",
+      "name": "news Brand Group",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "auto",
+        "flex": {
+          "gap": 8,
+          "align": "center",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [
+        "news-crest",
+        "news-brand-text"
+      ],
+      "parentId": "news-header",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-news-home",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "home"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "news-changelog": {
+      "id": "news-changelog",
+      "kind": "patch-notes",
+      "name": "Hotfix Log Panel",
+      "props": {
+        "icon": "flame",
+        "text": "Hotfix Summary (Build 6.1.2)",
+        "subtext": "• Fixed audio spatial attenuation inside Sanctum Spire.\n• Improved shader cache warmup by 32% on Linux & Windows.\n• Restored weekly relic bounty tracker reset."
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.80)",
+        "blur": 10,
+        "radius": 14,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "classNames": [
+          "aetheria-glass-panel"
+        ],
+        "accentColor": "#38BDF8",
+        "borderColor": "rgba(212, 175, 55, 0.22)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 124,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 4,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-grid",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-crest": {
+      "id": "settings-crest",
+      "kind": "image",
+      "name": "Aetheria Crest",
+      "props": {
+        "alt": "Aetheria Guild Crest",
+        "fit": "contain",
+        "assetId": "aetheria-crest"
+      },
+      "style": {
+        "radius": 8,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-crest"
+        ]
+      },
+      "layout": {
+        "h": 34,
+        "w": 34,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-brand-grp",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-summary": {
+      "id": "status-summary",
+      "kind": "container",
+      "name": "Telemetry Summary Banner",
+      "props": {},
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.84)",
+        "blur": 12,
+        "radius": 14,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-glass-panel"
+        ],
+        "borderColor": "rgba(212, 175, 55, 0.28)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "padding": [
+            10,
+            14,
+            10,
+            14
+          ],
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 4,
+        "positionType": "flow"
+      },
+      "children": [
+        "status-portal-icon",
+        "status-summary-text",
+        "status-uptime-badge"
+      ],
+      "parentId": "status-root",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-brand-text": {
+      "id": "home-brand-text",
+      "kind": "text",
+      "name": "Aetheria Title",
+      "props": {
+        "text": "AETHERIA",
+        "subtext": "Shattered Realms"
+      },
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "fontSize": 18,
+        "textColor": "#F8FAFC",
+        "classNames": [
+          "aetheria-title"
+        ],
+        "fontPreset": "cinzel",
+        "fontWeight": "bold",
+        "lineHeight": 1.1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-brand-grp",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "news-brand-text": {
+      "id": "news-brand-text",
+      "kind": "text",
+      "name": "Aetheria Title",
+      "props": {
+        "text": "AETHERIA",
+        "subtext": "Shattered Realms"
+      },
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "fontSize": 18,
+        "textColor": "#F8FAFC",
+        "classNames": [
+          "aetheria-title"
+        ],
+        "fontPreset": "cinzel",
+        "fontWeight": "bold",
+        "lineHeight": 1.1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-brand-grp",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-footer": {
+      "id": "settings-footer",
+      "kind": "container",
+      "name": "Settings Footer Bar",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 10,
+        "positionType": "flow"
+      },
+      "children": [
+        "settings-back-btn",
+        "settings-play-btn"
+      ],
+      "parentId": "settings-root",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-header": {
+      "id": "settings-header",
+      "kind": "container",
+      "name": "settings Header Bar",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "classNames": [
+          "aetheria-header"
+        ]
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "wrap": "wrap",
+          "align": "center",
+          "justify": "between",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 15,
+        "positionType": "flow"
+      },
+      "children": [
+        "settings-brand-grp",
+        "settings-nav",
+        "settings-status-pill"
+      ],
+      "parentId": "settings-root",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-adv-body": {
+      "id": "status-adv-body",
+      "kind": "text",
+      "name": "Advisory Body",
+      "props": {
+        "text": "Database cluster upgrades and cross-realm auction house indexing are underway. EU-Central and NA-East remain fully online with zero queues."
+      },
+      "style": {
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#CBD5E1",
+        "fontWeight": "normal",
+        "lineHeight": 1.4
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-advisory",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-advisory": {
+      "id": "status-advisory",
+      "kind": "container",
+      "name": "Maintenance Advisory Card",
+      "props": {},
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.80)",
+        "blur": 10,
+        "radius": 14,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-glass-panel"
+        ],
+        "borderColor": "rgba(245, 158, 11, 0.34)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "flex": {
+          "gap": 6,
+          "align": "start",
+          "justify": "center",
+          "padding": [
+            12,
+            14,
+            12,
+            14
+          ],
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [
+        "status-adv-title",
+        "status-adv-body"
+      ],
+      "parentId": "status-lower",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-back-btn": {
+      "id": "status-back-btn",
+      "kind": "button",
+      "name": "Status Back Home",
+      "props": {
+        "text": "Back to Home"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.86)",
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#F8FAFC",
+        "fontWeight": "bold",
+        "borderColor": "rgba(212, 175, 55, 0.34)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 38,
+        "w": 148,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-footer",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-status-home",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "home"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "status-play-btn": {
+      "id": "status-play-btn",
+      "kind": "play-button",
+      "name": "Status Play Button",
+      "props": {
+        "icon": "play",
+        "text": "PLAY REALM"
+      },
+      "style": {
+        "bg": "#D4AF37",
+        "glow": 16,
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 14,
+        "textColor": "#09070F",
+        "classNames": [
+          "aetheria-play-btn"
+        ],
+        "fontPreset": "cinzel",
+        "fontWeight": "black",
+        "accentColor": "#F6E08E"
+      },
+      "layout": {
+        "h": 42,
+        "w": 184,
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-footer",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-status-play",
+          "action": {
+            "type": "play"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "status-realm-ap": {
+      "id": "status-realm-ap",
+      "kind": "component-instance",
+      "name": "AP Jade Horizon Card",
+      "props": {},
+      "style": {
+        "opacity": 1
+      },
+      "layout": {
+        "h": 138,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "instance": {
+        "variantId": "maintenance",
+        "componentId": "realm-status-card",
+        "propOverrides": {
+          "realmName": "Jade Horizon",
+          "regionTag": "AP-NORTHEAST",
+          "stateLabel": "MAINT",
+          "latencyText": "ETA 42 min",
+          "populationText": "Rolling reboot"
+        }
+      },
+      "parentId": "status-realms-grid",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-realm-eu": {
+      "id": "status-realm-eu",
+      "kind": "component-instance",
+      "name": "EU Astral Spire Card",
+      "props": {},
+      "style": {
+        "opacity": 1
+      },
+      "layout": {
+        "h": 138,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "instance": {
+        "variantId": "primary",
+        "componentId": "realm-status-card",
+        "propOverrides": {
+          "realmName": "Astral Spire",
+          "regionTag": "EU-CENTRAL",
+          "stateLabel": "ONLINE",
+          "latencyText": "18 ms",
+          "populationText": "14,820 online"
+        }
+      },
+      "parentId": "status-realms-grid",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-realm-na": {
+      "id": "status-realm-na",
+      "kind": "component-instance",
+      "name": "NA Obsidian Gate Card",
+      "props": {},
+      "style": {
+        "opacity": 1
+      },
+      "layout": {
+        "h": 138,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "instance": {
+        "variantId": "busy",
+        "componentId": "realm-status-card",
+        "propOverrides": {
+          "realmName": "Obsidian Gate",
+          "regionTag": "NA-EAST",
+          "stateLabel": "HIGH LOAD",
+          "latencyText": "34 ms",
+          "populationText": "19,450 online"
+        }
+      },
+      "parentId": "status-realms-grid",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-selector": {
+      "id": "status-selector",
+      "kind": "realm-selector",
+      "name": "Preferred Realm Picker",
+      "props": {
+        "items": [
+          "Astral Spire (EU)",
+          "Obsidian Gate (NA)",
+          "Jade Horizon (AP)"
+        ],
+        "label": "Default Launch Target"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.86)",
+        "blur": 10,
+        "radius": 14,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#F8FAFC",
+        "accentColor": "#38BDF8",
+        "borderColor": "rgba(56, 189, 248, 0.34)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-lower",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-patch-notes": {
+      "id": "home-patch-notes",
+      "kind": "patch-notes",
+      "name": "Latest Patch Highlights",
+      "props": {
+        "icon": "sparkles",
+        "text": "Patch 6.1.2 — Balance & Citadel Tuning",
+        "subtext": "• Mythic Wing II enrage timers extended by 45s.\n• Astral Warden star-shield scaling improved (+8%).\n• Guild bank cross-realm transfers now live."
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.78)",
+        "blur": 12,
+        "radius": 14,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "classNames": [
+          "aetheria-glass-panel"
+        ],
+        "accentColor": "#D4AF37",
+        "borderColor": "rgba(212, 175, 55, 0.24)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "minH": 132,
+        "mode": "absolute",
+        "zIndex": 4,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-right-col",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-status-pill": {
+      "id": "home-status-pill",
+      "kind": "status-pill",
+      "name": "Realm Status Pill",
+      "props": {
+        "icon": "globe",
+        "text": "ONLINE",
+        "subtext": "Astral Spire · 18 ms"
+      },
+      "style": {
+        "bg": "rgba(12, 18, 24, 0.80)",
+        "blur": 10,
+        "radius": 64,
+        "opacity": 1,
+        "fontSize": 11,
+        "textColor": "#6EE7B7",
+        "fontWeight": "bold",
+        "accentColor": "#10B981",
+        "borderColor": "rgba(16, 185, 129, 0.42)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 32,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-header",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-home-status",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "status"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "news-discord-btn": {
+      "id": "news-discord-btn",
+      "kind": "link-button",
+      "name": "Full Notes Link",
+      "props": {
+        "url": "https://ting.gg",
+        "text": "Community Portal"
+      },
+      "style": {
+        "bg": "rgba(56, 189, 248, 0.14)",
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#7DD3FC",
+        "fontWeight": "bold",
+        "borderColor": "rgba(56, 189, 248, 0.40)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 38,
+        "w": 168,
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-footer",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-news-url",
+          "action": {
+            "url": "https://ting.gg",
+            "type": "openUrl"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "news-status-pill": {
+      "id": "news-status-pill",
+      "kind": "status-pill",
+      "name": "Realm Status Pill",
+      "props": {
+        "icon": "globe",
+        "text": "ONLINE",
+        "subtext": "Astral Spire · 18 ms"
+      },
+      "style": {
+        "bg": "rgba(12, 18, 24, 0.80)",
+        "blur": 10,
+        "radius": 64,
+        "opacity": 1,
+        "fontSize": 11,
+        "textColor": "#6EE7B7",
+        "fontWeight": "bold",
+        "accentColor": "#10B981",
+        "borderColor": "rgba(16, 185, 129, 0.42)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 32,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "news-header",
+      "pageScope": "news",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-news-status",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "status"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-divider": {
+      "id": "settings-divider",
+      "kind": "divider",
+      "name": "Client Divider",
+      "props": {},
+      "style": {
+        "bg": "rgba(212, 175, 55, 0.22)",
+        "opacity": 1
+      },
+      "layout": {
+        "h": 1,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 6,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-client-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-adv-title": {
+      "id": "status-adv-title",
+      "kind": "text",
+      "name": "Advisory Title",
+      "props": {
+        "text": "Scheduled Maintenance · Jade Horizon (AP-Northeast)"
+      },
+      "style": {
+        "opacity": 1,
+        "fontSize": 13,
+        "textColor": "#FCD34D",
+        "fontWeight": "bold"
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-advisory",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-brand-grp": {
+      "id": "status-brand-grp",
+      "kind": "container",
+      "name": "status Brand Group",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "auto",
+        "flex": {
+          "gap": 8,
+          "align": "center",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [
+        "status-crest",
+        "status-brand-text"
+      ],
+      "parentId": "status-header",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-status-home",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "home"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "home-realm-picker": {
+      "id": "home-realm-picker",
+      "kind": "realm-selector",
+      "name": "Launch Realm Selector",
+      "props": {
+        "items": [
+          "Astral Spire (EU)",
+          "Obsidian Gate (NA)",
+          "Jade Horizon (AP)"
+        ],
+        "label": "Realm"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.86)",
+        "blur": 10,
+        "radius": 12,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#F8FAFC",
+        "accentColor": "#38BDF8",
+        "borderColor": "rgba(56, 189, 248, 0.36)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 52,
+        "w": 196,
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "home-footer",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-widget-stats": {
+      "id": "home-widget-stats",
+      "kind": "widget-host",
+      "name": "Player Statistics Widget",
+      "props": {
+        "title": "Player Statistics"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.85)",
+        "radius": 14,
+        "opacity": 1,
+        "borderColor": "rgba(212, 175, 55, 0.30)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 256,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "widget": {
+        "config": {
+          "level": 80,
+          "guildName": "Silver Spire Order",
+          "characterName": "Lyra Dawnblade",
+          "characterClass": "Astral Warden"
+        },
+        "widgetId": "aetheria-player-stats"
+      },
+      "children": [],
+      "parentId": "home-left-col",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-back-btn": {
+      "id": "settings-back-btn",
+      "kind": "button",
+      "name": "Settings Back Home",
+      "props": {
+        "text": "Back to Home"
+      },
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.86)",
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#F8FAFC",
+        "fontWeight": "bold",
+        "borderColor": "rgba(212, 175, 55, 0.34)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 38,
+        "w": 148,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-footer",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-settings-home",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "home"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-lang-row": {
+      "id": "settings-lang-row",
+      "kind": "container",
+      "name": "Language Buttons Grid",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "grid": {
+          "colGap": 8,
+          "rowGap": 8,
+          "columns": "repeat(3, minmax(0, 1fr))"
+        },
+        "mode": "grid",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [
+        "lang-en",
+        "lang-de",
+        "lang-es",
+        "lang-fr",
+        "lang-ja",
+        "lang-ko"
+      ],
+      "parentId": "settings-locale-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-play-btn": {
+      "id": "settings-play-btn",
+      "kind": "play-button",
+      "name": "Settings Play Button",
+      "props": {
+        "icon": "play",
+        "text": "PLAY REALM"
+      },
+      "style": {
+        "bg": "#D4AF37",
+        "glow": 16,
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 14,
+        "textColor": "#09070F",
+        "classNames": [
+          "aetheria-play-btn"
+        ],
+        "fontPreset": "cinzel",
+        "fontWeight": "black",
+        "accentColor": "#F6E08E"
+      },
+      "layout": {
+        "h": 42,
+        "w": 184,
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-footer",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-settings-play",
+          "action": {
+            "type": "play"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "status-brand-text": {
+      "id": "status-brand-text",
+      "kind": "text",
+      "name": "Aetheria Title",
+      "props": {
+        "text": "AETHERIA",
+        "subtext": "Shattered Realms"
+      },
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "fontSize": 18,
+        "textColor": "#F8FAFC",
+        "classNames": [
+          "aetheria-title"
+        ],
+        "fontPreset": "cinzel",
+        "fontWeight": "bold",
+        "lineHeight": 1.1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-brand-grp",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "home-featured-card": {
+      "id": "home-featured-card",
+      "kind": "component-instance",
+      "name": "Featured Expansion Card",
+      "props": {},
+      "style": {
+        "opacity": 1
+      },
+      "layout": {
+        "h": 124,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "instance": {
+        "variantId": "featured",
+        "componentId": "chronicle-news-card",
+        "propOverrides": {
+          "summary": "A new 12-player mythic raid, skyship guild mounts, and Astral Relic crafting await above the shattered sea.",
+          "dateText": "DEC 22, 2026",
+          "headline": "Ascend the Floating Sanctum",
+          "categoryTag": "EXPANSION 6.1 LIVE"
+        }
+      },
+      "parentId": "home-right-col",
+      "pageScope": "home",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-home-news",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "news"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-brand-grp": {
+      "id": "settings-brand-grp",
+      "kind": "container",
+      "name": "settings Brand Group",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "auto",
+        "flex": {
+          "gap": 8,
+          "align": "center",
+          "direction": "row"
+        },
+        "mode": "flex",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [
+        "settings-crest",
+        "settings-brand-text"
+      ],
+      "parentId": "settings-header",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-settings-home",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "home"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-diag-text": {
+      "id": "settings-diag-text",
+      "kind": "text",
+      "name": "Diagnostics Note",
+      "props": {
+        "text": "Bridge: WebViewBridge v1 · Runtime: Sandbox Ready\nAuto-patch: Enabled · Preload Shaders: On"
+      },
+      "style": {
+        "opacity": 1,
+        "fontSize": 11,
+        "textColor": "#CBD5E1",
+        "fontPreset": "mono",
+        "fontWeight": "normal",
+        "lineHeight": 1.45
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 4,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-locale-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-rpc-badge": {
+      "id": "settings-rpc-badge",
+      "kind": "badge",
+      "name": "Verify Build Status Badge",
+      "props": {
+        "text": "PATCH INTEGRITY: VERIFIED (48.4 GB)",
+        "tone": "success"
+      },
+      "style": {
+        "bg": "rgba(16, 185, 129, 0.16)",
+        "radius": 64,
+        "opacity": 1,
+        "fontSize": 10,
+        "textColor": "#6EE7B7",
+        "fontWeight": "bold"
+      },
+      "layout": {
+        "h": 24,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 7,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-client-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-portal-icon": {
+      "id": "status-portal-icon",
+      "kind": "image",
+      "name": "Realm Portal Icon",
+      "props": {
+        "alt": "Arcane Realm Portal",
+        "fit": "contain",
+        "assetId": "realm-badge-icon"
+      },
+      "style": {
+        "radius": 8,
+        "opacity": 1
+      },
+      "layout": {
+        "h": 32,
+        "w": 32,
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-summary",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-realms-grid": {
+      "id": "status-realms-grid",
+      "kind": "container",
+      "name": "Realm Cards Grid",
+      "props": {},
+      "style": {
+        "bg": "transparent",
+        "opacity": 1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "grid": {
+          "colGap": 12,
+          "rowGap": 10,
+          "columns": "repeat(3, minmax(0, 1fr))"
+        },
+        "mode": "grid",
+        "zIndex": 5,
+        "positionType": "flow"
+      },
+      "children": [
+        "status-realm-eu",
+        "status-realm-na",
+        "status-realm-ap"
+      ],
+      "parentId": "status-root",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-status-pill": {
+      "id": "status-status-pill",
+      "kind": "status-pill",
+      "name": "Realm Status Pill",
+      "props": {
+        "icon": "globe",
+        "text": "ONLINE",
+        "subtext": "2 / 3 Realms Optimal"
+      },
+      "style": {
+        "bg": "rgba(12, 18, 24, 0.80)",
+        "blur": 10,
+        "radius": 64,
+        "opacity": 1,
+        "fontSize": 11,
+        "textColor": "#6EE7B7",
+        "fontWeight": "bold",
+        "accentColor": "#10B981",
+        "borderColor": "rgba(16, 185, 129, 0.42)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 32,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-header",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-status-status",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "status"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-brand-text": {
+      "id": "settings-brand-text",
+      "kind": "text",
+      "name": "Aetheria Title",
+      "props": {
+        "text": "AETHERIA",
+        "subtext": "Shattered Realms"
+      },
+      "style": {
+        "bg": "transparent",
+        "opacity": 1,
+        "fontSize": 18,
+        "textColor": "#F8FAFC",
+        "classNames": [
+          "aetheria-title"
+        ],
+        "fontPreset": "cinzel",
+        "fontWeight": "bold",
+        "lineHeight": 1.1
+      },
+      "layout": {
+        "h": "auto",
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-brand-grp",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-folder-btn": {
+      "id": "settings-folder-btn",
+      "kind": "button",
+      "name": "Choose Install Folder",
+      "props": {
+        "text": "Choose Install Folder"
+      },
+      "style": {
+        "bg": "rgba(56, 189, 248, 0.14)",
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#7DD3FC",
+        "fontWeight": "bold",
+        "borderColor": "rgba(56, 189, 248, 0.42)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 38,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-client-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-folder",
+          "action": {
+            "type": "chooseFolder"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-native-btn": {
+      "id": "settings-native-btn",
+      "kind": "button",
+      "name": "Open Native Settings",
+      "props": {
+        "text": "Toggle Native Host Settings"
+      },
+      "style": {
+        "bg": "rgba(255, 255, 255, 0.06)",
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#E2E8F0",
+        "fontWeight": "semibold",
+        "borderColor": "rgba(255, 255, 255, 0.18)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 38,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 5,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-client-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-native",
+          "action": {
+            "type": "toggleSettings"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-update-btn": {
+      "id": "settings-update-btn",
+      "kind": "button",
+      "name": "Check Launcher Update",
+      "props": {
+        "text": "Check for Launcher Updates"
+      },
+      "style": {
+        "bg": "rgba(212, 175, 55, 0.14)",
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#F6E08E",
+        "fontWeight": "bold",
+        "borderColor": "rgba(212, 175, 55, 0.42)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 38,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 4,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-client-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-update",
+          "action": {
+            "type": "selfUpdate"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "status-summary-text": {
+      "id": "status-summary-text",
+      "kind": "text",
+      "name": "Cluster Status Headline",
+      "props": {
+        "text": "Global Realm Infrastructure",
+        "subtext": "34,270 active adventurers across EU-Central, NA-East, and AP-Northeast"
+      },
+      "style": {
+        "opacity": 1,
+        "fontSize": 15,
+        "textColor": "#F8FAFC",
+        "fontPreset": "cinzel",
+        "fontWeight": "bold"
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "flex": {
+          "grow": 1,
+          "shrink": 1,
+          "direction": "column"
+        },
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-summary",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "status-uptime-badge": {
+      "id": "status-uptime-badge",
+      "kind": "badge",
+      "name": "Uptime Badge",
+      "props": {
+        "text": "99.94% 30D UPTIME",
+        "tone": "success"
+      },
+      "style": {
+        "bg": "rgba(16, 185, 129, 0.18)",
+        "radius": 64,
+        "opacity": 1,
+        "fontSize": 11,
+        "textColor": "#6EE7B7",
+        "fontWeight": "bold"
+      },
+      "layout": {
+        "h": 24,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "status-summary",
+      "pageScope": "status",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-client-card": {
+      "id": "settings-client-card",
+      "kind": "container",
+      "name": "Game Client & Storage Card",
+      "props": {},
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.85)",
+        "blur": 12,
+        "radius": 14,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-settings-card"
+        ],
+        "borderColor": "rgba(212, 175, 55, 0.28)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "align": "stretch",
+          "justify": "start",
+          "padding": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [
+        "settings-client-title",
+        "settings-client-desc",
+        "settings-folder-btn",
+        "settings-update-btn",
+        "settings-native-btn",
+        "settings-divider",
+        "settings-rpc-badge"
+      ],
+      "parentId": "settings-grid",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-client-desc": {
+      "id": "settings-client-desc",
+      "kind": "text",
+      "name": "Client Description",
+      "props": {
+        "text": "Manage your installation folder, check launcher updates, and open native runtime diagnostics."
+      },
+      "style": {
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#94A3B8",
+        "fontWeight": "normal",
+        "lineHeight": 1.4
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-client-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-locale-card": {
+      "id": "settings-locale-card",
+      "kind": "container",
+      "name": "Language & Diagnostics Card",
+      "props": {},
+      "style": {
+        "bg": "rgba(14, 12, 24, 0.85)",
+        "blur": 12,
+        "radius": 14,
+        "opacity": 1,
+        "classNames": [
+          "aetheria-settings-card"
+        ],
+        "borderColor": "rgba(212, 175, 55, 0.28)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": "fill",
+        "w": "fill",
+        "flex": {
+          "gap": 10,
+          "align": "stretch",
+          "justify": "start",
+          "padding": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "direction": "column"
+        },
+        "mode": "flex",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [
+        "settings-locale-title",
+        "settings-locale-desc",
+        "settings-lang-row",
+        "settings-diag-text",
+        "settings-support-link"
+      ],
+      "parentId": "settings-grid",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-locale-desc": {
+      "id": "settings-locale-desc",
+      "kind": "text",
+      "name": "Locale Description",
+      "props": {
+        "text": "Select your launcher interface language across supported global regions."
+      },
+      "style": {
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#94A3B8",
+        "fontWeight": "normal",
+        "lineHeight": 1.4
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 2,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-locale-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-status-pill": {
+      "id": "settings-status-pill",
+      "kind": "status-pill",
+      "name": "Realm Status Pill",
+      "props": {
+        "icon": "globe",
+        "text": "ONLINE",
+        "subtext": "Astral Spire · 18 ms"
+      },
+      "style": {
+        "bg": "rgba(12, 18, 24, 0.80)",
+        "blur": 10,
+        "radius": 64,
+        "opacity": 1,
+        "fontSize": 11,
+        "textColor": "#6EE7B7",
+        "fontWeight": "bold",
+        "accentColor": "#10B981",
+        "borderColor": "rgba(16, 185, 129, 0.42)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 32,
+        "w": "auto",
+        "mode": "absolute",
+        "zIndex": 3,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-header",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-settings-status",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "status"
+          },
+          "trigger": "click"
+        }
+      ]
+    },
+    "settings-client-title": {
+      "id": "settings-client-title",
+      "kind": "text",
+      "name": "Client Title",
+      "props": {
+        "text": "Game Client & Storage"
+      },
+      "style": {
+        "opacity": 1,
+        "fontSize": 16,
+        "textColor": "#F6E08E",
+        "fontPreset": "cinzel",
+        "fontWeight": "bold"
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-client-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-locale-title": {
+      "id": "settings-locale-title",
+      "kind": "text",
+      "name": "Locale Title",
+      "props": {
+        "text": "Language & Preferences"
+      },
+      "style": {
+        "opacity": 1,
+        "fontSize": 16,
+        "textColor": "#F6E08E",
+        "fontPreset": "cinzel",
+        "fontWeight": "bold"
+      },
+      "layout": {
+        "h": "auto",
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 1,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-locale-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "settings-support-link": {
+      "id": "settings-support-link",
+      "kind": "link-button",
+      "name": "Support Link",
+      "props": {
+        "url": "https://ting.gg/docs",
+        "text": "Open Player Support & Docs"
+      },
+      "style": {
+        "bg": "rgba(139, 92, 246, 0.18)",
+        "radius": 10,
+        "opacity": 1,
+        "fontSize": 12,
+        "textColor": "#DDD6FE",
+        "fontWeight": "bold",
+        "borderColor": "rgba(139, 92, 246, 0.44)",
+        "borderWidth": 1
+      },
+      "layout": {
+        "h": 38,
+        "w": "fill",
+        "mode": "absolute",
+        "zIndex": 5,
+        "positionType": "flow"
+      },
+      "children": [],
+      "parentId": "settings-locale-card",
+      "pageScope": "settings",
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "ix-support",
+          "action": {
+            "url": "https://ting.gg/docs",
+            "type": "openUrl"
+          },
+          "trigger": "click"
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "slug": "home",
+      "label": "Home",
+      "isHome": true,
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "responsive",
+        "background": {
+          "color": "#09070F",
+          "assetId": "aetheria-hero-bg",
+          "overlayOpacity": 36
+        }
+      },
+      "rootNodeId": "home-root",
+      "responsiveOverrides": {
+        "wide": {
+          "home-body": {
+            "layout": {
+              "grid": {
+                "colGap": 18,
+                "rowGap": 14,
+                "columns": "300px minmax(0, 1fr)"
+              }
+            }
+          }
+        },
+        "compact": {
+          "home-body": {
+            "layout": {
+              "grid": {
+                "colGap": 10,
+                "rowGap": 10,
+                "columns": "minmax(0, 1fr)"
+              }
+            }
+          },
+          "home-footer": {
+            "layout": {
+              "flex": {
+                "gap": 8,
+                "align": "stretch",
+                "direction": "column"
+              }
+            }
+          },
+          "home-play-btn": {
+            "layout": {
+              "w": "fill"
+            }
+          },
+          "home-realm-picker": {
+            "layout": {
+              "w": "fill"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "news",
+      "slug": "news",
+      "label": "News",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "responsive",
+        "background": {
+          "color": "#09070F",
+          "assetId": "aetheria-hero-bg",
+          "overlayOpacity": 52
+        }
+      },
+      "rootNodeId": "news-root",
+      "responsiveOverrides": {
+        "wide": {
+          "news-grid": {
+            "layout": {
+              "grid": {
+                "colGap": 16,
+                "rowGap": 14,
+                "columns": "repeat(2, minmax(0, 1fr))"
+              }
+            }
+          }
+        },
+        "compact": {
+          "news-grid": {
+            "layout": {
+              "grid": {
+                "colGap": 10,
+                "rowGap": 10,
+                "columns": "minmax(0, 1fr)"
+              }
+            }
+          },
+          "news-footer": {
+            "layout": {
+              "flex": {
+                "gap": 8,
+                "align": "stretch",
+                "direction": "column"
+              }
+            }
+          },
+          "news-play-btn": {
+            "layout": {
+              "w": "fill"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "status",
+      "slug": "status",
+      "label": "Server Status",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "responsive",
+        "background": {
+          "color": "#09070F",
+          "assetId": "aetheria-hero-bg",
+          "overlayOpacity": 50
+        }
+      },
+      "rootNodeId": "status-root",
+      "responsiveOverrides": {
+        "wide": {
+          "status-realms-grid": {
+            "layout": {
+              "grid": {
+                "colGap": 16,
+                "rowGap": 14,
+                "columns": "repeat(3, minmax(0, 1fr))"
+              }
+            }
+          }
+        },
+        "compact": {
+          "status-lower": {
+            "layout": {
+              "grid": {
+                "colGap": 10,
+                "rowGap": 10,
+                "columns": "minmax(0, 1fr)"
+              }
+            }
+          },
+          "status-footer": {
+            "layout": {
+              "flex": {
+                "gap": 8,
+                "align": "stretch",
+                "direction": "column"
+              }
+            }
+          },
+          "status-play-btn": {
+            "layout": {
+              "w": "fill"
+            }
+          },
+          "status-realms-grid": {
+            "layout": {
+              "grid": {
+                "colGap": 10,
+                "rowGap": 10,
+                "columns": "minmax(0, 1fr)"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "settings",
+      "slug": "settings",
+      "label": "Settings",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "responsive",
+        "background": {
+          "color": "#09070F",
+          "assetId": "aetheria-hero-bg",
+          "overlayOpacity": 54
+        }
+      },
+      "rootNodeId": "settings-root",
+      "responsiveOverrides": {
+        "wide": {
+          "settings-grid": {
+            "layout": {
+              "grid": {
+                "colGap": 18,
+                "rowGap": 16,
+                "columns": "repeat(2, minmax(0, 1fr))"
+              }
+            }
+          }
+        },
+        "compact": {
+          "settings-grid": {
+            "layout": {
+              "grid": {
+                "colGap": 10,
+                "rowGap": 10,
+                "columns": "minmax(0, 1fr)"
+              }
+            }
+          },
+          "settings-footer": {
+            "layout": {
+              "flex": {
+                "gap": 8,
+                "align": "stretch",
+                "direction": "column"
+              }
+            }
+          },
+          "settings-lang-row": {
+            "layout": {
+              "grid": {
+                "colGap": 6,
+                "rowGap": 6,
+                "columns": "repeat(2, minmax(0, 1fr))"
+              }
+            }
+          },
+          "settings-play-btn": {
+            "layout": {
+              "w": "fill"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "assets": {
+    "items": {
+      "aetheria-crest": {
+        "id": "aetheria-crest",
+        "kind": "image",
+        "name": "Aetheria Guild Crest",
+        "mimeType": "image/png",
+        "bytes": 948,
+        "sha256": "bc6e161f99eb308333e861b7df926baa8a1a1d558666578ee1e423ee0c8e5b8d",
+        "width": 96,
+        "height": 96,
+        "source": {
+          "kind": "local-idb",
+          "blobKey": "bc6e161f99eb308333e861b7df926baa8a1a1d558666578ee1e423ee0c8e5b8d"
+        }
+      },
+      "aetheria-hero-bg": {
+        "id": "aetheria-hero-bg",
+        "kind": "image",
+        "name": "Aetheria Floating Citadel Background",
+        "mimeType": "image/png",
+        "bytes": 3520,
+        "sha256": "5186fa4f7341fd336b6cf83413bd065ead5d0657e9fa19270bdbe71196269194",
+        "width": 240,
+        "height": 135,
+        "source": {
+          "kind": "local-idb",
+          "blobKey": "5186fa4f7341fd336b6cf83413bd065ead5d0657e9fa19270bdbe71196269194"
+        }
+      },
+      "realm-badge-icon": {
+        "id": "realm-badge-icon",
+        "kind": "image",
+        "name": "Arcane Realm Portal Icon",
+        "mimeType": "image/png",
+        "bytes": 1507,
+        "sha256": "6e2f1a42e0942b34b4892bee88946f62e9dd2373756b71bbcf352b36b2f525ad",
+        "width": 64,
+        "height": 64,
+        "source": {
+          "kind": "local-idb",
+          "blobKey": "6e2f1a42e0942b34b4892bee88946f62e9dd2373756b71bbcf352b36b2f525ad"
+        }
+      },
+      "banner-floating-sanctum": {
+        "id": "banner-floating-sanctum",
+        "kind": "image",
+        "name": "Floating Sanctum Expansion Banner",
+        "mimeType": "image/png",
+        "bytes": 2006,
+        "sha256": "f18354f9f3c0f845fb64bc7b3d6f490050732e19b8ea77a67a62a6bb23f36423",
+        "width": 240,
+        "height": 60,
+        "source": {
+          "kind": "local-idb",
+          "blobKey": "f18354f9f3c0f845fb64bc7b3d6f490050732e19b8ea77a67a62a6bb23f36423"
+        }
+      }
+    },
+    "manifestVersion": 1
+  },
+  "styles": {
+    "nodeCss": {
+      "home-play-btn": ".aetheria-play-btn { border: 1px solid rgba(246, 224, 142, 0.65); }",
+      "home-widget-stats": "border-radius: 14px; overflow: hidden;"
+    },
+    "compiled": {
+      "compilerVersion": "postcss-scope-v1",
+      "scopeId": "nyijna1berm8",
+      "cssHash": "ed23daa9189c122521f6fa3c89b122aece91abb16479ef7d5906770290f338cf",
+      "cssText": ".ting-scope-nyijna1berm8 .aetheria-shell { color: var(--ting-text, #F8FAFC); }\n.ting-scope-nyijna1berm8 .aetheria-header { border-bottom: 1px solid rgba(212, 175, 55, 0.28); padding-bottom: 8px; }\n.ting-scope-nyijna1berm8 .aetheria-title { letter-spacing: 0.04em; text-shadow: 0 2px 14px rgba(212, 175, 55, 0.35); }\n.ting-scope-nyijna1berm8 .aetheria-crest { filter: drop-shadow(0 0 12px rgba(212, 175, 55, 0.42)); animation: ting-kf-nyijna1berm8-aetheria-float 4.8s ease-in-out infinite; }\n.ting-scope-nyijna1berm8 .aetheria-play-btn { background: linear-gradient(135deg, #F6E08E 0%, #D4AF37 52%, #A67C1E 100%); box-shadow: 0 0 24px rgba(212, 175, 55, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.45); transition: transform 160ms ease, box-shadow 160ms ease; }\n.ting-scope-nyijna1berm8 .aetheria-play-btn:hover { transform: translateY(-1px); box-shadow: 0 0 32px rgba(246, 224, 142, 0.62); }\n.ting-scope-nyijna1berm8 .aetheria-glass-panel { border: 1px solid rgba(212, 175, 55, 0.24); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.44); }\n.ting-scope-nyijna1berm8 .aetheria-banner-frame { border: 1px solid rgba(56, 189, 248, 0.34); box-shadow: 0 10px 26px rgba(13, 10, 28, 0.55); }\n.ting-scope-nyijna1berm8 .aetheria-settings-card { border: 1px solid rgba(212, 175, 55, 0.22); }\n@keyframes ting-kf-nyijna1berm8-aetheria-float {\n0%, 100% { transform: translateY(0); }\n50% { transform: translateY(-3px); }\n}\n@container ting-stage (max-width: 640px) {\n.ting-scope-nyijna1berm8 .aetheria-title { letter-spacing: 0.01em; }\n}\n.ting-scope-nyijna1berm8 [data-ting-component=\"chronicle-news-card\"] .aetheria-news-card { box-shadow: 0 8px 22px rgba(0, 0, 0, 0.36); transition: border-color 180ms ease, box-shadow 180ms ease; }\n.ting-scope-nyijna1berm8 [data-ting-component=\"chronicle-news-card\"] .aetheria-news-card:hover { border-color: #38BDF8; box-shadow: 0 12px 28px rgba(56, 189, 248, 0.16); }\n.ting-scope-nyijna1berm8 [data-ting-component=\"realm-status-card\"] .aetheria-realm-card { box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42); transition: transform 180ms ease, border-color 180ms ease; }\n.ting-scope-nyijna1berm8 [data-ting-component=\"realm-status-card\"] .aetheria-realm-card:hover { transform: translateY(-2px); border-color: #D4AF37; }\n.ting-scope-nyijna1berm8 [data-ting-node=\"home-play-btn\"] .aetheria-play-btn { border: 1px solid rgba(246, 224, 142, 0.65); }\n.ting-scope-nyijna1berm8 [data-ting-node=\"home-widget-stats\"] { border-radius: 14px; overflow: hidden; }",
+      "diagnostics": [],
+      "compiledAt": "2026-12-23T04:00:46.455Z"
+    },
+    "globalCss": "/* Aetheria: Shattered Realms — Scoped Fantasy MMORPG Stylesheet */\n.aetheria-shell {\n  color: var(--ting-text, #F8FAFC);\n}\n\n.aetheria-header {\n  border-bottom: 1px solid rgba(212, 175, 55, 0.28);\n  padding-bottom: 8px;\n}\n\n.aetheria-title {\n  letter-spacing: 0.04em;\n  text-shadow: 0 2px 14px rgba(212, 175, 55, 0.35);\n}\n\n.aetheria-crest {\n  filter: drop-shadow(0 0 12px rgba(212, 175, 55, 0.42));\n  animation: aetheria-float 4.8s ease-in-out infinite;\n}\n\n.aetheria-play-btn {\n  background: linear-gradient(135deg, #F6E08E 0%, #D4AF37 52%, #A67C1E 100%);\n  box-shadow: 0 0 24px rgba(212, 175, 55, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.45);\n  transition: transform 160ms ease, box-shadow 160ms ease;\n}\n\n.aetheria-play-btn:hover {\n  transform: translateY(-1px);\n  box-shadow: 0 0 32px rgba(246, 224, 142, 0.62);\n}\n\n.aetheria-glass-panel {\n  border: 1px solid rgba(212, 175, 55, 0.24);\n  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.44);\n}\n\n.aetheria-banner-frame {\n  border: 1px solid rgba(56, 189, 248, 0.34);\n  box-shadow: 0 10px 26px rgba(13, 10, 28, 0.55);\n}\n\n.aetheria-settings-card {\n  border: 1px solid rgba(212, 175, 55, 0.22);\n}\n\n@keyframes aetheria-float {\n  0%, 100% { transform: translateY(0); }\n  50% { transform: translateY(-3px); }\n}\n\n@container (max-width: 640px) {\n  .aetheria-title {\n    letter-spacing: 0.01em;\n  }\n}",
+    "componentCss": {
+      "realm-status-card": ".aetheria-realm-card {\n  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.42);\n  transition: transform 180ms ease, border-color 180ms ease;\n}\n.aetheria-realm-card:hover {\n  transform: translateY(-2px);\n  border-color: #D4AF37;\n}",
+      "chronicle-news-card": ".aetheria-news-card {\n  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.36);\n  transition: border-color 180ms ease, box-shadow 180ms ease;\n}\n.aetheria-news-card:hover {\n  border-color: #38BDF8;\n  box-shadow: 0 12px 28px rgba(56, 189, 248, 0.16);\n}"
+    }
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#09070F",
+      "glow": "#38BDF8",
+      "text": "#F8FAFC",
+      "accent": "#D4AF37",
+      "border": "rgba(212, 175, 55, 0.28)",
+      "danger": "#EF4444",
+      "success": "#10B981",
+      "surface": "rgba(14, 12, 24, 0.80)",
+      "warning": "#F59E0B",
+      "textMuted": "#94A3B8",
+      "secondaryGlow": "#8B5CF6",
+      "surfaceElevated": "rgba(22, 18, 36, 0.90)"
+    },
+    "radius": {
+      "lg": 16,
+      "sm": 4,
+      "pill": 64,
+      "panel": 16,
+      "button": 12
+    },
+    "borders": {
+      "accent": {
+        "color": "#10B981",
+        "style": "solid",
+        "width": 1
+      },
+      "strong": {
+        "color": "rgba(255, 255, 255, 0.22)",
+        "style": "solid",
+        "width": 1
+      },
+      "subtle": {
+        "color": "rgba(255, 255, 255, 0.10)",
+        "style": "solid",
+        "width": 1
+      }
+    },
+    "effects": {
+      "blur": 12,
+      "ambient": "arcane",
+      "surfaceTint": "#09070F",
+      "glassOpacity": 82,
+      "glowIntensity": 24
+    },
+    "shadows": {
+      "md": "0 12px 28px rgba(0, 0, 0, 0.40)",
+      "sm": "0 4px 12px rgba(0, 0, 0, 0.25)",
+      "glow": "0 0 20px rgba(16, 185, 129, 0.35)"
+    },
+    "spacing": {
+      "lg": 20,
+      "md": 16,
+      "sm": 8,
+      "xl": 32,
+      "xs": 4
+    },
+    "animations": {
+      "fadeIn": {
+        "easing": "ease-out",
+        "preset": "fade-in",
+        "durationSec": 0.4,
+        "iterationCount": 1
+      },
+      "pulseGlow": {
+        "easing": "ease-in-out",
+        "preset": "pulse-glow",
+        "durationSec": 2.4,
+        "iterationCount": "infinite"
+      }
+    },
+    "typography": {
+      "scale": {
+        "lg": {
+          "size": 18,
+          "weight": 700,
+          "lineHeight": 1.35
+        },
+        "sm": {
+          "size": 12,
+          "weight": 500,
+          "lineHeight": 1.4
+        },
+        "xl": {
+          "size": 24,
+          "weight": 800,
+          "tracking": -0.01,
+          "lineHeight": 1.25
+        },
+        "xs": {
+          "size": 11,
+          "weight": 500,
+          "lineHeight": 1.35
+        },
+        "2xl": {
+          "size": 32,
+          "weight": 900,
+          "tracking": -0.02,
+          "lineHeight": 1.12
+        },
+        "base": {
+          "size": 14,
+          "weight": 500,
+          "lineHeight": 1.5
+        },
+        "display": {
+          "size": 42,
+          "weight": 900,
+          "tracking": -0.02,
+          "lineHeight": 1.05
+        }
+      },
+      "families": {
+        "mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+        "geist": "var(--font-geist-sans), -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "pixel": "\"Press Start 2P\", \"Silkscreen\", ui-monospace, monospace",
+        "serif": "Georgia, Cambria, \"Times New Roman\", Times, serif",
+        "cinzel": "\"Cinzel\", \"Trajan Pro\", Georgia, serif",
+        "system": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+        "orbitron": "\"Orbitron\", \"Eurostile\", \"Segoe UI\", sans-serif",
+        "rajdhani": "\"Rajdhani\", \"DIN Alternate\", \"Segoe UI\", sans-serif"
+      },
+      "defaultPreset": "cinzel"
+    },
+    "breakpoints": {
+      "wide": 1280,
+      "compact": 620,
+      "default": 960
+    }
+  },
+  "widgets": {
+    "aetheria-player-stats": {
+      "id": "aetheria-player-stats",
+      "name": "Aetheria Player Statistics",
+      "slug": "aetheria-player-stats",
+      "source": "inline-bundle",
+      "version": "1.0.0",
+      "bundleHash": "74dcaa2869b85dd9e8a52b41acba2a9ee5f474bedca0a4f810b4d8ccab9a01f2",
+      "capabilities": [
+        "launcher.state.read",
+        "serverStatus.read",
+        "storage.widgetState",
+        "events.emit",
+        "console.log"
+      ],
+      "configSchema": {
+        "level": {
+          "max": 120,
+          "min": 1,
+          "type": "number",
+          "label": "Level",
+          "defaultValue": 80
+        },
+        "guildName": {
+          "type": "string",
+          "label": "Guild Name",
+          "defaultValue": "Silver Spire Order"
+        },
+        "characterName": {
+          "type": "string",
+          "label": "Character Name",
+          "defaultValue": "Lyra Dawnblade"
+        },
+        "characterClass": {
+          "type": "string",
+          "label": "Character Class",
+          "defaultValue": "Astral Warden"
+        }
+      },
+      "inlineBundle": {
+        "js": "(function () {\n  var rpcPort = null;\n  var reqSeq = 0;\n  var pending = {};\n  var state = {\n    characterName: 'Lyra Dawnblade',\n    characterClass: 'Astral Warden',\n    guildName: 'Silver Spire Order',\n    level: 80,\n    gearScore: 1482,\n    raidsCleared: 24,\n    raidsTotal: 26,\n    hours: 418,\n    rank: 'Vanguard',\n    masteryPct: 84,\n    realmLabel: 'Astral Spire · 18 ms',\n    online: true\n  };\n\n  function el(id) { return document.getElementById(id); }\n  function render() {\n    el('ps-name').textContent = state.characterName;\n    el('ps-class').textContent = state.characterClass;\n    el('ps-guild').textContent = state.guildName;\n    el('ps-level').textContent = 'LV ' + state.level;\n    el('ps-gs').textContent = state.gearScore.toLocaleString();\n    el('ps-raids').textContent = state.raidsCleared + ' / ' + state.raidsTotal;\n    el('ps-hours').textContent = state.hours + ' h';\n    el('ps-rank').textContent = state.rank;\n    el('ps-xp-pct').textContent = state.masteryPct + '%';\n    el('ps-xp-fill').style.width = Math.max(0, Math.min(100, state.masteryPct)) + '%';\n    el('ps-realm').textContent = state.realmLabel;\n    el('ps-dot').style.background = state.online ? '#10b981' : '#f59e0b';\n  }\n\n  function applyConfig(cfg) {\n    if (!cfg || typeof cfg !== 'object') return;\n    if (typeof cfg.characterName === 'string' && cfg.characterName) state.characterName = cfg.characterName;\n    if (typeof cfg.characterClass === 'string' && cfg.characterClass) state.characterClass = cfg.characterClass;\n    if (typeof cfg.guildName === 'string' && cfg.guildName) state.guildName = cfg.guildName;\n    if (typeof cfg.level === 'number' && isFinite(cfg.level)) state.level = Math.max(1, Math.min(120, Math.round(cfg.level)));\n    render();\n  }\n\n  function sendRpc(method, params) {\n    if (!rpcPort) return;\n    reqSeq += 1;\n    var id = 'ps-' + reqSeq;\n    pending[id] = method;\n    rpcPort.postMessage({ protocol: 'ting.widget-rpc.v1', type: 'rpc:request', id: id, method: method, params: params || {} });\n  }\n\n  function handleMessage(msg) {\n    if (!msg || typeof msg !== 'object') return;\n    if (msg.type === 'init' || msg.type === 'mount' || msg.type === 'update') {\n      applyConfig(msg.config);\n      if (msg.type === 'mount') {\n        sendRpc('storage.widgetState.get', { key: 'statsSnapshot' });\n        sendRpc('serverStatus.read', {});\n      }\n      if (msg.type === 'init' && rpcPort) {\n        rpcPort.postMessage({ protocol: 'ting.widget-rpc.v1', type: 'ready' });\n      }\n    } else if (msg.type === 'rpc:response') {\n      var method = pending[msg.id];\n      delete pending[msg.id];\n      if (!msg.ok || !msg.result) return;\n      if (method === 'serverStatus.read') {\n        var r = msg.result;\n        state.online = r.online !== false;\n        var realm = r.realm || 'Astral Spire';\n        var ping = typeof r.pingMs === 'number' ? r.pingMs + ' ms' : '18 ms';\n        state.realmLabel = realm + ' · ' + ping;\n        render();\n      } else if (method === 'storage.widgetState.get' && msg.result.value) {\n        var saved = msg.result.value;\n        if (typeof saved.masteryPct === 'number') state.masteryPct = saved.masteryPct;\n        render();\n      }\n    }\n  }\n\n  window.addEventListener('message', function (ev) {\n    if (ev.ports && ev.ports[0] && !rpcPort) {\n      rpcPort = ev.ports[0];\n      rpcPort.onmessage = function (pe) { handleMessage(pe.data); };\n      rpcPort.start();\n    }\n    handleMessage(ev.data);\n  });\n\n  el('ps-refresh').addEventListener('click', function () {\n    sendRpc('serverStatus.read', {});\n    sendRpc('events.emit', { name: 'playerStats.synced', payload: { level: state.level } });\n    sendRpc('console.log', { level: 'info', message: 'Player stats synced for ' + state.characterName });\n    state.masteryPct = state.masteryPct >= 96 ? 84 : state.masteryPct + 2;\n    sendRpc('storage.widgetState.set', { key: 'statsSnapshot', value: { masteryPct: state.masteryPct } });\n    render();\n  });\n\n  render();\n})();",
+        "css": "* { box-sizing: border-box; margin: 0; padding: 0; }\nbody { font-family: system-ui, -apple-system, sans-serif; background: transparent; color: #f8fafc; overflow: hidden; }\n.ps-card { background: linear-gradient(160deg, rgba(20,16,34,0.92), rgba(9,7,18,0.95)); border: 1px solid rgba(212,175,55,0.34); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 10px 26px rgba(0,0,0,0.45); }\n.ps-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }\n.ps-eyebrow { font-size: 9px; letter-spacing: 0.14em; color: #d4af37; font-weight: 700; }\n.ps-name { font-size: 16px; font-weight: 800; color: #f8fafc; margin-top: 2px; }\n.ps-meta { font-size: 11px; color: #94a3b8; margin-top: 2px; }\n.ps-level-badge { background: rgba(212,175,55,0.16); border: 1px solid rgba(212,175,55,0.5); color: #f2d272; font-size: 11px; font-weight: 800; padding: 4px 8px; border-radius: 999px; white-space: nowrap; }\n.ps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }\n.ps-stat { background: rgba(255,255,255,0.035); border: 1px solid rgba(148,163,184,0.14); border-radius: 9px; padding: 7px 9px; display: flex; flex-direction: column; gap: 2px; }\n.ps-label { font-size: 9px; letter-spacing: 0.08em; color: #94a3b8; }\n.ps-val { font-size: 13px; color: #38bdf8; font-weight: 700; font-variant-numeric: tabular-nums; }\n.ps-xp { display: flex; flex-direction: column; gap: 4px; }\n.ps-xp-row { display: flex; justify-content: space-between; font-size: 10px; color: #cbd5e1; }\n.ps-xp-track { height: 6px; border-radius: 999px; background: rgba(255,255,255,0.09); overflow: hidden; }\n.ps-xp-fill { height: 100%; width: 84%; border-radius: 999px; background: linear-gradient(90deg, #8b5cf6, #38bdf8, #d4af37); transition: width 240ms ease; }\n.ps-footer { display: flex; align-items: center; gap: 6px; font-size: 10px; color: #a7f3d0; padding-top: 4px; border-top: 1px solid rgba(255,255,255,0.08); }\n.ps-dot { width: 7px; height: 7px; border-radius: 999px; background: #10b981; box-shadow: 0 0 8px rgba(16,185,129,0.75); flex-shrink: 0; }\n.ps-btn { margin-left: auto; background: rgba(56,189,248,0.16); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.4); border-radius: 6px; padding: 3px 8px; font-size: 10px; font-weight: 700; cursor: pointer; }\n.ps-btn:hover { background: rgba(56,189,248,0.28); }",
+        "html": "<div class=\"ps-card\" role=\"region\" aria-label=\"Player Statistics\">\n  <div class=\"ps-header\">\n    <div>\n      <div class=\"ps-eyebrow\">ADVENTURER TELEMETRY</div>\n      <h3 class=\"ps-name\" id=\"ps-name\">Lyra Dawnblade</h3>\n      <div class=\"ps-meta\"><span id=\"ps-class\">Astral Warden</span> · <span id=\"ps-guild\">Silver Spire Order</span></div>\n    </div>\n    <div class=\"ps-level-badge\" id=\"ps-level\">LV 80</div>\n  </div>\n  <div class=\"ps-grid\">\n    <div class=\"ps-stat\"><span class=\"ps-label\">GEAR SCORE</span><strong class=\"ps-val\" id=\"ps-gs\">1,482</strong></div>\n    <div class=\"ps-stat\"><span class=\"ps-label\">RAIDS CLEARED</span><strong class=\"ps-val\" id=\"ps-raids\">24 / 26</strong></div>\n    <div class=\"ps-stat\"><span class=\"ps-label\">PLAYTIME</span><strong class=\"ps-val\" id=\"ps-hours\">418 h</strong></div>\n    <div class=\"ps-stat\"><span class=\"ps-label\">GUILD RANK</span><strong class=\"ps-val\" id=\"ps-rank\">Vanguard</strong></div>\n  </div>\n  <div class=\"ps-xp\">\n    <div class=\"ps-xp-row\"><span>Season VI Mastery</span><span id=\"ps-xp-pct\">84%</span></div>\n    <div class=\"ps-xp-track\"><div class=\"ps-xp-fill\" id=\"ps-xp-fill\"></div></div>\n  </div>\n  <div class=\"ps-footer\">\n    <span class=\"ps-dot\" id=\"ps-dot\"></span>\n    <span id=\"ps-realm\">Astral Spire · 18 ms</span>\n    <button class=\"ps-btn\" id=\"ps-refresh\" type=\"button\">Sync</button>\n  </div>\n</div>"
+      },
+      "defaultConfig": {
+        "level": 80,
+        "guildName": "Silver Spire Order",
+        "characterName": "Lyra Dawnblade",
+        "characterClass": "Astral Warden"
+      },
+      "sandboxPolicy": "allow-scripts"
+    }
+  },
+  "metadata": {
+    "id": "00000000-0000-4000-8000-00000000a001",
+    "name": "Aetheria: Shattered Realms",
+    "gameId": "00000000-0000-4000-8000-00000000a001",
+    "createdAt": "2026-12-23T00:00:00.000Z",
+    "updatedAt": "2026-12-23T00:00:00.000Z",
+    "discordRpc": {
+      "enabled": false,
+      "applicationId": "",
+      "details": "",
+      "state": "",
+      "playingState": "",
+      "downloadingState": "",
+      "largeImageKey": "",
+      "largeImageText": "",
+      "smallImageKey": "",
+      "smallImageText": "",
+      "button1Label": "",
+      "button1Url": "",
+      "button2Label": "",
+      "button2Url": "",
+      "showTimestamp": true
+    },
+    "socialUrls": {
+      "x": "https://x.com/aetheria",
+      "twitch": "https://twitch.tv/aetheria",
+      "discord": "https://discord.gg/aetheria",
+      "youtube": "https://youtube.com/@aetheria"
+    },
+    "description": "Professional fantasy MMORPG launcher with Home, News, Server Status, and Settings pages, responsive navigation, reusable components, scoped CSS, imported assets, and a sandboxed Player Statistics widget.",
+    "translations": {},
+    "defaultLocale": "en"
+  },
+  "components": {
+    "realm-status-card": {
+      "id": "realm-status-card",
+      "name": "Realm Status Card",
+      "nodes": {
+        "rsc-pop": {
+          "id": "rsc-pop",
+          "kind": "text",
+          "name": "Population & Ping",
+          "props": {
+            "text": "{{populationText}} · {{latencyText}}"
+          },
+          "style": {
+            "opacity": 1,
+            "fontSize": 11,
+            "textColor": "#CBD5E1",
+            "fontPreset": "mono",
+            "fontWeight": "normal",
+            "lineHeight": 1.35
+          },
+          "layout": {
+            "h": "auto",
+            "w": "fill",
+            "mode": "absolute",
+            "zIndex": 3,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "rsc-root",
+          "pageScope": "status",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "rsc-top": {
+          "id": "rsc-top",
+          "kind": "container",
+          "name": "Realm Card Top Row",
+          "props": {},
+          "style": {
+            "bg": "transparent",
+            "opacity": 1
+          },
+          "layout": {
+            "h": "auto",
+            "w": "fill",
+            "flex": {
+              "gap": 6,
+              "align": "center",
+              "justify": "between",
+              "direction": "row"
+            },
+            "mode": "flex",
+            "zIndex": 1,
+            "positionType": "flow"
+          },
+          "children": [
+            "rsc-region",
+            "rsc-state"
+          ],
+          "parentId": "rsc-root",
+          "pageScope": "status",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "rsc-name": {
+          "id": "rsc-name",
+          "kind": "text",
+          "name": "Realm Name",
+          "props": {
+            "text": "{{realmName}}"
+          },
+          "style": {
+            "opacity": 1,
+            "fontSize": 16,
+            "textColor": "#F8FAFC",
+            "fontPreset": "cinzel",
+            "fontWeight": "bold",
+            "lineHeight": 1.2
+          },
+          "layout": {
+            "h": "auto",
+            "w": "fill",
+            "mode": "absolute",
+            "zIndex": 2,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "rsc-root",
+          "pageScope": "status",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "rsc-root": {
+          "id": "rsc-root",
+          "kind": "container",
+          "name": "Realm Card Root",
+          "props": {},
+          "style": {
+            "bg": "rgba(14, 12, 24, 0.86)",
+            "blur": 12,
+            "radius": 14,
+            "opacity": 1,
+            "classNames": [
+              "aetheria-realm-card"
+            ],
+            "borderColor": "rgba(212, 175, 55, 0.28)",
+            "borderWidth": 1
+          },
+          "layout": {
+            "h": 138,
+            "w": 290,
+            "flex": {
+              "gap": 6,
+              "align": "stretch",
+              "justify": "between",
+              "padding": [
+                12,
+                14,
+                12,
+                14
+              ],
+              "direction": "column"
+            },
+            "mode": "flex",
+            "zIndex": 2,
+            "positionType": "flow"
+          },
+          "children": [
+            "rsc-top",
+            "rsc-name",
+            "rsc-pop",
+            "rsc-meta-slot"
+          ],
+          "parentId": null,
+          "pageScope": "status",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "rsc-state": {
+          "id": "rsc-state",
+          "kind": "badge",
+          "name": "Realm State Badge",
+          "props": {
+            "text": "{{stateLabel}}",
+            "tone": "success"
+          },
+          "style": {
+            "bg": "rgba(16, 185, 129, 0.18)",
+            "radius": 64,
+            "opacity": 1,
+            "fontSize": 10,
+            "textColor": "#6EE7B7",
+            "fontWeight": "bold"
+          },
+          "layout": {
+            "h": 20,
+            "w": "auto",
+            "mode": "absolute",
+            "zIndex": 2,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "rsc-top",
+          "pageScope": "status",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "rsc-region": {
+          "id": "rsc-region",
+          "kind": "badge",
+          "name": "Region Tag",
+          "props": {
+            "text": "{{regionTag}}",
+            "tone": "accent"
+          },
+          "style": {
+            "bg": "rgba(56, 189, 248, 0.14)",
+            "radius": 64,
+            "opacity": 1,
+            "fontSize": 10,
+            "textColor": "#7DD3FC",
+            "fontWeight": "bold"
+          },
+          "layout": {
+            "h": 20,
+            "w": "auto",
+            "mode": "absolute",
+            "zIndex": 1,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "rsc-top",
+          "pageScope": "status",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "rsc-meta-slot": {
+          "id": "rsc-meta-slot",
+          "kind": "slot",
+          "name": "Realm Meta Slot",
+          "props": {
+            "slotName": "meta"
+          },
+          "style": {
+            "opacity": 1
+          },
+          "layout": {
+            "h": "auto",
+            "w": "fill",
+            "flex": {
+              "gap": 6,
+              "direction": "row"
+            },
+            "mode": "flex",
+            "zIndex": 4,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "rsc-root",
+          "pageScope": "status",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        }
+      },
+      "slots": [
+        "meta"
+      ],
+      "category": "Telemetry",
+      "variants": {
+        "busy": {
+          "id": "busy",
+          "name": "High Load Amber",
+          "styleOverrides": {
+            "bg": "rgba(24, 17, 12, 0.88)",
+            "borderColor": "rgba(245, 158, 11, 0.48)"
+          }
+        },
+        "primary": {
+          "id": "primary",
+          "name": "Online Emerald",
+          "styleOverrides": {
+            "bg": "rgba(14, 12, 24, 0.86)",
+            "borderColor": "rgba(16, 185, 129, 0.42)"
+          }
+        },
+        "maintenance": {
+          "id": "maintenance",
+          "name": "Maintenance Rose",
+          "styleOverrides": {
+            "bg": "rgba(26, 12, 20, 0.88)",
+            "borderColor": "rgba(239, 68, 68, 0.45)"
+          }
+        }
+      },
+      "rootNodeId": "rsc-root",
+      "propsSchema": {
+        "realmName": {
+          "type": "string",
+          "label": "Realm Name",
+          "defaultValue": "Astral Spire"
+        },
+        "regionTag": {
+          "type": "string",
+          "label": "Region Tag",
+          "defaultValue": "EU-CENTRAL"
+        },
+        "stateLabel": {
+          "type": "string",
+          "label": "State Label",
+          "defaultValue": "ONLINE"
+        },
+        "latencyText": {
+          "type": "string",
+          "label": "Latency",
+          "defaultValue": "18 ms"
+        },
+        "populationText": {
+          "type": "string",
+          "label": "Population",
+          "defaultValue": "14,820 online"
+        }
+      }
+    },
+    "chronicle-news-card": {
+      "id": "chronicle-news-card",
+      "name": "Chronicle News Card",
+      "nodes": {
+        "cnc-cat": {
+          "id": "cnc-cat",
+          "kind": "badge",
+          "name": "Category Badge",
+          "props": {
+            "text": "{{categoryTag}}",
+            "tone": "accent"
+          },
+          "style": {
+            "bg": "rgba(212, 175, 55, 0.16)",
+            "radius": 64,
+            "opacity": 1,
+            "fontSize": 10,
+            "textColor": "#F2D272",
+            "fontWeight": "bold"
+          },
+          "layout": {
+            "h": 20,
+            "w": "auto",
+            "mode": "absolute",
+            "zIndex": 1,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "cnc-header",
+          "pageScope": "news",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "cnc-date": {
+          "id": "cnc-date",
+          "kind": "text",
+          "name": "Publish Date",
+          "props": {
+            "text": "{{dateText}}"
+          },
+          "style": {
+            "opacity": 1,
+            "fontSize": 10,
+            "textColor": "#94A3B8",
+            "fontPreset": "mono",
+            "fontWeight": "normal"
+          },
+          "layout": {
+            "h": "auto",
+            "w": "auto",
+            "mode": "absolute",
+            "zIndex": 2,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "cnc-header",
+          "pageScope": "news",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "cnc-root": {
+          "id": "cnc-root",
+          "kind": "container",
+          "name": "News Card Root",
+          "props": {},
+          "style": {
+            "bg": "rgba(14, 12, 24, 0.84)",
+            "blur": 12,
+            "radius": 14,
+            "opacity": 1,
+            "classNames": [
+              "aetheria-news-card"
+            ],
+            "borderColor": "rgba(212, 175, 55, 0.25)",
+            "borderWidth": 1
+          },
+          "layout": {
+            "h": 132,
+            "w": 360,
+            "flex": {
+              "gap": 6,
+              "align": "stretch",
+              "justify": "between",
+              "padding": [
+                12,
+                14,
+                12,
+                14
+              ],
+              "direction": "column"
+            },
+            "mode": "flex",
+            "zIndex": 2,
+            "positionType": "flow"
+          },
+          "children": [
+            "cnc-header",
+            "cnc-headline",
+            "cnc-summary",
+            "cnc-footer-slot"
+          ],
+          "parentId": null,
+          "pageScope": "news",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "cnc-header": {
+          "id": "cnc-header",
+          "kind": "container",
+          "name": "News Meta Row",
+          "props": {},
+          "style": {
+            "bg": "transparent",
+            "opacity": 1
+          },
+          "layout": {
+            "h": "auto",
+            "w": "fill",
+            "flex": {
+              "gap": 8,
+              "align": "center",
+              "justify": "between",
+              "direction": "row"
+            },
+            "mode": "flex",
+            "zIndex": 1,
+            "positionType": "flow"
+          },
+          "children": [
+            "cnc-cat",
+            "cnc-date"
+          ],
+          "parentId": "cnc-root",
+          "pageScope": "news",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "cnc-summary": {
+          "id": "cnc-summary",
+          "kind": "text",
+          "name": "Summary",
+          "props": {
+            "text": "{{summary}}"
+          },
+          "style": {
+            "opacity": 1,
+            "fontSize": 12,
+            "textColor": "#CBD5E1",
+            "fontWeight": "normal",
+            "lineHeight": 1.38
+          },
+          "layout": {
+            "h": "auto",
+            "w": "fill",
+            "mode": "absolute",
+            "zIndex": 3,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "cnc-root",
+          "pageScope": "news",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "cnc-headline": {
+          "id": "cnc-headline",
+          "kind": "text",
+          "name": "Headline",
+          "props": {
+            "text": "{{headline}}"
+          },
+          "style": {
+            "opacity": 1,
+            "fontSize": 15,
+            "textColor": "#F8FAFC",
+            "fontPreset": "cinzel",
+            "fontWeight": "bold",
+            "lineHeight": 1.2
+          },
+          "layout": {
+            "h": "auto",
+            "w": "fill",
+            "mode": "absolute",
+            "zIndex": 2,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "cnc-root",
+          "pageScope": "news",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        },
+        "cnc-footer-slot": {
+          "id": "cnc-footer-slot",
+          "kind": "slot",
+          "name": "News Footer Slot",
+          "props": {
+            "slotName": "footer"
+          },
+          "style": {
+            "opacity": 1
+          },
+          "layout": {
+            "h": "auto",
+            "w": "fill",
+            "flex": {
+              "gap": 6,
+              "direction": "row"
+            },
+            "mode": "flex",
+            "zIndex": 4,
+            "positionType": "flow"
+          },
+          "children": [],
+          "parentId": "cnc-root",
+          "pageScope": "news",
+          "visibility": {
+            "hidden": false,
+            "locked": false
+          },
+          "interactions": []
+        }
+      },
+      "slots": [
+        "footer"
+      ],
+      "category": "Updates & News",
+      "variants": {
+        "featured": {
+          "id": "featured",
+          "name": "Gilded Featured",
+          "styleOverrides": {
+            "bg": "linear-gradient(135deg, rgba(28, 20, 44, 0.92), rgba(14, 12, 24, 0.9))",
+            "borderColor": "rgba(212, 175, 55, 0.55)"
+          }
+        },
+        "standard": {
+          "id": "standard",
+          "name": "Obsidian Standard",
+          "styleOverrides": {
+            "bg": "rgba(14, 12, 24, 0.80)",
+            "borderColor": "rgba(148, 163, 184, 0.22)"
+          }
+        }
+      },
+      "rootNodeId": "cnc-root",
+      "propsSchema": {
+        "summary": {
+          "type": "string",
+          "label": "Summary",
+          "defaultValue": "Ascend the shattered spire, face 4 mythic bosses, and forge astral relics."
+        },
+        "dateText": {
+          "type": "string",
+          "label": "Date",
+          "defaultValue": "DEC 22"
+        },
+        "headline": {
+          "type": "string",
+          "label": "Headline",
+          "defaultValue": "Floating Sanctum Opens"
+        },
+        "categoryTag": {
+          "type": "string",
+          "label": "Category Badge",
+          "defaultValue": "EXPANSION 6.1"
+        }
+      }
+    }
+  },
+  "navigation": {
+    "menus": {
+      "main-nav": {
+        "id": "main-nav",
+        "name": "Primary Navigation",
+        "items": [
+          {
+            "id": "nav-home",
+            "icon": "crown",
+            "label": "Home",
+            "target": {
+              "kind": "page",
+              "pageId": "home"
+            },
+            "activeWhen": {
+              "kind": "page",
+              "pageId": "home"
+            }
+          },
+          {
+            "id": "nav-news",
+            "icon": "sparkles",
+            "label": "News",
+            "target": {
+              "kind": "page",
+              "pageId": "news"
+            },
+            "activeWhen": {
+              "kind": "page",
+              "pageId": "news"
+            }
+          },
+          {
+            "id": "nav-status",
+            "icon": "globe",
+            "label": "Server Status",
+            "target": {
+              "kind": "page",
+              "pageId": "status"
+            },
+            "activeWhen": {
+              "kind": "page",
+              "pageId": "status"
+            }
+          },
+          {
+            "id": "nav-settings",
+            "icon": "settings",
+            "label": "Settings",
+            "target": {
+              "kind": "page",
+              "pageId": "settings"
+            },
+            "activeWhen": {
+              "kind": "page",
+              "pageId": "settings"
+            }
+          }
+        ],
+        "style": "tabs",
+        "orientation": "horizontal"
+      }
+    }
+  },
+  "schemaVersion": "ting.studio-project.v1"
+}

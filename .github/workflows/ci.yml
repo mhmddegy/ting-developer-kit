@@ -1,0 +1,36 @@
+name: Developer Kit CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Set up Go 1.24
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+
+      - name: Install pinned SDK build tools
+        run: npm ci --prefix sdk --ignore-scripts --no-fund --no-audit
+
+      - name: Run standalone verification suite
+        run: node scripts/verify-all.mjs
+
+      - name: Build release artifacts & checksums
+        run: node scripts/build-release-artifacts.mjs

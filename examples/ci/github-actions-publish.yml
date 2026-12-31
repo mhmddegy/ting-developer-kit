@@ -1,0 +1,53 @@
+# Start manually on the default branch. Supply the same request UUID for an unchanged retry.
+# Put the built Windows x64 game in build/ or add your build/download step after checkout.
+name: Publish Windows test build to Ting
+on:
+  workflow_dispatch:
+    inputs:
+      release_name:
+        description: 'Release name, e.g. v1.0.0'
+        type: string
+        required: true
+      request_id:
+        description: 'UUID for this release. Reuse only for the same build and metadata.'
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  publish-test:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+          cache: false
+
+      - name: Build the publisher from the developer kit
+        shell: pwsh
+        run: |
+          git clone --depth 1 --branch v2.0.0 https://github.com/mhmddegy/ting-developer-kit.git "$env:RUNNER_TEMP\ting-kit"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          go -C "$env:RUNNER_TEMP\ting-kit\cli" build -o "$env:RUNNER_TEMP\ting-publisher.exe" .
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Publish to the test channel
+        shell: pwsh
+        env:
+          TING_PUBLISHER_TOKEN: ${{ secrets.TING_PUBLISHER_TOKEN }}
+          TING_GAME_ID: ${{ vars.TING_GAME_ID }}
+          TING_REQUEST_ID: ${{ inputs.request_id }}
+          RELEASE_NAME: ${{ inputs.release_name }}
+        run: |
+          if (!$env:TING_PUBLISHER_TOKEN -or !$env:TING_GAME_ID) { throw 'Configure the publishing token and game ID first.' }
+          $env:TING_PUBLISHER_TOKEN | & "$env:RUNNER_TEMP\ting-publisher.exe" publish `
+            -game $env:TING_GAME_ID -channel test -platform windows-x64 `
+            -request-id $env:TING_REQUEST_ID -release-name $env:RELEASE_NAME `
+            -dir ./build -executable Game.exe
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }

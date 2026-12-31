@@ -1,0 +1,4131 @@
+{
+  "schemaVersion": "ting.studio-project.v1",
+  "metadata": {
+    "id": "example-craftrealm",
+    "name": "CraftRealm",
+    "defaultLocale": "en",
+    "translations": {},
+    "discordRpc": {
+      "enabled": false,
+      "applicationId": "",
+      "details": "",
+      "state": "",
+      "downloadingState": "",
+      "playingState": "",
+      "largeImageKey": "",
+      "largeImageText": "",
+      "smallImageKey": "",
+      "smallImageText": "",
+      "button1Label": "",
+      "button1Url": "",
+      "button2Label": "",
+      "button2Url": "",
+      "showTimestamp": true
+    },
+    "socialUrls": {},
+    "createdAt": "2026-12-31T00:00:00.000Z",
+    "updatedAt": "2026-12-31T00:00:00.000Z"
+  },
+  "tokens": {
+    "colors": {
+      "bg": "#0A100D",
+      "surface": "rgba(11, 17, 23, 0.76)",
+      "surfaceElevated": "rgba(17, 24, 34, 0.88)",
+      "border": "#1E293B",
+      "text": "#F8FAFC",
+      "textMuted": "#94A3B8",
+      "accent": "#EAB308",
+      "glow": "#22C55E",
+      "secondaryGlow": "#4ADE80",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "danger": "#EF4444"
+    },
+    "typography": {
+      "defaultPreset": "geist",
+      "families": {
+        "system": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, sans-serif",
+        "geist": "var(--font-geist-sans), -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+        "mono": "\"IBM Plex Mono\", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace",
+        "serif": "Georgia, Cambria, \"Times New Roman\", Times, serif",
+        "cinzel": "\"Cinzel\", \"Trajan Pro\", Georgia, serif",
+        "orbitron": "\"Orbitron\", \"Eurostile\", \"Segoe UI\", sans-serif",
+        "rajdhani": "\"Rajdhani\", \"DIN Alternate\", \"Segoe UI\", sans-serif",
+        "pixel": "\"Press Start 2P\", \"Silkscreen\", ui-monospace, monospace"
+      },
+      "scale": {
+        "xs": {
+          "size": 11,
+          "lineHeight": 1.35,
+          "weight": 500
+        },
+        "sm": {
+          "size": 12,
+          "lineHeight": 1.4,
+          "weight": 500
+        },
+        "base": {
+          "size": 14,
+          "lineHeight": 1.5,
+          "weight": 500
+        },
+        "lg": {
+          "size": 18,
+          "lineHeight": 1.35,
+          "weight": 700
+        },
+        "xl": {
+          "size": 24,
+          "lineHeight": 1.25,
+          "weight": 800,
+          "tracking": -0.01
+        },
+        "2xl": {
+          "size": 32,
+          "lineHeight": 1.12,
+          "weight": 900,
+          "tracking": -0.02
+        },
+        "display": {
+          "size": 42,
+          "lineHeight": 1.05,
+          "weight": 900,
+          "tracking": -0.02
+        }
+      }
+    },
+    "spacing": {
+      "xs": 4,
+      "sm": 8,
+      "md": 16,
+      "lg": 18,
+      "xl": 32
+    },
+    "radius": {
+      "sm": 4,
+      "button": 6,
+      "panel": 10,
+      "lg": 16,
+      "pill": 64
+    },
+    "borders": {
+      "subtle": {
+        "width": 1,
+        "style": "solid",
+        "color": "rgba(255, 255, 255, 0.10)"
+      },
+      "strong": {
+        "width": 1,
+        "style": "solid",
+        "color": "rgba(255, 255, 255, 0.22)"
+      },
+      "accent": {
+        "width": 1,
+        "style": "solid",
+        "color": "#10B981"
+      }
+    },
+    "shadows": {
+      "sm": "0 4px 12px rgba(0, 0, 0, 0.25)",
+      "md": "0 12px 28px rgba(0, 0, 0, 0.40)",
+      "glow": "0 0 20px rgba(16, 185, 129, 0.35)"
+    },
+    "effects": {
+      "glassOpacity": 76,
+      "blur": 12,
+      "glowIntensity": 16,
+      "ambient": "embers",
+      "surfaceTint": "#0A100D"
+    },
+    "animations": {
+      "fadeIn": {
+        "preset": "fade-in",
+        "durationSec": 0.4,
+        "easing": "ease-out",
+        "iterationCount": 1
+      },
+      "pulseGlow": {
+        "preset": "pulse-glow",
+        "durationSec": 2.4,
+        "easing": "ease-in-out",
+        "iterationCount": "infinite"
+      }
+    },
+    "breakpoints": {
+      "compact": 620,
+      "default": 960,
+      "wide": 1280
+    }
+  },
+  "assets": {
+    "manifestVersion": 1,
+    "items": {
+      "asset-bg": {
+        "id": "asset-bg",
+        "kind": "image",
+        "name": "CraftRealm Background",
+        "mimeType": "image/jpeg",
+        "bytes": 836941,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/craft-realm.jpg"
+        },
+        "sha256": "628c06a5c7dc0434ed2f8960cc2d3f7520ceed91ba4ea14517fdd3f296ac24ed"
+      },
+      "kit-crest": {
+        "id": "kit-crest",
+        "kind": "image",
+        "name": "CraftRealm · Home",
+        "mimeType": "image/webp",
+        "bytes": 2806,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/kit-minecraft-crest.webp"
+        },
+        "sha256": "d8f76d913f75d536ce0c75b73172f04a7c29998fae6a2f046b050118a546e644"
+      },
+      "kit-face": {
+        "id": "kit-face",
+        "kind": "image",
+        "name": "CraftRealm · Play",
+        "mimeType": "image/webp",
+        "bytes": 13268,
+        "source": {
+          "kind": "builtin-preset",
+          "path": "/launchers/kit-minecraft-play.webp"
+        },
+        "sha256": "f1d2e046ff852c3227a125ba2372ea4b6f2572f24d1f76b7c6034e6b9824ca0b"
+      }
+    }
+  },
+  "styles": {
+    "globalCss": "",
+    "componentCss": {},
+    "nodeCss": {},
+    "compiled": {
+      "compilerVersion": "postcss-scope-v1",
+      "scopeId": "1pt9t8sazx6g",
+      "cssHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cssText": "",
+      "diagnostics": [],
+      "compiledAt": "2026-12-31T00:00:00.000Z"
+    }
+  },
+  "components": {},
+  "widgets": {},
+  "pages": [
+    {
+      "id": "home",
+      "slug": "home",
+      "label": "Home",
+      "isHome": true,
+      "rootNodeId": "starter-home",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(90deg,#16102969 0%,#120C2111 65%,#14091E38)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "news",
+      "slug": "news",
+      "label": "News",
+      "isHome": false,
+      "rootNodeId": "starter-news",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "patch-notes",
+      "slug": "patch-notes",
+      "label": "Patch notes",
+      "isHome": false,
+      "rootNodeId": "starter-patch-notes",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "story",
+      "slug": "story",
+      "label": "A forge above the clouds",
+      "isHome": false,
+      "rootNodeId": "starter-story",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "event",
+      "slug": "event",
+      "label": "The lantern bridge challenge",
+      "isHome": false,
+      "rootNodeId": "starter-event",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "release",
+      "slug": "release",
+      "label": "1.21.4 · Skyforge",
+      "isHome": false,
+      "rootNodeId": "starter-release",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "previous",
+      "slug": "previous",
+      "label": "1.21.3 · Safe travels",
+      "isHome": false,
+      "rootNodeId": "starter-previous",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "explore",
+      "slug": "explore",
+      "label": "Profiles",
+      "isHome": false,
+      "rootNodeId": "starter-explore",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "community",
+      "slug": "community",
+      "label": "Community",
+      "isHome": false,
+      "rootNodeId": "starter-community",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    },
+    {
+      "id": "settings",
+      "slug": "settings",
+      "label": "Settings",
+      "isHome": false,
+      "rootNodeId": "starter-settings",
+      "artboard": {
+        "width": 960,
+        "height": 540,
+        "scaling": "contain",
+        "background": {
+          "color": "#0B1C17",
+          "assetId": "asset-bg",
+          "gradient": "linear-gradient(105deg,#060C1BF2 2%,#0B1C17D6 87%)",
+          "overlayOpacity": 40
+        }
+      }
+    }
+  ],
+  "nodes": {
+    "tpl-nav": {
+      "id": "tpl-nav",
+      "kind": "nav-tabs",
+      "name": "CraftRealm",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 93,
+        "y": 7,
+        "w": 841,
+        "h": 59,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#FFF9F1",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "fontWeight": "semibold",
+        "align": "right",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-nav"
+        ]
+      },
+      "props": {
+        "menuId": "main-nav"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-dock": {
+      "id": "starter-dock",
+      "kind": "frame",
+      "name": "Play",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 271,
+        "w": 309,
+        "h": 195,
+        "zIndex": 1,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#252534",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#EAB308",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-dock"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-status": {
+      "id": "tpl-status",
+      "kind": "status-pill",
+      "name": "Latest",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 53,
+        "y": 425,
+        "w": 288,
+        "h": 28,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "fontPreset": "geist",
+        "fontWeight": "bold",
+        "textColor": "#F3FAFF",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-status"
+        ]
+      },
+      "props": {
+        "showVersion": true,
+        "hideDuringTransfer": false
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-progress": {
+      "id": "tpl-progress",
+      "kind": "progress-bar",
+      "name": "Install or verify",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 8,
+        "y": 473,
+        "w": 378,
+        "h": 62,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "accentColor": "#EAB308",
+        "fontSize": 12,
+        "fontPreset": "geist",
+        "textColor": "#FFFFFF",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-transfer"
+        ]
+      },
+      "props": {
+        "transferOnly": true
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-play": {
+      "id": "tpl-play",
+      "kind": "play-button",
+      "name": "Play",
+      "pageScope": "all",
+      "parentId": null,
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 63,
+        "y": 360,
+        "w": 268,
+        "h": 63,
+        "zIndex": 30,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#EAB308",
+        "textColor": "#060C19",
+        "fontSize": 23,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "radius": 0,
+        "tokenBindings": {
+          "bg": "colors.accent"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-launch"
+        ]
+      },
+      "props": {
+        "text": "Play",
+        "icon": "none",
+        "assetId": "kit-face",
+        "fit": "fill"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-tpl-play",
+          "trigger": "click",
+          "action": {
+            "type": "play"
+          }
+        }
+      ]
+    },
+    "starter-home": {
+      "id": "starter-home",
+      "kind": "container",
+      "name": "Home",
+      "pageScope": "home",
+      "parentId": null,
+      "children": [
+        "starter-dock",
+        "starter-version",
+        "tpl-brand",
+        "read-story",
+        "browse-section",
+        "tpl-patch-notes",
+        "browse-releases",
+        "home-crest",
+        "starter-thumbnail"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-home"
+        ]
+      },
+      "props": {
+        "illustrated": true
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "starter-version": {
+      "id": "starter-version",
+      "kind": "badge",
+      "name": "Latest",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 567,
+        "y": 358,
+        "w": 353,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#B7FF91",
+        "fontPreset": "geist",
+        "fontSize": 13,
+        "accentColor": "#EAB308",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-version"
+        ]
+      },
+      "props": {
+        "text": "1.21.4-skyforge"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "tpl-brand": {
+      "id": "tpl-brand",
+      "kind": "text",
+      "name": "CraftRealm",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 95,
+        "w": 371,
+        "h": 165,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFF7E7",
+        "fontSize": 73,
+        "lineHeight": 1.05,
+        "fontWeight": "bold",
+        "align": "left",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-brand"
+        ]
+      },
+      "props": {
+        "text": "CraftRealm"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "read-story": {
+      "id": "read-story",
+      "kind": "button",
+      "name": "A forge above the clouds",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 436,
+        "y": 302,
+        "w": 470,
+        "h": 44,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "textColor": "#F9FAFF",
+        "fontSize": 18,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 0,
+        "tokenBindings": {},
+        "borderWidth": 0,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-story"
+        ]
+      },
+      "props": {
+        "text": "A forge above the clouds",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-read-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "story"
+          }
+        }
+      ]
+    },
+    "browse-section": {
+      "id": "browse-section",
+      "kind": "button",
+      "name": "Profiles",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 64,
+        "y": 286,
+        "w": 266,
+        "h": 61,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#FFFFFF",
+        "fontPreset": "geist",
+        "fontSize": 20,
+        "accentColor": "#EAB308",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-choice"
+        ]
+      },
+      "props": {
+        "text": "Skyforge",
+        "icon": "",
+        "selectionSource": "starter-profiles"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-browse-section",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "explore"
+          }
+        }
+      ]
+    },
+    "tpl-patch-notes": {
+      "id": "tpl-patch-notes",
+      "kind": "patch-notes",
+      "name": "Patch notes",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 567,
+        "y": 389,
+        "w": 353,
+        "h": 82,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-release"
+        ]
+      },
+      "props": {
+        "text": "1.21.4 · Skyforge",
+        "subtext": "Dec 8, 2026",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "browse-releases": {
+      "id": "browse-releases",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 567,
+        "y": 474,
+        "w": 353,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "transparent",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 0,
+        "radius": 0,
+        "textColor": "#B7FF91",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "bold",
+        "tokenBindings": {},
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-history"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-browse-releases",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-news": {
+      "id": "starter-news",
+      "kind": "container",
+      "name": "News",
+      "pageScope": "news",
+      "parentId": null,
+      "children": [
+        "title-news",
+        "row-story",
+        "date-story",
+        "name-story",
+        "open-story",
+        "row-event",
+        "date-event",
+        "name-event",
+        "open-event",
+        "image-story",
+        "image-event"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-news": {
+      "id": "title-news",
+      "kind": "text",
+      "name": "News",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "News"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "row-story": {
+      "id": "row-story",
+      "kind": "frame",
+      "name": "A forge above the clouds",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 130,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#EAB308",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-story": {
+      "id": "date-story",
+      "kind": "text",
+      "name": "Latest   /   Dec 8, 2026",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 142,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Latest   /   Dec 8, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-story": {
+      "id": "name-story",
+      "kind": "text",
+      "name": "A forge above the clouds",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 164,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "A forge above the clouds"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-story": {
+      "id": "open-story",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 155,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#EAB308",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "story"
+          }
+        }
+      ]
+    },
+    "row-event": {
+      "id": "row-event",
+      "kind": "frame",
+      "name": "The lantern bridge challenge",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 233,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#EAB308",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-event": {
+      "id": "date-event",
+      "kind": "text",
+      "name": "News   /   Nov 12, 2026",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 245,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "News   /   Nov 12, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-event": {
+      "id": "name-event",
+      "kind": "text",
+      "name": "The lantern bridge challenge",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 267,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "The lantern bridge challenge"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-event": {
+      "id": "open-event",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 258,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "event"
+          }
+        }
+      ]
+    },
+    "starter-patch-notes": {
+      "id": "starter-patch-notes",
+      "kind": "container",
+      "name": "Patch notes",
+      "pageScope": "patch-notes",
+      "parentId": null,
+      "children": [
+        "title-patch-notes",
+        "row-release",
+        "date-release",
+        "name-release",
+        "open-release",
+        "row-previous",
+        "date-previous",
+        "name-previous",
+        "open-previous",
+        "image-release",
+        "image-previous"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-patch-notes": {
+      "id": "title-patch-notes",
+      "kind": "text",
+      "name": "Patch notes",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Patch notes"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "row-release": {
+      "id": "row-release",
+      "kind": "frame",
+      "name": "1.21.4 · Skyforge",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 130,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#EAB308",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-release": {
+      "id": "date-release",
+      "kind": "text",
+      "name": "Latest   /   Dec 8, 2026",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 142,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Latest   /   Dec 8, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-release": {
+      "id": "name-release",
+      "kind": "text",
+      "name": "1.21.4 · Skyforge",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 164,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "1.21.4 · Skyforge"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-release": {
+      "id": "open-release",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 155,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#EAB308",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "release"
+          }
+        }
+      ]
+    },
+    "row-previous": {
+      "id": "row-previous",
+      "kind": "frame",
+      "name": "1.21.3 · Safe travels",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 233,
+        "w": 857,
+        "h": 94,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#EAB308",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-row"
+        ]
+      },
+      "props": {},
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "date-previous": {
+      "id": "date-previous",
+      "kind": "text",
+      "name": "Previous   /   Nov 12, 2026",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 245,
+        "w": 485,
+        "h": 22,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-date"
+        ]
+      },
+      "props": {
+        "text": "Previous   /   Nov 12, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "name-previous": {
+      "id": "name-previous",
+      "kind": "text",
+      "name": "1.21.3 · Safe travels",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 201,
+        "y": 267,
+        "w": 487,
+        "h": 48,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#FFFFFF",
+        "fontSize": 17,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-rowname"
+        ]
+      },
+      "props": {
+        "text": "1.21.3 · Safe travels"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "open-previous": {
+      "id": "open-previous",
+      "kind": "button",
+      "name": "Read more",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 701,
+        "y": 258,
+        "w": 188,
+        "h": 45,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Read more",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-open-previous",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "previous"
+          }
+        }
+      ]
+    },
+    "starter-story": {
+      "id": "starter-story",
+      "kind": "container",
+      "name": "A forge above the clouds",
+      "pageScope": "story",
+      "parentId": null,
+      "children": [
+        "title-story",
+        "kicker-story",
+        "article-story",
+        "back-story",
+        "next-story",
+        "art-story"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-story": {
+      "id": "title-story",
+      "kind": "text",
+      "name": "A forge above the clouds",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "A forge above the clouds"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-story": {
+      "id": "kicker-story",
+      "kind": "text",
+      "name": "Dec 8, 2026",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Dec 8, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "article-story": {
+      "id": "article-story",
+      "kind": "patch-notes",
+      "name": "News",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "subtext": "Follow the copper pipes out of the village to find a floating citadel. An airship plan lies tucked beneath the workbench in its highest tower.",
+        "icon": "gamepad"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-story": {
+      "id": "back-story",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "news"
+          }
+        }
+      ]
+    },
+    "next-story": {
+      "id": "next-story",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#EAB308",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-story",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-event": {
+      "id": "starter-event",
+      "kind": "container",
+      "name": "The lantern bridge challenge",
+      "pageScope": "event",
+      "parentId": null,
+      "children": [
+        "title-event",
+        "kicker-event",
+        "article-event",
+        "back-event",
+        "next-event",
+        "art-event"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-event": {
+      "id": "title-event",
+      "kind": "text",
+      "name": "The lantern bridge challenge",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "The lantern bridge challenge"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-event": {
+      "id": "kicker-event",
+      "kind": "text",
+      "name": "Nov 12, 2026",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Nov 12, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "article-event": {
+      "id": "article-event",
+      "kind": "patch-notes",
+      "name": "News",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "subtext": "Build a bridge between two islands using one stack of timber. Hang a lantern at each end and take a picture as the sun sets.",
+        "icon": "gamepad"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-event": {
+      "id": "back-event",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "news"
+          }
+        }
+      ]
+    },
+    "next-event": {
+      "id": "next-event",
+      "kind": "button",
+      "name": "Patch notes",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#EAB308",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Patch notes",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-event",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-release": {
+      "id": "starter-release",
+      "kind": "container",
+      "name": "1.21.4 · Skyforge",
+      "pageScope": "release",
+      "parentId": null,
+      "children": [
+        "title-release",
+        "kicker-release",
+        "release-current",
+        "back-release",
+        "art-release"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-release": {
+      "id": "title-release",
+      "kind": "text",
+      "name": "1.21.4 · Skyforge",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "1.21.4 · Skyforge"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-release": {
+      "id": "kicker-release",
+      "kind": "text",
+      "name": "Dec 8, 2026",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Dec 8, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "release-current": {
+      "id": "release-current",
+      "kind": "patch-notes",
+      "name": "Latest",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Latest",
+        "subtext": "Changes\nFloating citadels now generate with an airship workshop and copper piping.\nFixes\nLanterns stay lit after you switch shaders and reload a world.",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-release": {
+      "id": "back-release",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "starter-previous": {
+      "id": "starter-previous",
+      "kind": "container",
+      "name": "1.21.3 · Safe travels",
+      "pageScope": "previous",
+      "parentId": null,
+      "children": [
+        "title-previous",
+        "kicker-previous",
+        "release-previous",
+        "back-previous",
+        "next-release",
+        "art-previous"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-previous": {
+      "id": "title-previous",
+      "kind": "text",
+      "name": "1.21.3 · Safe travels",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 70,
+        "w": 875,
+        "h": 39,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 23,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "1.21.3 · Safe travels"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-previous": {
+      "id": "kicker-previous",
+      "kind": "text",
+      "name": "Nov 12, 2026",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 44,
+        "y": 120,
+        "w": 343,
+        "h": 28,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Nov 12, 2026"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "release-previous": {
+      "id": "release-previous",
+      "kind": "patch-notes",
+      "name": "Changes",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 166,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Changes",
+        "subtext": "The pack now keeps a copy of your world before updating its mods.",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "back-previous": {
+      "id": "back-previous",
+      "kind": "button",
+      "name": "Back",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 432,
+        "y": 109,
+        "w": 212,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Back",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-back-previous",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "patch-notes"
+          }
+        }
+      ]
+    },
+    "next-release": {
+      "id": "next-release",
+      "kind": "button",
+      "name": "Latest",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 654,
+        "y": 109,
+        "w": 254,
+        "h": 38,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#EAB308",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Latest",
+        "icon": ""
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-next-release",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "release"
+          }
+        }
+      ]
+    },
+    "starter-explore": {
+      "id": "starter-explore",
+      "kind": "container",
+      "name": "Profiles",
+      "pageScope": "explore",
+      "parentId": null,
+      "children": [
+        "title-explore",
+        "choice-one",
+        "choice-two",
+        "starter-profiles"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-explore": {
+      "id": "title-explore",
+      "kind": "text",
+      "name": "Profiles",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Profiles"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "choice-one": {
+      "id": "choice-one",
+      "kind": "patch-notes",
+      "name": "Skyforge",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 51,
+        "y": 129,
+        "w": 292,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Skyforge",
+        "subtext": "Explore the islands with cloud shadows and reflections on the water.",
+        "icon": "gamepad"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "choice-two": {
+      "id": "choice-two",
+      "kind": "patch-notes",
+      "name": "Skyforge Lite",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 355,
+        "y": 129,
+        "w": 292,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Skyforge Lite",
+        "subtext": "Keep the same islands and recipes with shaders turned off.",
+        "icon": "gamepad"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-profiles": {
+      "id": "starter-profiles",
+      "kind": "realm-selector",
+      "name": "Profiles",
+      "pageScope": "explore",
+      "parentId": "starter-explore",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 660,
+        "y": 129,
+        "w": 248,
+        "h": 194,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-profiles"
+        ]
+      },
+      "props": {
+        "label": "Select",
+        "items": [
+          "Skyforge",
+          "Skyforge Lite"
+        ],
+        "targetPageId": "home"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-community": {
+      "id": "starter-community",
+      "kind": "container",
+      "name": "Community",
+      "pageScope": "community",
+      "parentId": null,
+      "children": [
+        "title-community",
+        "community-intro",
+        "community-events",
+        "community-help",
+        "tpl-socials",
+        "art-community"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-community": {
+      "id": "title-community",
+      "kind": "text",
+      "name": "Community",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Community"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "community-intro": {
+      "id": "community-intro",
+      "kind": "patch-notes",
+      "name": "Builders’ workshop",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 129,
+        "w": 629,
+        "h": 100,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#B7FF91",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-copy"
+        ]
+      },
+      "props": {
+        "text": "Builders’ workshop",
+        "subtext": "Show us your airship dock or swap bridge plans with another island builder.",
+        "icon": "globe"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "community-events": {
+      "id": "community-events",
+      "kind": "button",
+      "name": "News",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 238,
+        "w": 308,
+        "h": 40,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "#EAB308",
+        "textColor": "#060C19",
+        "fontSize": 14,
+        "fontWeight": "bold",
+        "fontPreset": "geist",
+        "radius": 6,
+        "tokenBindings": {
+          "bg": "colors.accent",
+          "radius": "radius.button"
+        },
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "News",
+        "icon": "sparkles"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-community-events",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "event"
+          }
+        }
+      ]
+    },
+    "community-help": {
+      "id": "community-help",
+      "kind": "button",
+      "name": "Help",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 598,
+        "y": 238,
+        "w": 310,
+        "h": 40,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Help",
+        "icon": "settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-community-help",
+          "trigger": "click",
+          "action": {
+            "type": "navigatePage",
+            "pageId": "settings"
+          }
+        }
+      ]
+    },
+    "tpl-socials": {
+      "id": "tpl-socials",
+      "kind": "social-bar",
+      "name": "Channels",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 285,
+        "w": 629,
+        "h": 44,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(7,13,26,0.84)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 4,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 15,
+        "accentColor": "#EAB308",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-socials"
+        ]
+      },
+      "props": {
+        "items": [],
+        "socialStyle": "pills",
+        "configuredOnly": true
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "starter-settings": {
+      "id": "starter-settings",
+      "kind": "container",
+      "name": "Settings",
+      "pageScope": "settings",
+      "parentId": null,
+      "children": [
+        "title-settings",
+        "kicker-settings",
+        "setting-0",
+        "setting-1",
+        "setting-2",
+        "art-settings"
+      ],
+      "layout": {
+        "mode": "absolute",
+        "x": 0,
+        "y": 0,
+        "w": 960,
+        "h": 540,
+        "zIndex": 2
+      },
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-inner"
+        ]
+      },
+      "props": {},
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "title-settings": {
+      "id": "title-settings",
+      "kind": "text",
+      "name": "Settings",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 43,
+        "y": 75,
+        "w": 875,
+        "h": 47,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#B7FF91",
+        "fontSize": 26,
+        "lineHeight": 1.24,
+        "fontWeight": "black",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-title"
+        ]
+      },
+      "props": {
+        "text": "Settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "kicker-settings": {
+      "id": "kicker-settings",
+      "kind": "text",
+      "name": "Help",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 46,
+        "y": 123,
+        "w": 850,
+        "h": 24,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "textColor": "#DCE8F6",
+        "fontSize": 13,
+        "lineHeight": 1.24,
+        "fontWeight": "semibold",
+        "fontPreset": "geist",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-kicker"
+        ]
+      },
+      "props": {
+        "text": "Help"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": []
+    },
+    "setting-0": {
+      "id": "setting-0",
+      "kind": "button",
+      "name": "Preferences",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 156,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Preferences",
+        "icon": "settings"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-0",
+          "trigger": "click",
+          "action": {
+            "type": "toggleSettings"
+          }
+        }
+      ]
+    },
+    "setting-1": {
+      "id": "setting-1",
+      "kind": "button",
+      "name": "Choose install folder",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 213,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Choose install folder",
+        "icon": "gamepad"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-1",
+          "trigger": "click",
+          "action": {
+            "type": "chooseFolder"
+          }
+        }
+      ]
+    },
+    "setting-2": {
+      "id": "setting-2",
+      "kind": "button",
+      "name": "Install or verify",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "children": [],
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "x": 279,
+        "y": 270,
+        "w": 629,
+        "h": 49,
+        "zIndex": 4,
+        "overflow": "hidden"
+      },
+      "style": {
+        "opacity": 1,
+        "bg": "rgba(12,20,34,0.94)",
+        "borderColor": "rgba(211,224,255,0.19)",
+        "borderWidth": 1,
+        "radius": 6,
+        "textColor": "#F8FAFC",
+        "fontPreset": "geist",
+        "fontSize": 14,
+        "accentColor": "#EAB308",
+        "fontWeight": "semibold",
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-action"
+        ]
+      },
+      "props": {
+        "text": "Install or verify",
+        "icon": "download"
+      },
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      },
+      "interactions": [
+        {
+          "id": "go-setting-2",
+          "trigger": "click",
+          "action": {
+            "type": "install"
+          }
+        }
+      ]
+    },
+    "starter-crest": {
+      "id": "starter-crest",
+      "name": "CraftRealm · Home",
+      "pageScope": "all",
+      "parentId": null,
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-crest"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 53,
+        "h": 51,
+        "zIndex": 32,
+        "overflow": "hidden",
+        "x": 29,
+        "y": 12
+      },
+      "props": {
+        "assetId": "kit-crest",
+        "fit": "contain",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "home-crest": {
+      "id": "home-crest",
+      "name": "CraftRealm · Home",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-insignia"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 44,
+        "h": 44,
+        "zIndex": 6,
+        "overflow": "hidden",
+        "x": 76,
+        "y": 295
+      },
+      "props": {
+        "assetId": "kit-crest",
+        "fit": "contain",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "starter-thumbnail": {
+      "id": "starter-thumbnail",
+      "name": "CraftRealm Background",
+      "pageScope": "home",
+      "parentId": "starter-home",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-thumb"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 79,
+        "h": 66,
+        "zIndex": 6,
+        "overflow": "hidden",
+        "x": 575,
+        "y": 397
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "28% 44%",
+        "cropScale": 1.55,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-story": {
+      "id": "art-story",
+      "name": "CraftRealm Background",
+      "pageScope": "story",
+      "parentId": "starter-story",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-event": {
+      "id": "art-event",
+      "name": "CraftRealm Background",
+      "pageScope": "event",
+      "parentId": "starter-event",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "73% 57%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-release": {
+      "id": "art-release",
+      "name": "CraftRealm Background",
+      "pageScope": "release",
+      "parentId": "starter-release",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-previous": {
+      "id": "art-previous",
+      "name": "CraftRealm Background",
+      "pageScope": "previous",
+      "parentId": "starter-previous",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-community": {
+      "id": "art-community",
+      "name": "CraftRealm Background",
+      "pageScope": "community",
+      "parentId": "starter-community",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "art-settings": {
+      "id": "art-settings",
+      "name": "CraftRealm Background",
+      "pageScope": "settings",
+      "parentId": "starter-settings",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 215,
+        "h": 166,
+        "zIndex": 3,
+        "overflow": "hidden",
+        "x": 51,
+        "y": 156
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "objectPosition": "45% 42%",
+        "cropScale": 1.3,
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-story": {
+      "id": "image-story",
+      "name": "CraftRealm Background",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 138
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "16% 44%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-event": {
+      "id": "image-event",
+      "name": "CraftRealm Background",
+      "pageScope": "news",
+      "parentId": "starter-news",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 241
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "81% 52%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-release": {
+      "id": "image-release",
+      "name": "CraftRealm Background",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 138
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "16% 44%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    },
+    "image-previous": {
+      "id": "image-previous",
+      "name": "CraftRealm Background",
+      "pageScope": "patch-notes",
+      "parentId": "starter-patch-notes",
+      "kind": "image",
+      "children": [],
+      "style": {
+        "opacity": 1,
+        "classNames": [
+          "ting-kit",
+          "ting-kit-minecraft",
+          "ting-kit-illustration"
+        ]
+      },
+      "layout": {
+        "mode": "absolute",
+        "positionType": "absolute",
+        "w": 133,
+        "h": 78,
+        "zIndex": 5,
+        "overflow": "hidden",
+        "x": 60,
+        "y": 241
+      },
+      "props": {
+        "assetId": "asset-bg",
+        "fit": "cover",
+        "cropScale": 1.72,
+        "objectPosition": "81% 52%",
+        "alt": ""
+      },
+      "interactions": [],
+      "visibility": {
+        "hidden": false,
+        "locked": false
+      }
+    }
+  },
+  "navigation": {
+    "menus": {
+      "main-nav": {
+        "id": "main-nav",
+        "name": "CraftRealm",
+        "orientation": "horizontal",
+        "style": "tabs",
+        "items": [
+          {
+            "id": "menu-home",
+            "label": "Home",
+            "target": {
+              "kind": "page",
+              "pageId": "home"
+            }
+          },
+          {
+            "id": "menu-news",
+            "label": "News",
+            "target": {
+              "kind": "page",
+              "pageId": "news"
+            }
+          },
+          {
+            "id": "menu-patch-notes",
+            "label": "Patch notes",
+            "target": {
+              "kind": "page",
+              "pageId": "patch-notes"
+            }
+          },
+          {
+            "id": "menu-explore",
+            "label": "Profiles",
+            "target": {
+              "kind": "page",
+              "pageId": "explore"
+            }
+          },
+          {
+            "id": "menu-community",
+            "label": "Community",
+            "target": {
+              "kind": "page",
+              "pageId": "community"
+            }
+          },
+          {
+            "id": "menu-settings",
+            "label": "Settings",
+            "target": {
+              "kind": "page",
+              "pageId": "settings"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "templateLink": {
+    "templateId": "minecraft",
+    "layoutStructure": "minecraft",
+    "layoutMode": "community",
+    "activeLens": "template",
+    "detachedNodeIds": [],
+    "lastSyncedHash": "587fb476c171be00",
+    "params": {
+      "playPosition": "left",
+      "playSize": "lg",
+      "playLabel": "Play",
+      "socialPosition": "bottom",
+      "socialSize": "md",
+      "socialStyle": "labels",
+      "updatesPosition": "bottom",
+      "widgetOrder": [
+        "status",
+        "patchNotes",
+        "socials"
+      ],
+      "enabledWidgets": {
+        "status": true,
+        "patchNotes": true,
+        "socials": true
+      },
+      "socials": {
+        "discord": true,
+        "youtube": false,
+        "x": false,
+        "twitch": false
+      },
+      "fontStyle": "sans",
+      "titleScale": 1,
+      "padding": 18
+    }
+  }
+}

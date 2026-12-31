@@ -1,0 +1,19 @@
+{
+  "schema": "ting.mcp-connector.v1",
+  "name": "Ting Studio MCP",
+  "description": "Hosted Streamable HTTP exposes 11 public and offline tools anonymously, 13 tools with a publisher token, and scope-filtered Ting Studio tools with a scoped agent token (Authorization: Bearer). Sensitive live actions require human approval in Ting Studio.",
+  "transport": "streamable-http",
+  "protocolVersion": "2025-03-26",
+  "url": "https://ting.gg/mcp",
+  "deploymentNote": "Connect only to an HTTPS endpoint using per-caller scoped bearer credentials. Never supply browser session cookies over remote HTTP.",
+  "auth": {
+    "type": "bearer",
+    "bearerHeader": "Authorization",
+    "bearerPrefix": "Bearer",
+    "tokenPlaceholder": "${TING_AGENT_TOKEN}"
+  },
+  "confirmationRequiredTools": [
+    "ting_create_publisher_draft",
+    "ting_studio_save_template"
+  ]
+}

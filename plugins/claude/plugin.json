@@ -1,0 +1,74 @@
+{
+  "name": "ting-gg",
+  "version": "2.0.0",
+  "description": "Ting Studio visual & code launcher builder, canonical project/CSS/widget validator, transactional operations engine, and release channel publisher MCP plugin for Claude and Claude Code.",
+  "author": {
+    "name": "Ting.gg",
+    "url": "https://ting.gg"
+  },
+  "homepage": "https://ting.gg/docs/api",
+  "repository": "https://github.com/mhmddegy/ting-developer-kit",
+  "mcpServers": "./.mcp.json",
+  "remoteHttpUrl": "https://ting.gg/mcp",
+  "permissions": {
+    "readOnlyTools": [
+      "ting_get_launcher_meta",
+      "ting_get_game_status",
+      "ting_get_channel_manifest",
+      "ting_get_latest_launcher_binary",
+      "ting_list_community_templates",
+      "ting_get_openapi_spec",
+      "ting_validate_launcher_scene",
+      "ting_create_blank_scene",
+      "ting_list_design_revisions",
+      "ting_get_publisher_draft",
+      "ting_list_engine_integrations",
+      "ting_studio_validate_project",
+      "ting_studio_compile_css",
+      "ting_studio_list_projects",
+      "ting_studio_get_project",
+      "ting_studio_list_revisions",
+      "ting_studio_validate_remote_project",
+      "ting_studio_list_components",
+      "ting_studio_list_widgets",
+      "ting_studio_validate_widget",
+      "ting_studio_list_assets",
+      "ting_studio_export_package",
+      "ting_studio_release_preflight"
+    ],
+    "mutatingTools": [
+      "ting_save_design",
+      "ting_create_publisher_draft",
+      "ting_studio_create_project",
+      "ting_studio_apply_operations",
+      "ting_studio_restore_revision",
+      "ting_studio_apply_template",
+      "ting_studio_upsert_component",
+      "ting_studio_save_template",
+      "ting_studio_upsert_widget",
+      "ting_studio_import_package",
+      "ting_studio_prepare_preview",
+      "ting_studio_manage_session"
+    ],
+    "approvalGatedTools": [
+      "ting_promote_to_stable",
+      "ting_rollback_channel"
+    ],
+    "destructiveToolsRequiringConfirmation": [
+      "ting_promote_to_stable",
+      "ting_rollback_channel"
+    ],
+    "conditionalConfirmation": {
+      "ting_save_design": {
+        "activate": true
+      },
+      "ting_studio_save_template": {
+        "visibility": "public"
+      },
+      "ting_studio_import_package": {
+        "format": "asset"
+      }
+    },
+    "guidance": "Keep credentials out of prompts and shared files. Use least-privilege scoped Ting Studio agent credentials (TING_AGENT_TOKEN) for drafting, CSS, components, widgets, and previews. Validate projects before saving. Never activate live launcher designs, publish public templates/widgets, promote, or roll back without explicit human approval."
+  }
+}

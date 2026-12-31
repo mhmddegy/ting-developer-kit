@@ -1,0 +1,41 @@
+{
+  "name": "@ting-gg/mcp",
+  "version": "2.0.0",
+  "description": "Official zero-dependency Node 22 ESM Model Context Protocol (MCP) server for Ting Studio, Launcher projects, sandboxed widgets, and CI/CD publishing.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "ting-mcp": "./src/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/authoring.test.mjs tests/mcp.test.mjs tests/i18n.test.mjs tests/transport.test.mjs",
+    "start": "node ./src/cli.mjs --stdio"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ting-gg",
+    "game-launcher",
+    "ai-tools"
+  ],
+  "homepage": "https://ting.gg/docs/api",
+  "bugs": {
+    "url": "https://github.com/mhmddegy/ting-developer-kit/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mhmddegy/ting-developer-kit.git",
+    "directory": "mcp"
+  }
+}
