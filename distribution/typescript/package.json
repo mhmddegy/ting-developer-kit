@@ -1,0 +1,21 @@
+{
+  "name": "@ting-gg/updater",
+  "version": "1.0.0",
+  "description": "Desktop launcher bindings for the Ting Cloud game updater executable",
+  "license": "MIT",
+  "author": "Ting.gg",
+  "homepage": "https://ting.gg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mhmddegy/ting-developer-kit.git",
+    "directory": "distribution/typescript"
+  },
+  "engines": { "node": ">=18" },
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "example.mjs", "LICENSE", "README.md"],
+  "publishConfig": { "access": "public" },
+  "scripts": { "test": "node --test test.mjs" }
+}

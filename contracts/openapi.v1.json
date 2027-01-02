@@ -85,6 +85,121 @@
       }
     },
     "schemas": {
+      "ReleaseEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "description": "Pin the public key and key ID from the trusted Ting.Config.json export. Verify the RSA PKCS#1 v1.5 SHA-256 signature over the original decoded payload bytes before parsing ReleasePayload. Both encoded fields use unpadded base64url.",
+        "required": [
+          "version",
+          "algorithm",
+          "keyId",
+          "payload",
+          "signature"
+        ],
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "algorithm": {
+            "type": "string",
+            "const": "RSA-SHA256"
+          },
+          "keyId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,100}$"
+          },
+          "payload": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "description": "Encoded UTF-8 ReleasePayload JSON."
+          },
+          "signature": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$"
+          }
+        }
+      },
+      "ReleasePayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "description": "Signed game inventory. An omitted platform means windows-x64. Match project, channel, platform, delivery origin and release before using any path or URL.",
+        "required": [
+          "version",
+          "projectId",
+          "releaseId",
+          "channel",
+          "files",
+          "executable",
+          "workingDirectory"
+        ],
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "projectId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "releaseId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "test",
+              "stable"
+            ]
+          },
+          "platform": {
+            "type": "string",
+            "enum": [
+              "windows-x64",
+              "linux-x64"
+            ],
+            "default": "windows-x64"
+          },
+          "executable": {
+            "type": "string"
+          },
+          "workingDirectory": {
+            "type": "string"
+          },
+          "files": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "url",
+                "size",
+                "sha256"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "size": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              }
+            }
+          }
+        }
+      },
       "StudioProjectV1": {
         "$schema": "https://json-schema.org/draft/2020-12/schema",
         "$id": "https://ting.gg/schemas/studio-project.v1.json",
@@ -7891,7 +8006,7 @@
           "Studio Projects"
         ],
         "summary": "Promote a verified test release to stable",
-        "description": "Paid production tier and single-use human approval required.",
+        "description": "Paid production and releases:activate required. HTTP 202 approval_required leaves stable unchanged. Obtain single-use human approval and retry with the approval ID.",
         "security": [
           {
             "StudioBearer": []
@@ -7991,7 +8106,7 @@
           "Studio Projects"
         ],
         "summary": "Roll a release channel back to a retained release",
-        "description": "Paid production tier and single-use human approval required.",
+        "description": "Paid production and releases:activate required. HTTP 202 approval_required leaves the channel unchanged. Obtain single-use human approval and retry with the approval ID. On their next update, players synchronize to the active stable release.",
         "security": [
           {
             "StudioBearer": []
@@ -9303,7 +9418,14 @@
         ],
         "responses": {
           "200": {
-            "description": "Signed RSA-SHA256 release manifest envelope"
+            "description": "Signed RSA-SHA256 release manifest envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReleaseEnvelope"
+                }
+              }
+            }
           },
           "402": {
             "description": "Workspace subscription is paused; manifest delivery suspended"
@@ -10565,7 +10687,8 @@
         "tags": [
           "Studio"
         ],
-        "summary": "Export signed Ting.Config.json for desktop launcher packaging",
+        "summary": "Export Ting.Config.json with a public release verification key",
+        "description": "Bundle this platform-specific configuration with your trusted launcher. It is plain JSON. The release manifest carries the signature. Never embed publisher credentials in a player application.",
         "security": [
           {
             "StudioSession": []

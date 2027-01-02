@@ -2,6 +2,11 @@
 
 All notable changes to the **Ting Developer Kit** are documented here.
 
+## Distribution SDK 1.0.0
+
+- Added the shared Go player updater and desktop bindings for Windows and Linux launchers. Added Swift and game engine previews, an offline Linux exercise, ten language guides and a process protocol reference.
+- Corrected the OpenAPI release envelope and payload, configuration export description and approval semantics. Studio SDK and MCP versions are unchanged.
+
 ## 2.0.0 · Initial public release
 
 ### Added

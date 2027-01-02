@@ -73,6 +73,10 @@ run('npm', ['run', 'test:package'], join(ROOT, 'sdk'));
 run('go', ['test', '-count=1', './...'], join(ROOT, 'cli'));
 run('go', ['vet', './...'], join(ROOT, 'cli'));
 
+// Use the same updater core and Node consumer that ship to desktop developers.
+run('go', ['test', './...'], join(ROOT, 'distribution', 'go'));
+run('node', ['--test', 'test.mjs'], join(ROOT, 'distribution', 'typescript'));
+
 // 6. AI Provider Plugins validation & package check
 run('node', ['plugins/validate-plugins.mjs'], ROOT);
 

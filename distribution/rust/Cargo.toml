@@ -1,0 +1,16 @@
+[package]
+name = "ting-updater"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Ting.gg player updater bindings for custom Windows and Linux game launchers"
+repository = "https://github.com/mhmddegy/ting-developer-kit"
+homepage = "https://ting.gg"
+readme = "README.md"
+keywords = ["ting", "game", "launcher", "updater"]
+categories = ["game-development"]
+include = ["src/**", "examples/**", "tests/**", "README.md", "LICENSE"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

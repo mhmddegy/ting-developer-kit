@@ -2888,6 +2888,41 @@
           }
         }
       },
+      "ReleaseEnvelope": {
+        "type": "object",
+        "additionalProperties": false,
+        "description": "Pin the public key and key ID from the trusted Ting.Config.json export. Verify the RSA PKCS#1 v1.5 SHA-256 signature over the original decoded payload bytes before parsing ReleasePayload. Both encoded fields use unpadded base64url.",
+        "required": [
+          "version",
+          "algorithm",
+          "keyId",
+          "payload",
+          "signature"
+        ],
+        "properties": {
+          "version": {
+            "type": "integer",
+            "const": 1
+          },
+          "algorithm": {
+            "type": "string",
+            "const": "RSA-SHA256"
+          },
+          "keyId": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9._-]{1,100}$"
+          },
+          "payload": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "description": "Encoded UTF-8 ReleasePayload JSON."
+          },
+          "signature": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]+$"
+          }
+        }
+      },
       "StudioOperation": {
         "type": "object",
         "required": [
@@ -3700,7 +3735,14 @@
         ],
         "responses": {
           "200": {
-            "description": "Signed RSA-SHA256 release manifest envelope"
+            "description": "Signed RSA-SHA256 release manifest envelope",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReleaseEnvelope"
+                }
+              }
+            }
           },
           "402": {
             "description": "Workspace subscription is paused; manifest delivery suspended"

@@ -1,0 +1,26 @@
+# Keep local apps, trust configuration, credentials and build outputs private.
+Ting.Config.json
+ting-launcher.json
+.ting-sdk-*/
+*.pem
+*.pfx
+*.key
+*.exe
+*.dll
+*.so
+*.lib
+*.pdb
+*.nupkg
+*.crate
+*.whl
+*.jar
+*.tgz
+bin/
+obj/
+target/
+.build/
+build/
+dist/
+__pycache__/
+*.egg-info/
+go/ting-updater

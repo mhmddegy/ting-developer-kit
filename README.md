@@ -6,6 +6,12 @@ Build a Windows or Linux game launcher with [Ting Studio](https://ting.gg). Star
 
 **Aether’s Edge** · [Try the interactive demo](https://ting.gg/templates?demo=scifi) · [Download the Studio project](https://github.com/mhmddegy/ting-developer-kit/releases/download/v2.0.0/aethers-edge.tingstudio) · [Explore all five designs](examples/launchers/)
 
+## Keep your own launcher
+
+[The Distribution SDK](distribution/) connects an existing Windows or Linux launcher to signed game releases. Start with [the setup guide](https://ting.gg/en/distribution-sdk) or the [C# example](distribution/dotnet/Launcher/Program.cs). Check, install, repair and launch games from your own interface. Keep publishing keys and rollback approvals on a trusted system.
+
+[Distribution SDK 1.0.0](https://github.com/mhmddegy/ting-developer-kit/releases/tag/distribution-v1.0.0) has a separate version from the Studio SDK and MCP server. See its release notes for verified download availability.
+
 ## Open-Source Boundary
 
 This repository is **MIT-licensed** and contains Ting's **developer tooling, contracts, SDKs, CLI, plugins, integrations, and examples**.
@@ -21,6 +27,7 @@ The **commercial hosted Ting.gg platform** (web application, Studio UI, backend 
 | [`cli/`](./cli) | `ting-publisher` — Pure Go 1.24 Publisher & `ting-publisher studio *` CLI | 10 locales · draft-only `studio push` |
 | [`contracts/`](./contracts) | OpenAPI 3.1.0, `ting.studio-project.v1`, `ting.widget.v1`, operations & scopes | OpenAPI `v1.3.0` (63 paths / 89 operations / 8 schemas) |
 | [`plugins/`](./plugins) | AI provider bundles (Antigravity/Gemini, Claude, ChatGPT, Grok) | `2.0.0` · 10 locales · 24 curated ChatGPT ops |
+| [`distribution/`](./distribution) | Player updater, C#, Node, Go, C/C++, Java, Rust, Python, Swift preview and engine examples | `1.0.0` · MIT · 10 locales |
 | [`integrations/`](./integrations) | Unity (`2020.3+`), Unreal Engine 5, and Godot 4 publisher plugins | `1.0.0` · MIT · 10 locales |
 | [`examples/`](./examples) | [Five editable launchers](./examples/launchers/), three starter widgets and CI/CD workflows | Ready to import & inspect |
 | [`docs/`](./docs) | Architecture boundary, auth, MCP/AI workflows, CI/CD, and release notes | Public developer guides |

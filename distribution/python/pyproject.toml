@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ting-updater"
+version = "1.0.0"
+authors = [{name = "Ting.gg"}]
+description = "Python desktop launcher bindings for the Ting Cloud game updater executable"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Homepage = "https://ting.gg"
+Repository = "https://github.com/mhmddegy/ting-developer-kit/tree/main/distribution/python"
+
+[tool.setuptools]
+packages = ["ting_updater"]
+
+[tool.setuptools.package-data]
+ting_updater = ["py.typed"]

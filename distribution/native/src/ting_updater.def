@@ -1,0 +1,6 @@
+LIBRARY ting_updater
+EXPORTS
+    ting_start
+    ting_wait
+    ting_control
+    ting_close
